@@ -1,0 +1,1866 @@
+{
+  "id": 25,
+  "number": 25,
+  "topics": [
+    {
+      "name": "FORZA ADERENTE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "La forza aderente consente il movimento del veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La forza aderente si oppone allo slittamento verso l'esterno della curva",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "La forza aderente consente al veicolo di percorrere la traiettoria voluta",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "La forza aderente si oppone allo slittamento dello pneumatico sull'asfalto",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "La forza aderente non si oppone allo slittamento causato dal vento laterale",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "La forza aderente, se eccessiva, comporta il surriscaldamento dei freni",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "AUMENTO DELLA FORZA ADERENTE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "La forza aderente aumenta se l'asfalto è rugoso",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La forza aderente diminuisce se l'asfalto è bagnato",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "La forza aderente aumenta se l'asfalto è bagnato",
+          "answer": "FALSO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "La forza aderente aumenta se l'asfalto è coperto di foglie",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "La forza aderente aumenta se l'asfalto è coperto di ghiaccio",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "La forza aderente aumenta se l'asfalto è coperto dal fango",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "COEFFICIENTE ADERENZA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Se il coefficiente di aderenza diminuisce le ruote motrici potrebbero pattinare",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Se il coefficiente di aderenza diminuisce lo spazio di frenatura aumenta",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Se il coefficiente di aderenza è basso bisogna ridurre la velocità",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Se il coefficiente di aderenza diminuisce lo spazio di frenatura si riduce",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Se il coefficiente di aderenza è basso bisogna ridurre la velocità solo in curva",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "COEFFICIENTE BASSO ADERENZA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il coefficiente di aderenza basso limita la velocità alla quale è possibile percorrere una curva in sicurezza",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il coefficiente di aderenza basso favorisce lo slittamento in curva",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il coefficiente di aderenza basso aumenta lo spazio di frenatura",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il coefficiente di aderenza basso rende pericolose le frenate brusche",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il coefficiente di aderenza basso non condiziona la velocità del veicolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il coefficiente di aderenza basso riduce lo spazio di frenatura",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il coefficiente di aderenza basso diminuisce i consumi di carburante",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il coefficiente di aderenza basso riduce lo slittamento in curva",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "CONDUZIONE MOTOCICLO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Chi conduce un motociclo deve considerare che l'aderenza diminuisce sulle rotaie specialmente in caso di pioggia",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Chi conduce un motociclo deve considerare che l'aderenza diminuisce sulle strisce della segnaletica orizzontale in caso di pioggia",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il conducente di un motociclo deve considerare che l'aderenza non dipende dal tipo di pavimentazione stradale",
+          "answer": "FALSO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Chi conduce un motociclo deve considerare che l'aderenza diminuisce quando trasporta un passeggero",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "ASFALTO FORZA ADERENTE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "La forza aderente diminuisce se la strada è sporca di olio",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La forza aderente risulta maggiore se l'asfalto è asciutto e pulito",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "La forza aderente aumenta se l'asfalto è coperto di ghiaccio",
+          "answer": "FALSO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "La forza aderente aumenta se l'asfalto è coperto dal fango",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "La forza aderente non dipende dalla pressione dei pneumatici",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "PERCORRENZA CURVA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Quando il veicolo percorre una curva è assoggettato ad una forza che tende a spostarlo verso l'esterno",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Quando il veicolo percorre una curva, la velocità eccessiva può provocarne lo sbandamento",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Quando il veicolo percorre una curva, la velocità eccessiva può provocarne il ribaltamento",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Quando il veicolo percorre una curva è assoggettato ad una forza che tende a spostarlo verso l'interno",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Quando il veicolo percorre una curva si deve aumentare la velocità per evitare lo slittamento",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Quando il veicolo percorre una curva si deve aumentare la velocità per evitare il ribaltamento",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "RIBALTAMENTO CURVA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il ribaltamento in curva del veicolo è favorito da un carico posto in alto",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il ribaltamento in curva del veicolo è favorito dal carico non stabilmente fissato",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il ribaltamento in curva del veicolo è favorito da una ridotta distanza fra ruote dello stesso asse (carreggiata stretta)",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il ribaltamento in curva del veicolo è favorito da un raggio di curvatura della strada piccolo (curva stretta)",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il ribaltamento in curva del veicolo è favorito da una ampia distanza fra ruote dello stesso asse (carreggiata larga)",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il ribaltamento in curva del veicolo è favorito da un carico posto in basso",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il ribaltamento in curva del veicolo è favorito da un raggio di curvatura della strada ampio (curva larga)",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FORZA RIBALTANTE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "La forza ribaltante in curva aumenta all'aumentare della velocità",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La forza ribaltante in curva diminuisce all'aumentare della velocità",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FUNZIONI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "L'A.B.S. impedisce alle ruote di bloccarsi",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "L'A.B.S. consente di correggere la traiettoria del veicolo anche durante una frenata di emergenza",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "L'A.B.S. consente di utilizzare la massima forza aderente, in frenata",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "L’A.B.S. è in grado di agire su tutte le ruote, intervenendo di volta in volta su quelle che stanno per bloccarsi durante la frenata",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "L'A.B.S. agisce anche quando gli pneumatici sono usurati",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "L'A.B.S. agisce anche quando l'asfalto è bagnato",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "L'A.B.S. rende la frenata più sicura perché impedisce alle ruote di bloccarsi",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "L'A.B.S. favorisce il bloccaggio delle ruote",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "L'A.B.S. impedisce, durante la frenata, di modificare la traiettoria del veicolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "L'A.B.S. impedisce di utilizzare la massima forza aderente, in frenata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "L'A.B.S. non agisce sulle ruote motrici",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "L'A.B.S. non si attiva se gli pneumatici sono usurati",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "PRESSIONE GONFIAGGIO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Si deve controllare periodicamente la pressione di gonfiaggio dei pneumatici, compresa quella della ruota di scorta",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La pressione di gonfiaggio degli pneumatici va adeguata alle condizioni di peso del veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "La corretta pressione di gonfiaggio degli pneumatici dipende dal carico del veicolo e dal numero dei passeggeri trasportati",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Un'insufficiente pressione di gonfiaggio degli pneumatici fa aumentare l'attrito e anche i consumi di carburante",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "La pressione di gonfiaggio dei pneumatici deve essere controllata quando la gomma è fredda",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il sistema automatico di rilevamento della pressione di gonfiaggio dei pneumatici fa aumentare la sicurezza dei veicoli che ne sono dotati",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Se si misura la pressione di gonfiaggio degli pneumatici quando la gomma è calda, si ha una corretta lettura dei valori di pressione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "La pressione di gonfiaggio degli pneumatici va controllata dopo aver percorso alcuni chilometri, appena la gomma si è surriscaldata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "La pressione di gonfiaggio degli pneumatici va stabilita in base al materiale con cui sono realizzati i cerchioni (acciaio, lega leggera, ecc.)",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Prima di iniziare un lungo viaggio, è opportuno aumentare la pressione di gonfiaggio degli pneumatici",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Nei veicoli con rimorchio, la pressione di gonfiaggio degli pneumatici del veicolo trainante deve essere uguale a quella degli pneumatici del rimorchio",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "PNEUMATICI TUBELESS",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Lo spessore minimo del battistrada degli pneumatici di un autoveicolo deve essere di 1,6 millimetri",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "E' consigliabile sostituire gli pneumatici dopo alcuni anni, anche se non sono consumati",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Lo spessore minimo del battistrada degli pneumatici di un motociclo deve essere di 1,0 millimetri",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Se in uno pneumatico del tipo \"tubeless\" si è conficcato un chiodo, è possibile, con le necessarie cautele, continuare a guidare, fermandosi quanto prima per riparare il danno",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Gli pneumatici \"tubeless\", in caso di foratura, si sgonfiano lentamente",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Gli pneumatici \"tubeless\" possono essere riparati solo con apposite bombolette contenenti uno speciale mastice, che chiudono il foro dall'interno",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Gli pneumatici con camera d'aria, in caso di foratura, si sgonfiano lentamente",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Se in uno pneumatico del tipo \"tubeless\" si è conficcato un chiodo, bisogna estrarlo subito, per evitare che il pneumatico possa esplodere",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Gli pneumatici gonfiati con l'azoto devono essere tenuti a minore pressione rispetto a quelli con aria compressa",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "PNEUMATICI NEVE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Gli pneumatici chiodati possono essere usati limitatamente ad un predeterminato periodo dell'anno",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "E' consigliabile che gli pneumatici invernali vengano montati su tutte le ruote",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Chi fa uso di catene da neve non omologate è sanzionabile come se ne fosse sprovvisto",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Gli pneumatici chiodati vanno montati solo su due ruote dello stesso asse",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Nei veicoli a doppia trazione (cosiddetti 4x4), le catene da neve devono essere montate sulle ruote posteriori",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Gli organi della sospensione non si danneggiano se nei tratti di strada privi di neve si fa uso di pneumatici con catene",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "I veicoli muniti di pneumatici invernali devono rispettare limiti di velocità massima inferiori a quelli ordinari",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "SOSTITUZIONE RUOTA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Per la sostituzione di una ruota conviene stazionare il veicolo su un terreno orizzontale e stabile",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Prima di procedere alla sostituzione di una ruota, bisogna azionare il freno di stazionamento e inserire la prima marcia o la retromarcia",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Prima di sollevare il veicolo per la sostituzione di una ruota, è conveniente allentare leggermente i bulloni di fissaggio",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Durante le operazioni di sostituzione di una ruota tramite il martinetto (cric), bisogna evitare di mettersi sotto il veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Per sostituire una ruota, dopo aver sollevato il veicolo e inserito la ruota di scorta, bisogna stringere leggermente i bulloni a veicolo sollevato e completarne il bloccaggio solo dopo averlo abbassato",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "In caso di foratura, prima di procedere alla sostituzione della ruota, è opportuno far scendere dal veicolo tutti i passeggeri, facendoli sistemare, per ragioni di sicurezza, fuori dalla carreggiata",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Per smontare una ruota da sostituire bisogna togliere i bulloni, prima di sollevare il veicolo con il martinetto (cric)",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Per smontare una ruota da sostituire bisogna fissare il martinetto (cric) in un punto qualsiasi del longherone del veicolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Per smontare una ruota bisogna fissare il martinetto (cric) il più lontano possibile dalla ruota da sostituire",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "L'applicazione del \"ruotino\" (ruota di scorta di ridotte dimensioni), consente di raggiungere la velocità di 120 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Nei veicoli con il \"ruotino\" applicato (ruota di scorta di ridotte dimensioni) non è consentito trasportare passeggeri",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FRENATE EMERGENZA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "In caso di frenata di emergenza, con entrata in azione dell'ABS, bisogna continuare a premere con forza il pedale, senza allentare la pressione",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "L'azione frenante esercitata dal motore è massima se si inserisce la prima marcia del cambio di velocità",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "L'uso prolungato e ripetuto dei freni, provocandone il surriscaldamento, comporta la diminuzione dell'efficienza frenante",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Percorrendo lunghe e ripide discese è necessario inserire una marcia bassa per evitare di surriscaldare i freni",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Dopo il lavaggio del veicolo, è opportuno eseguire una prova di frenata",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "In caso di frenata di emergenza, con entrata in azione dell'ABS, bisogna immediatamente diminuire la pressione esercitata sul pedale del freno",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Tutti i veicoli sono dotati del freno di stazionamento che si aziona con comando manuale",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il freno di stazionamento si utilizza durante la marcia, per frenare o arrestare il veicolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Percorrendo lunghe e ripide discese è opportuno marciare con il cambio in folle per risparmiare carburante e freni",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "RISCHIO INCENDIO VEICOLO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Dopo un incidente, se c'è un rischio d'incendio del veicolo è opportuno spegnere il quadro elettrico girando la chiave di accensione",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "In caso di principio d’incendio del veicolo, in mancanza di estintore, si può gettare sabbia o terra alla base delle fiamme",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Dopo un incidente, se c'è un principio d'incendio del veicolo, in mancanza di estintore si può utilizzare una coperta bagnata per spegnere le fiamme",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Dopo un incidente, se c'è un principio d'incendio del veicolo occorre svuotarne immediatamente il serbatoio del carburante",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Dopo un incidente, il rischio che scoppi un incendio è maggiore se il veicolo è dotato di interruttore inerziale, che blocca l'afflusso di carburante al motore",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Dopo un incidente, se c'è un principio d'incendio del veicolo alimentato a GPL, occorre smontare subito il serbatoio contenente il carburante",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "VARIE MANUTENZIONE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "E' sconsigliabile sistemare oggetti sotto il sedile del conducente per evitare che, scivolando durante la marcia, vadano ad intralciare i movimenti dell'autista",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "L'uso del telefono cellulare senza l'ausilio del \"viva-voce\" o dell'auricolare è vietato durante la guida",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Quando si trasportano bambini è consigliabile inserire il dispositivo di sicurezza che impedisce l'apertura delle portiere dall'interno del veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il climatizzatore può essere utilmente impiegato anche nel periodo invernale, per sbrinare velocemente il parabrezza",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Durante la guida è consentito utilizzare il cellulare per comporre sms",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "I sistemi di navigazione satellitare presenti su alcuni veicoli devono essere programmati mentre il veicolo è in movimento",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "I pannelli a messaggio variabile forniscono indicazioni di pericolo ma non possono avere valore prescrittivo (di obbligo, di divieto)",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Quando la strada è bagnata, se il veicolo che mi precede solleva dell'acqua che mi sporca il parabrezza, devo sorpassarlo immediatamente",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "PULIZIA CRISTALLI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Adesivi, ciondoli o altri oggetti applicati sui vetri del veicolo possono ridurre la visibilità del conducente",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La trasparenza e la pulizia dei vetri dei finestrini del veicolo garantiscono una migliore visibilità esterna",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Occorre verificare le spazzole del tergicristallo per sostituirle se sono consumate",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Occorre verificare che nel serbatoio del dispositivo lavacristallo sia sempre presente liquido per detergere i vetri",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "In caso di lesioni o rottura del vetro anteriore del veicolo, bisogna ripararlo con del nastro adesivo trasparente",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Se il parabrezza è coperto dalla polvere, bisogna utilizzare il dispositivo di disappannamento",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "CONDIZIONI PNEUMATICI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Per una maggiore sicurezza, bisogna utilizzare esclusivamente pneumatici delle dimensioni previste dall'omologazione del veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Per una maggiore sicurezza, sulle ruote dello stesso asse bisogna utilizzare pneumatici uguali",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Per una maggiore sicurezza, bisogna controllare le condizioni dei pneumatici anche sui lati, per prevenire improvvisi scoppi o sgonfiamenti",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Per garantire l'aderenza e la stabilità del veicolo, bisogna controllare che la pressione di gonfiaggio degli pneumatici sia quella consigliata dalla casa costruttrice",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "La pressione di gonfiaggio troppo bassa degli pneumatici ne provoca l'anomalo consumo ai bordi",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Non bisogna mai invertire la posizione degli pneumatici, per permettere loro di adattarsi meglio",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Per garantire l'aderenza e la stabilità del veicolo, bisogna controllare solo la pressione di gonfiaggio degli pneumatici delle ruote motrici",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Per migliorare il raffreddamento degli pneumatici, bisogna diminuire la pressione di gonfiaggio",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "La pressione di gonfiaggio troppo bassa degli pneumatici ne provoca l'anomalo consumo della parte centrale e dei bordi",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FRENATA FRENO STAZIONAMENTO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Gli impianti di frenatura dei veicoli leggeri sono spesso dotati di servofreno",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Negli impianti di frenatura, l’energia cinetica dell’autoveicolo viene trasformata in calore grazie all’attrito",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Le parti dell’impianto frenante maggiormente sollecitate dalle alte temperature sono le guarnizioni di attrito",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il freno di stazionamento deve essere utilizzato per bloccare il veicolo in sosta o per situazioni di emergenza",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il livello del liquido idraulico dei freni deve essere periodicamente controllato",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il freno di stazionamento deve essere in grado di tenere bloccato il veicolo in sosta anche su strade in pendenza",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il servofreno a depressione non può funzionare a motore spento",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il freno di stazionamento non deve essere utilizzato per la frenatura di servizio",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il circuito frenante dei veicoli leggeri è di tipo a circuito sigillato, pertanto non è necessario un periodico controllo del livello del liquido idraulico",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il freno di stazionamento deve essere utilizzato per la frenatura di servizio quando si circola su strade a forte pendenza, in modo da ridurre il surriscaldamento degli elementi frenanti",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il servofreno a depressione può funzionare anche a motore spento, purché sia inserita la chiave di accensione nel quadro",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "In caso di frenata di emergenza, il conducente deve inserire rapidamente la retromarcia",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FRENATURA POCO EFFICIENTE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Una frenatura poco efficiente o squilibrata può essere causata dalla presenza d’aria o vapore nel circuito frenante idraulico",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Una frenatura poco efficiente o squilibrata può essere causata dal consumo eccessivo delle guarnizioni frenanti",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Una frenatura poco efficiente o squilibrata può essere causata dal consumo irregolare dei tamburi o dei dischi",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Una frenatura poco efficiente o squilibrata può essere causata dalla differente pressione di gonfiaggio dei pneumatici dello stesso asse",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Una frenatura poco efficiente può essere causata dall’eccessivo riscaldamento delle guarnizioni frenanti",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Una frenatura poco efficiente o squilibrata può essere causata dal carico eccessivo o mal ripartito",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Una frenatura poco efficiente può essere causata da eccessive e ripetute frenate",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Con freni squilibrati può avvenire che, in frenata, si blocchino soltanto le ruote di un lato",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Con freni squilibrati può avvenire che, in frenata, il veicolo sbandi, dirigendosi verso il lato della ruota che si blocca per prima",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Con freni squilibrati si manifesta, in genere, un’usura irregolare e non omogenea dei battistrada",
+          "answer": "VERO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Una frenatura poco efficiente o squilibrata può essere causata dal consumo eccessivo dei meccanismi del freno di stazionamento",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Una frenatura poco efficiente o squilibrata può essere causata dall’insufficiente lubrificazione dei tamburi o dei dischi",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Una frenatura poco efficiente o squilibrata può essere causata dall’eccessivo gioco del pedale della frizione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Una frenatura poco efficiente o squilibrata può essere causata dalla presenza del servosterzo su veicoli di piccola cilindrata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Una frenatura poco efficiente o squilibrata può essere causata dalla presenza di freni a disco sull’asse posteriore",
+          "answer": "FALSO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "Una frenatura poco efficiente o squilibrata può essere causata da pneumatici invernali montati su tutte e quattro le ruote",
+          "answer": "FALSO"
+        },
+        {
+          "id": 17,
+          "number": 17,
+          "text": "Una frenatura poco efficiente o squilibrata può essere causata da pneumatici invernali utilizzati su strade non innevate",
+          "answer": "FALSO"
+        },
+        {
+          "id": 18,
+          "number": 18,
+          "text": "Una frenatura poco efficiente o squilibrata può essere causata dall’utilizzo di veicoli con alimentazione a metano su strade di montagna",
+          "answer": "FALSO"
+        },
+        {
+          "id": 19,
+          "number": 19,
+          "text": "Con freni squilibrati si manifesta in genere un surriscaldamento del liquido refrigerante del motore",
+          "answer": "FALSO"
+        },
+        {
+          "id": 20,
+          "number": 20,
+          "text": "Su discese molto ripide è bene viaggiare con il freno a mano inserito parzialmente",
+          "answer": "FALSO"
+        },
+        {
+          "id": 21,
+          "number": 21,
+          "text": "Il cambio delle pastiglie dei freni è un’operazione di manutenzione ordinaria che può essere svolta da qualunque conducente",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "SOSPENSIONI VEICOLO MOTORE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Le sospensioni di un veicolo a motore sono poste tra il telaio e le ruote",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Le sospensioni di un veicolo a motore servono a garantire un buon confort di marcia",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Le sospensioni di un veicolo a motore servono a garantire che le ruote rimangano aderenti al fondo stradale",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Le sospensioni di un veicolo a motore servono a smorzare gli urti trasmessi dalle asperità del terreno",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Le sospensioni di un veicolo a motore collaborano a rendere più confortevole e sicura la guida",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Le sospensioni di un veicolo a motore servono a mantenere il veicolo fermo anche su strada in pendenza",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Le sospensioni di un veicolo a motore sono in genere poste sulle ruote anteriori, ma non su quelle posteriori",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Le sospensioni di un veicolo a motore servono a irrigidire il veicolo, in modo che il conducente percepisca chiaramente tutti i saltellamenti del veicolo dovuti ad irregolarità della strada",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Le sospensioni di un veicolo a motore non entrano in funzione su strada rettilinea",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "CAUSE SOSPENSIONI INEFFICIENTI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Le sospensioni possono diventare inefficienti per usura o per aver subito urti troppo forti",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Un veicolo con sospensioni inefficienti ha problemi di tenuta di strada",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il sovraccarico del veicolo può comportare la rottura delle sospensioni",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il sovraccarico del veicolo può comportare la temporanea inefficienza delle sospensioni",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il sovraccarico ripetuto del veicolo può comportare la rapida usura delle sospensioni",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Un veicolo con sospensioni inefficienti riduce il confort di marcia",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Un veicolo con sospensioni inefficienti aumenta l’affaticamento alla guida del conducente",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Un veicolo con sospensioni inefficienti può avere come conseguenza l’anomalo orientamento dei proiettori anabbaglianti",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il sovraccarico del veicolo non comporta problemi per le sospensioni",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Se il veicolo è sovraccarico, per evitare problemi per le sospensioni è sufficiente aumentare la pressione dei pneumatici di un bar",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Le sospensioni del veicolo devono essere sostituite all’incirca ogni trentamila chilometri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il sovraccarico del veicolo comporta maggiori difficoltà di guida, mentre non comporta problemi per le sospensioni",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Le sospensioni di un veicolo a motore, essendo realizzate con materiali elastici, non subiscono danni per gli urti subiti durante la marcia",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Le sospensioni di un veicolo a motore sono realizzate in modo da non necessitare di verifiche e manutenzioni per tutta la durata della garanzia del veicolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Le sospensioni non collaborano alla dirigibilità del veicolo, perché questa è assicurata unicamente dagli organi di direzione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "Poiché le autovetture sono dotate di sospensioni su ogni ruota, la rottura di una sola delle quattro non comporta problemi per la guida",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "AMMORTIZZATORI SOVRACCARICO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Gli ammortizzatori di un veicolo a motore servono a ridurre le oscillazioni delle sospensioni",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Gli ammortizzatori collaborano alla tenuta di strada del veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Gli ammortizzatori servono, tra l’altro, a garantire la tenuta di strada del veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il sovraccarico del veicolo può rendere inefficienti gli ammortizzatori",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il sovraccarico del veicolo può comportare un’usura precoce degli ammortizzatori",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Gli ammortizzatori di un veicolo a motore non necessitano di verifiche e manutenzioni fino a quando dura la garanzia del veicolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il sovraccarico non causa problemi agli ammortizzatori di un veicolo a motore se il conducente adotta uno stile di guida prudente",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Se il veicolo è sovraccarico, per evitare problemi agli ammortizzatori è sufficiente aumentare la pressione dei pneumatici di mezzo bar",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il conducente può in ogni caso regolare la rigidità degli ammortizzatori",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "La rigidità degli ammortizzatori di un veicolo a motore può essere controllata dal proprietario del veicolo, senza ricorrere ad un’officina specializzata",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "AMMORTIZZATORI VEICOLI MOTORE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Gli ammortizzatori scarichi provocano un comportamento anomalo del veicolo in frenata",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Gli ammortizzatori scarichi provocano un comportamento anomalo del veicolo, particolarmente in curva",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "In un veicolo a motore, gli ammortizzatori scarichi provocano l’usura non uniforme del battistrada dei pneumatici",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "In un veicolo a motore, gli ammortizzatori scarichi aumentano il rischio di rottura delle molle delle sospensioni",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "In un veicolo a motore, gli ammortizzatori scarichi provocano una diminuzione del comfort di marcia dei passeggeri",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "In un veicolo a motore, gli ammortizzatori scarichi peggiorano la tenuta di strada",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "In un veicolo, gli ammortizzatori scarichi provocano un anomalo funzionamento del motore",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "In un veicolo a motore, gli ammortizzatori scarichi provocano un maggior consumo di lubrificante",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "In un veicolo a motore, gli ammortizzatori scarichi, abbassando l’altezza da terra del telaio, migliorano la tenuta di strada del veicolo, specie in curva",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "In un veicolo a motore, gli ammortizzatori possono essere sostituiti con una sospensione rinforzata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Un veicolo a motore è dotato di sospensioni oppure di ammortizzatori, ma difficilmente di tutti e due",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Gli ammortizzatori di un veicolo, se sono del tipo a circuito sigillato, non necessitano di manutenzione",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "STERZO SERVOSTERZO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "In caso di mal funzionamento del servosterzo, lo sterzo diventa “pesante”",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "In caso di foratura di un pneumatico, lo sterzo tira nella direzione della ruota forata",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Al fine di garantire la sicurezza della circolazione occorre verificare periodicamente l'assenza di giochi anomali allo sterzo",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "La “durezza” dello sterzo può essere indice di insufficiente pressione dei pneumatici",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il servosterzo idraulico non funziona se il motore è spento",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Eccessivi giochi allo sterzo rendono imprecisa la traiettoria del veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "La convergenza delle ruote ha influenza sulla precisione della sterzata",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Se lo sterzo vibra è bene far controllare la bilanciatura delle ruote anteriori",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il servosterzo aiuta a controllare la traiettoria del veicolo in caso di foratura di un pneumatico",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il servosterzo migliora l'azione frenante del veicolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "In caso di foratura di un pneumatico, lo sterzo tira nella direzione opposta a quella della ruota forata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Se lo sterzo vibra si deve far controllare la bilanciatura delle ruote posteriori",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "La rottura del servosterzo si manifesta con un’eccessiva facilità di manovra dello sterzo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Il volante deve essere impugnato nella sua parte bassa, con entrambe le mani sotto le razze",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Il volante non può essere regolato in altezza",
+          "answer": "FALSO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "La precisione della sterzata non è influenzata dalle cattive condizioni delle sospensioni e degli ammortizzatori",
+          "answer": "FALSO"
+        },
+        {
+          "id": 17,
+          "number": 17,
+          "text": "La precisione della sterzata è influenzata dalla scarsa pressione dell’olio di lubrificazione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 18,
+          "number": 18,
+          "text": "La precisione della sterzata è influenzata dall’eccessiva temperatura del liquido di raffreddamento",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "IMPIANTO SCARICO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "La marmitta deteriorata aumenta l'inquinamento acustico prodotto dai veicoli a motore",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La marmitta deteriorata deve essere sostituita con altra di tipo approvato per quel tipo di veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "L’impianto di scarico ha lo scopo di convogliare i gas di scarico verso l’esterno dopo averne abbassato la tossicità",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "L’impianto di scarico ha lo scopo di convogliare i gas di scarico verso l’esterno dopo averne abbassato la pressione",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "L’impianto di scarico ha lo scopo di convogliare i gas di scarico verso l’esterno dopo averne abbassato la temperatura",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "L’impianto di scarico ha lo scopo di ridurre la rumorosità del veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "L’impianto di scarico ha lo scopo di ridurre l’inquinamento atmosferico causato dai gas di scarico del veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "L’impianto di scarico deve essere integralmente sostituito a ogni cambio di lubrificante",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "L’impianto di scarico dei veicoli elettrici necessita di manutenzione più frequente rispetto a quello dei veicoli con motore a scoppio",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Fuori dei centri abitati, i veicoli possono circolare anche senza silenziatore",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Se il tubo di scarico del silenziatore si fora e non si intende sostituirlo a breve, lo si può riparare avvolgendolo con lana di vetro e nastro isolante",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "La sostituzione del tubo di scarico può essere fatta anche personalmente, senza rivolgersi ad un’officina autorizzata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "E’ possibile modificare l’impianto di scarico, purché si autocertifichi che ciò non comporta aumenti del consumo di carburante",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "La manomissione dell’impianto di scarico non comporta alcuna sanzione, purché si circoli solo nei centri urbani",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "INTERRUTTORE EMERGENZA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Nei veicoli a motore a due ruote è possibile spegnere il motore anche tramite l'interruttore di emergenza posto sul manubrio",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Nei veicoli a motore a due ruote, per poter avviare il motore, è necessario che l'interruttore di emergenza posto sul manubrio sia posizionato su ON/Avviamento",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Nei veicoli a motore a due ruote, l'interruttore di emergenza permette lo spegnimento del motore senza staccare le mani dal manubrio",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Nei veicoli a motore a due ruote, l'interruttore di emergenza, permette lo spegnimento del motore qualora ci si arresti su strade a forti pendenze avendo le mani occupate sulle leve di comando",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "L'interruttore di emergenza di cui sono muniti i veicoli a motore a due ruote, se guasto, deve essere riparato al più presto",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Su un motociclo, per lo spegnimento del motore nelle situazioni ordinarie, è preferibile utilizzare la chiave di accensione anziché l’interruttore di emergenza",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Nei veicoli a motore a due ruote, l'interruttore di emergenza posto sul manubrio sostituisce il dispositivo di accensione a chiave",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Per facilitare lo spegnimento del motore, i veicoli a motore a due ruote sono equipaggiati di un interruttore d'emergenza posto sulla pedivella del cambio",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Nei veicoli a motore a due ruote, l'interruttore d'emergenza permette il blocco istantaneo delle ruote",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "L'interruttore di emergenza posto sul cavalletto laterale, serve per spegnere il motore del motociclo sulle strade in pendenza",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Per facilitare lo spegnimento del motore, i veicoli a motore a due ruote sono equipaggiati di un interruttore d'emergenza azionabile con la pressione del piede destro",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Nei veicoli a motore a due ruote, l'interruttore d'emergenza ha la funzione di freno di stazionamento",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Nei veicoli a motore a due ruote, l'interruttore d'emergenza è collegato con l’antifurto del veicolo",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "CATENA TRASMISSIONE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Ai fini della sicurezza della circolazione, nei veicoli a motore a due ruote è opportuno verificare periodicamente l'usura della catena di trasmissione",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La catena di trasmissione dei veicoli a motore a due ruote, se non lubrificata, può essere soggetta a rottura",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Nei veicoli a motore a due ruote, la catena di trasmissione collega il pignone motore alla corona della ruota",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Ai fini della sicurezza, nei veicoli a motore a due ruote, è opportuno verificare periodicamente che la catena di trasmissione sia ben lubrificata",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Nei veicoli a motore a due ruote, è opportuno verificare periodicamente la corretta tensione della catena di trasmissione",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Nei veicoli a motore a due ruote, la rottura improvvisa della catena di trasmissione può causare il bloccaggio della ruota posteriore, con conseguente perdita del controllo del veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Nei veicoli a motore a due ruote, se la catena di trasmissione mostra segni di usura occorre sostituirla",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Nei veicoli a motore a due ruote, la catena di trasmissione non necessita di lubrificazione perché è realizzata in acciaio autolubrificante",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Nei veicoli a motore a due ruote, la rottura della catena di trasmissione pregiudica la velocità di marcia, ma non la sicurezza",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Nei veicoli a motore a due ruote, se la catena di trasmissione mostra segni di usura occorre rinforzarla con filo di ferro di tipo idoneo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Nei veicoli a motore a due ruote, in caso di sostituzione della catena di trasmissione per usura, non è mai necessario sostituire anche il pignone motore e la corona della ruota",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Nei veicoli a motore a due ruote non è necessario il periodico controllo della tensione della catena di trasmissione, perché la stessa è dotata di tenditore automatico",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Nei veicoli a motore a due ruote, la catena di trasmissione deve essere pulita con detergente sgrassante, ma assolutamente non lubrificata per non far slittare il cambio",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Nei veicoli a motore a due ruote, è possibile sostituire il pignone motore e la corona della ruota in modo da modificare il rapporto di trasmissione",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "LIVELLO OLIO LIQUIDI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Nei veicoli a motore a due ruote, il livello dell'olio deve essere controllato a veicolo perfettamente orizzontale, poggiato con le ruote a terra e non sul cavalletto",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Sui motocicli è necessario verificare periodicamente i livelli di olio motore e liquido freni",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Sui motocicli, il livello del liquido freni si verifica controllando l'apposita vaschetta trasparente",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "In alcuni motori di motocicli, il livello dell'olio motore può essere controllato da un’apposita finestrella posta sulla coppa motore",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Sui motocicli, il livello del lubrificante va controllato con il veicolo in piano e dopo aver spento il motore da alcuni minuti",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Sui veicoli a motore a due ruote, non vi sono liquidi di cui occorre fare un controllo dei livelli perché i serbatoi sono sigillati",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Sui motocicli, il livello del l'olio motore deve essere controllato con il motore in funzione al minimo e la moto sistemata sul cavalletto",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "I motocicli non sono dotati di serbatoio del liquido freni perché la frenatura è di tipo puramente meccanico",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Sui motocicli raffreddati ad aria, il livello del liquido di raffreddamento può essere controllato da un’apposita finestrella posta tra le alettature del motore",
+          "answer": "FALSO"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1637 @@
+{
+  "id": 11,
+  "number": 11,
+  "topics": [
+    {
+      "name": "REGOLAZIONE CONDUCENTE VELOCITA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il conducente deve regolare la velocità in relazione alle caratteristiche del veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il conducente deve regolare la velocità in relazione allo stato del veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il conducente deve regolare la velocità in relazione al carico del veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il conducente deve regolare la velocità in relazione alle caratteristiche della strada",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il conducente deve regolare la velocità in relazione alle condizioni della strada",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il conducente deve regolare la velocità in relazione alle condizioni del traffico",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il conducente deve regolare la velocità in modo da non costituire pericolo di danno alle cose",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il conducente deve regolare la velocità in modo da non costituire pericolo per le persone",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il conducente deve regolare la velocità in modo da non costituire disordine per la circolazione",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il conducente deve regolare la velocità entro i limiti massimi consentiti",
+          "answer": "VERO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il conducente deve regolare la velocità in modo da rispettare le limitazioni imposte",
+          "answer": "VERO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il conducente deve regolare la velocità in relazione alle condizioni atmosferiche",
+          "answer": "VERO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Il conducente deve regolare la velocità tenendo conto esclusivamente dei limiti massimi",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Il conducente deve regolare la velocità in relazione alla propria abilità alla guida",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Il conducente deve regolare la velocità in relazione alla marca dei pneumatici",
+          "answer": "FALSO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "Il conducente deve regolare la velocità in relazione alla distanza del luogo da raggiungere",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "OBBLIGO REGOLAZIONE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il conducente deve sempre mantenere il controllo del veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il conducente deve sempre essere in grado di arrestare il veicolo in condizioni di sicurezza",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il conducente deve poter arrestare il veicolo nel campo di visibilità e in condizioni di sicurezza.",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "E' obbligatorio regolare la velocità nelle curve",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "E' obbligatorio regolare la velocità nei tratti di strada a visibilità limitata",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "E' obbligatorio regolare la velocità in prossimità delle intersezioni",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "E' obbligatorio regolare la velocità in prossimità delle scuole",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "E' obbligatorio regolare la velocità in prossimità di luoghi frequentati dai bambini",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "E' obbligatorio regolare la velocità nelle forti discese",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "E' obbligatorio regolare la velocità nei passaggi stretti",
+          "answer": "VERO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "E' obbligatorio regolare la velocità nei passaggi ingombrati",
+          "answer": "VERO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "E' obbligatorio regolare la velocità nelle ore notturne",
+          "answer": "VERO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "E' obbligatorio regolare la velocità nell'attraversamento di abitati",
+          "answer": "VERO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "E' obbligatorio regolare la velocità nei tratti di strada fiancheggiati da edifici",
+          "answer": "VERO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "E' obbligatorio ridurre la velocità quando sia difficoltoso l'incrocio con altri veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "E' obbligatorio regolare la velocità in caso di nebbia o foschia",
+          "answer": "VERO"
+        },
+        {
+          "id": 17,
+          "number": 17,
+          "text": "E' obbligatorio regolare la velocità nei tratti di strada coperti da neve",
+          "answer": "VERO"
+        },
+        {
+          "id": 18,
+          "number": 18,
+          "text": "E' obbligatorio regolare la velocità nei tratti di strada coperti da ghiaccio",
+          "answer": "VERO"
+        },
+        {
+          "id": 19,
+          "number": 19,
+          "text": "E' obbligatorio ridurre la velocità su strada a senso unico",
+          "answer": "FALSO"
+        },
+        {
+          "id": 20,
+          "number": 20,
+          "text": "E' obbligatorio ridurre la velocità fuori dai centri abitati",
+          "answer": "FALSO"
+        },
+        {
+          "id": 21,
+          "number": 21,
+          "text": "E' obbligatorio ridurre la velocità nelle strade provinciali",
+          "answer": "FALSO"
+        },
+        {
+          "id": 22,
+          "number": 22,
+          "text": "E' obbligatorio regolare la velocità nelle ore diurne ma non in quelle notturne",
+          "answer": "FALSO"
+        },
+        {
+          "id": 23,
+          "number": 23,
+          "text": "E' obbligatorio regolare la velocità nei rettilinei e non in curva",
+          "answer": "FALSO"
+        },
+        {
+          "id": 24,
+          "number": 24,
+          "text": "E' obbligatorio ridurre la velocità nelle strade in salita",
+          "answer": "FALSO"
+        },
+        {
+          "id": 25,
+          "number": 25,
+          "text": "E' obbligatorio ridurre la velocità in presenza di qualunque segnale stradale",
+          "answer": "FALSO"
+        },
+        {
+          "id": 26,
+          "number": 26,
+          "text": "E' obbligatorio ridurre la velocità solo in presenza degli agenti del traffico",
+          "answer": "FALSO"
+        },
+        {
+          "id": 27,
+          "number": 27,
+          "text": "E' obbligatorio regolare la velocità sulle strade extraurbane secondarie, ma non in quelle principali",
+          "answer": "FALSO"
+        },
+        {
+          "id": 28,
+          "number": 28,
+          "text": "E' obbligatorio ridurre la velocità solo se l'autovettura è scarica",
+          "answer": "FALSO"
+        },
+        {
+          "id": 29,
+          "number": 29,
+          "text": "E' obbligatorio ridurre la velocità in prossimità degli autovelox",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "RIDUZIONE VELOCITA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "E' obbligatorio ridurre la velocità e all'occorrenza fermarsi quando riesce malagevole l'incrocio con altri veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "E' obbligatorio ridurre la velocità e all'occorrenza fermarsi in prossimità degli attraversamenti pedonali",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "E' obbligatorio ridurre la velocità e all'occorrenza fermarsi quando i pedoni, che sono sul percorso, tardano a scansarsi",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "E' obbligatorio ridurre la velocità e all'occorrenza fermarsi quando i pedoni, che sono sul percorso, danno segni d'incertezza",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "E' obbligatorio ridurre la velocità e all'occorrenza fermarsi quando gli animali che si trovano sulla strada danno segni di spavento",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "E' obbligatorio ridurre la velocità e all'occorrenza fermarsi quando si rimane abbagliati",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "E' obbligatorio ridurre la velocità e all'occorrenza fermarsi in corrispondenza dei passi carrabili",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "E' obbligatorio ridurre la velocità e all'occorrenza fermarsi in prossimità delle fermate degli autobus",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "E' obbligatorio ridurre la velocità e all'occorrenza fermarsi ogni volta che si percorre un cavalcavia",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "E' obbligatorio ridurre la velocità e all'occorrenza fermarsi in prossimità degli autovelox",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "E' obbligatorio ridurre la velocità e all'occorrenza fermarsi in corrispondenza di qualunque segnale stradale",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "E' obbligatorio ridurre la velocità e all'occorrenza fermarsi all'uscita dei centri abitati",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "LIMITE VELOCITA GENERALI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il limite massimo di velocità per un'autovettura sulle autostrade è ordinariamente di 130 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il limite massimo di velocità per un'autovettura sulle strade extraurbane principali è ordinariamente di 110 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il limite massimo di velocità per un'autovettura sulle strade extraurbane secondarie è di 90 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il limite massimo di velocità per un'autovettura nei centri abitati è ordinariamente di 50 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il limite massimo di velocità per un autoveicolo fino a 3,5 tonnellate sulle autostrade è ordinariamente di 130 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il limite massimo di velocità per un autocarro fino a 3,5 tonnellate sulle strade extraurbane principali è di 110 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il limite massimo di velocità per un autoveicolo fino a 3,5 tonnellate sulle strade extraurbane secondarie è di 90 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il limite massimo di velocità per un motociclo nei centri abitati, è ordinariamente di 50 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il limite massimo di velocità per un'autovettura, in presenza di apposito segnale in tratti di autostrade con particolari caratteristiche, è di 150 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il limite massimo di velocità per un'autovettura in presenza di segnali su una strada urbana con particolari caratteristiche è di 70 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il limite massimo di velocità per un'autovettura in caso di precipitazioni atmosferiche sulle autostrade è di 110 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il limite massimo di velocità per un'autovettura in caso di precipitazioni atmosferiche su strade extraurbane principali è di 90 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Il limite massimo di velocità per i ciclomotori è di 45 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Il limite massimo di velocità per i quadricicli non leggeri, fuori dai centri urbani, è di 80 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Il limite massimo di velocità per una macchina agricola gommata è di 40 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "Il limite massimo di velocità per una macchina operatrice gommata è di 40 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 17,
+          "number": 17,
+          "text": "Il limite massimo di velocità per un'autovettura su una qualsiasi autostrada è di 150 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 18,
+          "number": 18,
+          "text": "Il limite massimo di velocità per un'autovettura su una strada extraurbana principale è di 90 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 19,
+          "number": 19,
+          "text": "Il limite massimo di velocità per un'autovettura su una strada extraurbana secondaria è di 70 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 20,
+          "number": 20,
+          "text": "Il limite massimo di velocità per un'autovettura nei centri abitati è sempre di 70 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 21,
+          "number": 21,
+          "text": "Il limite massimo di velocità per un'autovettura nei centri abitati è sempre di 50 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 22,
+          "number": 22,
+          "text": "Il limite massimo di velocità dei quadricicli fuori dai centri abitati è di 70 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 23,
+          "number": 23,
+          "text": "Il limite massimo di velocità degli autocarri nei centri abitati è di 40 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 24,
+          "number": 24,
+          "text": "Il limite massimo di velocità per un autocarro di massa complessiva fino a 3,5 tonnellate sulle autostrade è di 120 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 25,
+          "number": 25,
+          "text": "Il limite massimo di velocità per un autoveicolo fino a 3,5 tonnellate sulle strade extraurbane principali è di 80 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 26,
+          "number": 26,
+          "text": "Il limite massimo di velocità per un autoveicolo fino a 3,5 tonnellate nei centri abitati è di 40 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 27,
+          "number": 27,
+          "text": "Il limite massimo di velocità per qualsiasi veicolo nei centri abitati è di 60 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 28,
+          "number": 28,
+          "text": "Il limite massimo di velocità per una macchina agricola con pneumatici è di 50 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 29,
+          "number": 29,
+          "text": "Il limite massimo di velocità per una macchina operatrice gommata è di 50 km/h",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "LIMITI VELOCITA ETA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il limite di velocità sulle autostrade per coloro che hanno conseguito la patente da meno di 3 anni è di 100 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il limite di velocità sulle strade extraurbane principali per coloro che hanno conseguito la patente da meno di 3 anni è di 90 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Viaggiare ad alta velocità incide sul consumo di carburante e sull'inquinamento ambientale",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Brusche variazioni di velocità comportano maggior consumo di carburante",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "La velocità in curva incide sulla tenuta di strada del veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "L'eccessiva velocità in curva può determinare il ribaltamento del veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "I tratti di strada in curva debbono essere percorsi con il pedale della frizione abbassato",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il limite di velocità sulle autostrade per coloro che hanno conseguito la patente da meno di tre anni è di 110 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il limite di velocità sulle strade extraurbane principali per coloro che hanno conseguito la patente da meno di 3 anni è di 110 km/h",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "LIMITI STRADE EXTRAURBANE VELOCITA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il limite massimo di velocità sulle autostrade è ordinariamente di 130 km/h per le autovetture con carrello appendice",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il limite massimo di velocità sulle autostrade è di 80 km/h per le autovetture con rimorchio",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il limite massimo di velocità sulle autostrade è ordinariamente di 130 km/h per i motocicli",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il limite massimo di velocità sulle autostrade è ordinariamente di 130 km/h per autocaravan di massa complessiva fino a 3,5 tonnellate",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il limite massimo di velocità sulle autostrade è di 80 km/h per l'autovettura che traina un caravan",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il limite massimo di velocità sulle strade extraurbane principali è ordinariamente di 110 km/h per i motocicli",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il limite massimo di velocità sulle strade extraurbane principali è di 110 km/h per autovetture con carrello appendice",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il limite massimo di velocità sulle strade extraurbane principali è di 70 km/h per autovetture con rimorchio per trasporto imbarcazioni",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il limite massimo di velocità sulle strade extraurbane secondarie è di 90 km/h per i motocicli",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il limite massimo di velocità su strade extraurbane secondarie è di 70 km/h per autovettura che traina un caravan con massa complessiva di 900 chilogrammi.",
+          "answer": "VERO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il limite massimo di velocità sulle autostrade è di 130 km/h per le autovetture con rimorchio",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il limite massimo di velocità sulle autostrade è di 90 km/h per i motocicli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Il limite massimo di velocità sulle autostrade è di 90 km/h per autocaravan",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Il limite massimo di velocità sulle autostrade è di 70 km/h per autovettura che traina un caravan",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Il limite massimo di velocità sulle autostrade è di 120 km/h per autovettura con carrello appendice in caso di pioggia",
+          "answer": "FALSO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "Il limite massimo di velocità su strade extraurbane principali è di 100 km/h per i motocicli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 17,
+          "number": 17,
+          "text": "Il limite massimo di velocità sulle strade extraurbane principali è di 80 km/h per autovetture con rimorchio per trasporto di imbarcazioni",
+          "answer": "FALSO"
+        },
+        {
+          "id": 18,
+          "number": 18,
+          "text": "Il limite massimo di velocità sulle strade extraurbane secondarie è di 70 km/h per i motocicli",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "REGOLAZIONE VELOCITA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "La velocità dei veicoli deve essere regolata in modo da non causare intralcio alla circolazione",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "E' obbligatorio ridurre la velocità e all'occorrenza fermarsi negli incroci, per far passare i veicoli cui spetti la precedenza",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "E' obbligatorio ridurre la velocità e all'occorrenza fermarsi da mezz'ora prima del tramonto a mezz'ora dopo il sorgere del sole",
+          "answer": "FALSO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Si è tenuti a regolare la velocità in funzione del tipo di alimentazione del motore",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Si è tenuti a regolare la velocità in funzione della velocità dei veicoli che seguono",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Si è tenuti a regolare la velocità in funzione del tipo di cambio di velocità",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "DOVERI VELOCITA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "La velocità deve essere moderata nei tratti di strada a visuale non libera",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Si deve tenere una velocità che non costituisca pericolo per la sicurezza della circolazione",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Si deve tenere una velocità che consenta di intervenire con sicurezza in caso di imprevisti",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Si deve tenere una velocità adeguata alle proprie condizioni psicofisiche",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "E' obbligo del conducente regolare la velocità in relazione al carico del veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Si deve tenere una velocità regolata in funzione del tempo che abbiamo a disposizione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "La velocità deve essere moderata fuori dai centri abitati",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "NORME VELOCITA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "In presenza di apposito segnale, il limite massimo di velocità consentito può essere di 150 km/h su tratti di autostrade con particolari caratteristiche",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Salvo diversa segnalazione, il limite massimo di velocità consentito è di 130 km/h sulle autostrade",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Salvo diversa segnalazione, il limite massimo di velocità consentito è di 50 km/h nei centri abitati",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Salvo diversa segnalazione, per i ciclomotori il limite massimo di velocità consentito è di 45 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Salvo diversa segnalazione, il limite massimo di velocità consentito per macchine agricole e macchine operatrici con pneumatici è di 40 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Salvo diversa segnalazione, il limite massimo di velocità consentito sulle autostrade è di 110 km/h in caso di pioggia",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Salvo diversa segnalazione, il limite massimo di velocità consentito su strade extraurbane principali è di 90 km/h in caso di grandine",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "In presenza di appositi segnali, il limite massimo di velocità consentito nei centri abitati su strade con particolari caratteristiche è di 70 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Salvo diversa segnalazione, il limite massimo di velocità consentito sulle strade extraurbane principali è di 110 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Su strade extraurbane principali il limite massimo di velocità è di 110 km/h per le autovetture",
+          "answer": "VERO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Su strade extraurbane principali il limite massimo di velocità è di 70 km/h per autovettura che traina caravan da 900 chilogrammi",
+          "answer": "VERO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Su strade extraurbane principali il limite massimo di velocità è di 110 km/h per autoveicoli fino a 3,5t",
+          "answer": "VERO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Su strade extraurbane principali il limite massimo di velocità è di 70 km/h per autotreni",
+          "answer": "VERO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Salvo diversa segnalazione, il limite massimo di velocità consentito sulle strade urbane è di 80 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Salvo diversa segnalazione, il limite massimo di velocità consentito per i quadricicli non leggeri è di 70 km/h.",
+          "answer": "FALSO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "Il limite massimo di velocità consentito su qualsiasi autostrada è di 150 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 17,
+          "number": 17,
+          "text": "Su strade extraurbane principali il limite massimo di velocità è di 100 km/h per autocarri di massa complessiva fino a 3,5 t",
+          "answer": "FALSO"
+        },
+        {
+          "id": 18,
+          "number": 18,
+          "text": "Su strade extraurbane principali il limite massimo di velocità è di 100 km/h per autocaravan di massa complessiva fino a 3,5 t",
+          "answer": "FALSO"
+        },
+        {
+          "id": 19,
+          "number": 19,
+          "text": "Su strade extraurbane principali il limite massimo di velocità è di 80 km/h per autovetture con rimorchio leggero",
+          "answer": "FALSO"
+        },
+        {
+          "id": 20,
+          "number": 20,
+          "text": "Su strade extraurbane principali il limite massimo di velocità è di 100 km/h per motocicli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 21,
+          "number": 21,
+          "text": "Su strade extraurbane principali il limite massimo di velocità è di 100 km/h per le autovetture con carrello appendice",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "STRADE EXTRAURBANE SECONDARIE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il limite massimo di velocità su strade extraurbane secondarie è di 90 km/h per motocicli",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il limite massimo di velocità su strade extraurbane secondarie è di 90 km/h per autovetture con carrello appendice",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il limite massimo di velocità su strade extraurbane secondarie è di 70 km/h per autovetture con rimorchio per trasporto di imbarcazioni o simili",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il limite massimo di velocità su strade extraurbane secondarie è di 90 km/h per autocaravan di massa complessiva fino a 3,5t",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il limite massimo di velocità su strade extraurbane secondarie è di 90 km/h per autocarri di massa complessiva fino a 3,5t",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il limite massimo di velocità su strade extraurbane secondarie è di 70 km/h per autotreni",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il limite massimo di velocità su strade extraurbane secondarie è di 70 km/h per i ciclomotori",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il limite massimo di velocità su strade extraurbane secondarie è di 90 km/h per i quadricicli non leggeri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il limite massimo di velocità su strade extraurbane secondarie è di 80 km/h per motocicli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il limite massimo di velocità su strade extraurbane secondarie è di 100 km/h per le autovetture",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il limite massimo di velocità su strade extraurbane secondarie è di 80 km/h per autovettura che traina caravan da 750 chilogrammi",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il limite massimo di velocità su strade extraurbane secondarie è di 100 km/h per autoveicoli fino a 3,5 tonnellate",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Su strade extraurbane secondarie il limite massimo di velocità è di 80 km/h per autovetture con carrello appendice",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "CONTRASSEGNI VELOCITA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "I contrassegni rappresentati in figura sono applicati sulla parte posteriore di alcune categorie di veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "I contrassegni rappresentati in figura indicano le velocità massime consentite al veicolo sul quale sono applicati",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "I contrassegni rappresentati in figura sono applicati ad alcuni autobus",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "La velocità deve essere diminuita in caso di traffico misto (presenza di veicoli lenti e veloci o di animali e pedoni che occupano la strada)",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Si deve regolare la velocità in base alle condizioni del fondo stradale (presenza di buche, sconnessioni, fogliame bagnato.)",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "I contrassegni rappresentati in figura sono applicati su autocarri di massa complessiva fino a 3,5 tonnellate",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "I contrassegni rappresentati in figura sono applicati su autocaravan di massa totale fino a 3,5 tonnellate",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "I contrassegni rappresentati in figura sono applicati sui motocicli di cilindrata superiore a 150 cm3",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "MODERAZIONE VELOCITA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "La velocità deve essere particolarmente moderata in prossimità di un incrocio",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La velocità deve essere particolarmente moderata nelle strettoie",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "La velocità deve essere particolarmente moderata quando risulta difficoltoso l'incrocio con altri veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "La velocità deve essere particolarmente moderata nei tratti di strada in cui manca la visibilità (curve, dossi)",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "La velocità deve essere particolarmente moderata quando, in mancanza di marciapiedi, i pedoni occupano la carreggiata",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Si deve diminuire la velocità quando la strada è viscida, a causa di acqua, neve, ghiaccio, foglie o fango",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "La velocità deve essere particolarmente moderata subito dopo il tramonto del sole",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "La velocità deve essere particolarmente moderata subito dopo un incrocio",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Si deve regolare la velocità in base alla fretta del conducente",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Si deve tenere una velocità adeguata solo alle nostre condizioni di salute",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Si deve tenere una velocità sempre superiore a 30 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Si deve diminuire la velocità quando si è seguiti da un autobus di linea",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "DIMINUZIONE VELOCITA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Si deve regolare la velocità in base allo stato di manutenzione e pulizia della strada",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La velocità deve essere diminuita in caso di forte vento laterale",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "La velocità va diminuita in caso di abbagliamento dovuto al sole",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Sulle autostrade e sulle strade extraurbane principali, in caso di nebbia fitta, con visibilità inferiore a 100 m, possono essere imposti limiti massimi temporanei di velocità, non superiori a 50 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Salvo diversa segnalazione, il limite massimo di velocità sulle strade extraurbane principali è di 100 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Salvo diversa segnalazione, il limite massimo di velocità nei centri abitati è di 60 km/h, valido fino ad un chilometro dopo l'uscita del paese",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Si deve diminuire la velocità ogni qualvolta si incontra un segnale stradale di indicazione",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "LIMITI PARTICOLARI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Sulle autostrade, il limite massimo di velocità è di 80 km/h per le autovetture che trainano un rimorchio per il trasporto di cavalli",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il limite massimo di velocità sulle strade extraurbane secondarie è di 70 km/h per le autovetture che trainano un rimorchio per il trasporto di motocicli",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Si deve, in particolare, regolare la velocità in presenza di lavori in corso",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Si deve, in particolare, regolare la velocità se si incontra sulla strada il segnale di veicolo fermo (triangolo mobile di pericolo)",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Quando si viaggia per file parallele, è possibile che nella corsia di destra si circoli ad una velocità superiore a quella di sinistra",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Lungo le corsie di canalizzazione, è possibile che nella corsia di destra si circoli ad una velocità superiore a quella di sinistra",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Quando il traffico risulta canalizzato, è possibile che nella corsia di destra si circoli ad una velocità superiore a quella di sinistra",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Sulle autostrade a quattro corsie è consentito viaggiare fino a 170 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Sulle autostrade è consentito superare, nelle ore notturne, la velocità di 130 km/h, purché si usino i proiettori a luce abbagliante",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "In autostrada, nella corsia riservata al sorpasso, non è consentito superare la velocità di 110 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Nelle autostrade, il limite massimo di velocità è di 150 km/h nelle ore diurne e di 130 km/h in quelle notturne",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Sulle strade extraurbane principali, che abbiano particolari caratteristiche costruttive e di sicurezza, è possibile che il limite massimo di velocità sia di 130 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Sulle strade extraurbane principali è consentito superare la velocità di 110 km/h, ma solo nei tratti di strada in discesa",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Il limite massimo di velocità sulle strade extraurbane secondarie è di 90 km/h per le autovetture che trainano un rimorchio per il trasporto di gommoni o alianti",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Sulle strade extraurbane secondarie il limite massimo di velocità per le macchine agricole e le macchine operatrici è di 70 km/h, se hanno in funzione il dispositivo a luce gialla lampeggiante",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "VELOCITA INCROCI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Se si attraversa ad alta velocità un incrocio avendo diritto di precedenza, in caso di incidente, non può escludersi un concorso di colpa",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "I limiti massimi di velocità vigenti sulle autostrade e sulle strade extraurbane non sono identici in tutti gli stati d'Europa",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Se si attraversa un incrocio a forte velocità avendo il diritto di precedenza, in caso di incidente si è completamente privi di responsabilità",
+          "answer": "FALSO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Se si attraversa ad alta velocità un incrocio in cui si ha precedenza, in caso di incidente la responsabilità sarà solo del conducente del veicolo proveniente dalla strada senza diritto di precedenza",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Se si attraversa un incrocio con diritto di precedenza, non si ha alcun obbligo di rallentare",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Se si attraversa ad alta velocità un incrocio con precedenza, in caso di incidente la responsabilità sarà del conducente del veicolo che ha impegnato per primo l'incrocio",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "PERICOLO VELOCITA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "In caso di arresto forzato di un veicolo sui binari di un passaggio a livello, bisogna spostarlo, spingendolo quanto prima fuori dai binari",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "In caso di arresto forzato di un veicolo sui binari di un passaggio a livello, se non è possibile spostarlo subito dai binari, bisogna far scendere immediatamente tutte le persone che si trovano a bordo, e avvisare la stazione ferroviaria",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "In caso di arresto forzato del veicolo sui binari ferroviari di un passaggio a livello, bisogna fare in modo che i conducenti dei veicoli su rotaie siano avvisati in tempo utile del pericolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Se si percorre una lunga discesa con il cambio in folle e a motore spento, diventa difficoltoso muovere lo sterzo se il veicolo è dotato di servosterzo",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Se si percorre una lunga discesa con il cambio in folle e a motore spento, diventa difficoltoso frenare se il veicolo è dotato di servofreno",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Nei veicoli dotati di servofreno, se si percorre una lunga discesa con il cambio in folle e a motore spento, aumenta il rischio di provocare incidenti",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Nei veicoli dotati di servosterzo, se si percorre una lunga discesa con il cambio in folle e a motore spento, diventa difficoltoso girare rapidamente lo sterzo per schivare un ostacolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Nei veicoli dotati di servofreno, se si percorre una lunga discesa con il cambio in folle e a motore spento, aumenta pericolosamente lo spazio di frenatura",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Nei veicoli dotati di servofreno, se si percorre una lunga discesa con il cambio in folle e a motore spento, diventa sempre più difficoltoso arrestare il veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Se si percorre una lunga discesa con il cambio in folle e a motore spento, si ha un sovraccarico di corrente elettrica",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Se si percorre una lunga discesa con il cambio in folle e a motore spento, si può avere un'anomalia al differenziale",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Per una maggiore sicurezza, è conveniente percorrere le lunghe discese con il cambio in folle e a motore spento, risparmiando così anche carburante",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Se si percorre una lunga discesa con il cambio in folle e a motore spento, conviene estrarre la chiave di accensione del veicolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Nei veicoli dotati di servofreno a depressione, se si percorre una lunga discesa con il cambio in folle e a motore spento, si ottiene la stessa forza frenante che si ha con il motore acceso",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "PALLONE CARREGGIATA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "In un centro abitato, se si vede un pallone rotolare sulla carreggiata, bisogna diminuire subito la velocità",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "In un centro abitato, se si vede un pallone rotolare sulla carreggiata, bisogna rallentare per potersi fermare, se necessario",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "In un centro abitato, se si vede un pallone rotolare sulla carreggiata, bisogna prevedere anche il possibile attraversamento della strada da parte di un bambino",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "In un centro abitato, se si vede un pallone rotolare sulla carreggiata, bisogna rallentare progressivamente, per evitare di essere tamponati dal veicolo che segue",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "In un centro abitato, se si vede un pallone rotolare sulla carreggiata, bisogna sterzare bruscamente",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "In una strada a doppio senso di circolazione, se si vede un pallone rotolare sulla carreggiata, bisogna scansarlo, anche invadendo la corsia opposta",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "In un centro abitato, se si vede un pallone rotolare sulla carreggiata, non occorre rallentare, per evitare di essere tamponati dal veicolo che segue",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "In un centro abitato, se si vede un pallone rotolare sulla carreggiata, bisogna azionare immediatamente la segnalazione luminosa di pericolo",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "MACCHINE PARCHEGGIATE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Passare molto vicino ad un'auto parcheggiata, a bordo della quale si trovano ancora persone, può essere pericoloso, per la possibile apertura imprudente delle portiere",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Può essere pericoloso circolare troppo vicino alle auto parcheggiate, perché potrebbero impedire la vista di un disabile in carrozzella o di un pedone che spinge un passeggino per bambini, che sono in procinto di attraversare",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Passare molto vicino ad un'auto parcheggiata, a bordo della quale si trovano ancora persone, non rappresenta un grave pericolo se avviene a bassa velocità",
+          "answer": "FALSO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Passare molto vicino ad un'auto parcheggiata, a bordo della quale si trovano ancora persone, è pericoloso solo se una delle portiere risulta già aperta",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Passare molto vicino ad un'auto parcheggiata, a bordo della quale si trovano ancora persone, è pericoloso solo se il conducente ed alcuni passeggeri sono già scesi",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Passare molto vicino ad un'auto parcheggiata, a bordo della quale si trovano ancora persone, può essere pericoloso, solo se si viaggia ad alta velocità",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "COMPORTAMENTI PASSAGGIO LIVELLO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Nel caso in cui, a un passaggio a livello, ci si trova ancora sui binari col proprio veicolo quando le barriere cominciano a chiudersi, occorre mantenere la calma e sgomberare in qualunque modo la sede ferroviaria",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Nel caso in cui, a un passaggio a livello, ci si trova ancora sui binari col proprio veicolo quando le barriere cominciano a chiudersi, occorre sgomberare in qualunque modo la sede ferroviaria, se necessario anche sfondando le barriere",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Nel caso in cui, per un guasto al veicolo, si rimane bloccati sulla sede ferroviaria di un passaggio a livello, occorre adoperarsi per rimuovere il veicolo al più presto, ad esempio facendosi trainare da altri utenti",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Nel caso in cui, per un guasto alla propria autovettura, si rimane bloccati sulla sede ferroviaria di un passaggio a livello, occorre adoperarsi per rimuovere il veicolo al più presto, ad esempio facendosi aiutare da altri utenti a spingere il veicolo fuori dalla linea ferroviaria",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Ai passaggi a livello occorre usare la massima prudenza e moderare la velocità, per evitare situazioni di pericolo che comportino il danneggiamento delle attrezzature",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Ai passaggi a livello occorre usare la massima prudenza e moderare la velocità, per evitare situazioni di pericolo che comportino la collisione con le barriere del passaggio stesso",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Attraversare un passaggio a livello senza rispettare tutte le norme previste, può mettere in pericolo l’incolumità di molte persone che viaggino su un treno in transito",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Attraversare un passaggio a livello con manovra azzardata per guadagnare tempo, può essere un pericolo per molti individui, oltre che per il conducente",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Nel caso in cui un veicolo rimanga fermo tra le barriere chiuse del passaggio a livello occorre adoperarsi in ogni modo per presegnalare il pericolo a eventuali treni in transito",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Nel caso in cui, a un passaggio a livello, ci si trova ancora sui binari col proprio veicolo quando le barriere cominciano a chiudersi, occorre scendere e abbandonare rapidamente il veicolo per mettersi in salvo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Nel caso in cui, a un passaggio a livello, ci si trova ancora sui binari col proprio veicolo quando le barriere cominciano a chiudersi, se si sta trainando un rimorchio occorre sganciarlo rapidamente e abbandonarlo sui binari per salvare almeno la motrice",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Nel caso in cui, per un guasto al veicolo, si rimane bloccati sulla sede ferroviaria di un passaggio a livello, occorre scaricare rapidamente il veicolo per salvare almeno il carico",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Nel caso in cui, per un guasto alla propria autovettura, si rimane bloccati sulla sede ferroviaria di un passaggio a livello, occorre svuotare rapidamente il serbatoio per evitare incendi in caso di collisione col treno",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "I passaggi a livello vanno affrontati a velocità molto elevata per evitare di rimanere bloccati sulla linea ferroviaria",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "I passaggi a livello vanno affrontati a velocità molto elevata per essere in grado di sfondare le barriere se non si è in grado di fermarsi per tempo a barriere abbassate",
+          "answer": "FALSO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "Attraversare un passaggio a livello senza rispettare tutte le norme previste, comporta esclusivamente una lieve sanzione amministrativa in quanto non comporta reali pericoli per gli altri utenti",
+          "answer": "FALSO"
+        },
+        {
+          "id": 17,
+          "number": 17,
+          "text": "Attraversare un passaggio a livello con manovra azzardata per guadagnare tempo, può essere pericoloso solo nelle ore notturne",
+          "answer": "FALSO"
+        },
+        {
+          "id": 18,
+          "number": 18,
+          "text": "Nel caso in cui un veicolo rimanga fermo tra le barriere chiuse del passaggio a livello, unico obbligo del conducente è quello di spegnere il motore e invitare eventuali passeggeri a scendere dal veicolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 19,
+          "number": 19,
+          "text": "Nel caso in cui un veicolo rimanga fermo tra le barriere chiuse del passaggio a livello occorre allontanarsi di almeno cento metri il prima possibile",
+          "answer": "FALSO"
+        },
+        {
+          "id": 20,
+          "number": 20,
+          "text": "In caso di tamponamento tra veicoli in corrispondenza di un passaggio a livello, non si devono spostare i veicoli dai binari qualora vi siano stati feriti",
+          "answer": "FALSO"
+        }
+      ]
+    }
+  ]
+}

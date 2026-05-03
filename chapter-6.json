@@ -1,0 +1,1701 @@
+{
+  "id": 6,
+  "number": 6,
+  "topics": [
+    {
+      "name": "STRISCIA DISCONTINUA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "La striscia bianca discontinua in figura può essere superata",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La striscia bianca discontinua in figura divide la carreggiata in due corsie",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Nelle strade a doppio senso con due corsie la striscia bianca discontinua in figura divide i sensi di marcia",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "La striscia bianca discontinua in figura consente, in caso si voglia sorpassare, di occupare momentaneamente l'altra corsia di marcia",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "La striscia bianca discontinua in figura consente l'inversione di marcia, in condizioni di sicurezza, se la strada è a doppio senso",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "La striscia bianca discontinua in figura consente la svolta a sinistra",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "In una carreggiata a senso unico, la striscia bianca discontinua in figura serve a delimitare le corsie",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "La striscia bianca discontinua in figura, nelle strade a senso unico, divide le corsie",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "La striscia bianca discontinua in figura consente di circolare stando a cavallo di essa",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "La striscia bianca discontinua in figura divide la strada da una pista ciclabile",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "La striscia bianca discontinua in figura si trova in vicinanza di tutti i passaggi a livello",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "La striscia bianca discontinua in figura può essere sostituita da una serie di \"chiodi\" per segnaletica stradale",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "La striscia bianca discontinua in figura consente l'inversione di marcia nelle strade a senso unico",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "La striscia bianca discontinua in figura divide la strada in due carreggiate, ognuna a doppio senso",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "La striscia bianca discontinua in figura si trova solo nelle strade a senso unico",
+          "answer": "FALSO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "La striscia bianca discontinua in figura nelle strade a senso unico è posta nei dossi, per dividere i due sensi di marcia",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "STRISCE STRADA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Le strisce lungo il centro della carreggiata possono essere superate se discontinue (tratteggiate)",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Le strisce lungo il centro della carreggiata non possono essere superate se continue",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "La striscia di mezzo in figura consente il sorpasso senza superarla, purché non vi siano motivi che lo vietino",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "La doppia striscia in figura non può essere superata, ma si può circolare stando a cavallo di essa",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Le strisce lungo il centro della carreggiata possono essere bianche o azzurre",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "La striscia discontinua in figura può essere sostituita con alcuni \"chiodi\" o catadiottri, messi a distanza di 50 centimetri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "La striscia di mezzo in figura non consente il sorpasso in ogni caso",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "DOPPIA STRISCIA CONTINUA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "La doppia striscia continua in figura serve a dividere i sensi di marcia, sulle strade a doppio senso di circolazione",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La doppia striscia continua in figura non può essere superata",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "La doppia striscia continua in figura permette il sorpasso, se consentito, senza superarla",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "La doppia striscia continua in figura non consente l'inversione del senso di marcia",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "La doppia striscia continua in figura non consente di svoltare a sinistra",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "La doppia striscia continua in figura si può trovare ai bordi della strada, per segnalare i margini",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "La doppia striscia continua in figura indica che si può viaggiare per file parallele",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "La doppia striscia continua in figura indica il punto in cui i conducenti si debbono arrestare per la presenza del segnale di STOP",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "La doppia striscia continua in figura è di colore azzurro nei parcheggi a pagamento",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "La doppia striscia continua in figura può essere superata",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "STRISCE CURVE DISCONTINUE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Le strisce di guida in figura, sono strisce curve discontinue (tratteggiate) di colore bianco",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Le strisce di guida in figura, di norma, si trovano dove la svolta a sinistra si effettua lasciando alla nostra destra il centro dell'incrocio",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Le strisce di guida in figura debbono essere lasciate alla sinistra del veicolo quando si svolta a sinistra",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Le strisce di guida in figura servono ad effettuare la svolta in modo corretto, senza prendere contro mano la strada di sinistra",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Le strisce di guida in figura debbono essere lasciate sempre alla destra del veicolo quando si svolta a destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Le strisce di guida in figura non possono essere superate dai veicoli che proseguono diritto",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Le strisce di guida in figura delimitano un'isola di traffico",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FRECCE DIREZIONALI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Le frecce direzionali in figura si trovano all'interno delle corsie, prima di un incrocio",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Le frecce direzionali in figura indicano ai conducenti le direzioni consentite all'incrocio",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Le frecce direzionali in figura consentono di immettersi nella corsia scelta quando le strisce sono ancora discontinue (tratteggiate)",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Le frecce direzionali in figura obbligano a seguire la direzione indicata se le strisce di corsia sono continue",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Le frecce direzionali in figura sono a freccia combinata diritta-destra per corsie destinate a chi deve proseguire diritto o a destra",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Le frecce direzionali in figura possono essere completate da scritte sulla pavimentazione che indicano la località raggiungibile",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Le frecce direzionali in figura segnalano le direzioni permesse",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Le frecce direzionali in figura obbligano a seguire la direzione indicata, anche se le strisce di corsia sono discontinue (tratteggiate)",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Le frecce direzionali in figura indicano che si è vicino ad una corsia per la sosta d'emergenza",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Le frecce direzionali in figura ci consentono di cambiare corsia se le strisce sono continue",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Le frecce direzionali in figura sono di colore azzurro per indicare un parcheggio a pagamento",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Le frecce direzionali in figura sono di colore giallo nelle strade dove è vietata la sosta",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Le frecce direzionali in figura sono di colore blu nelle autostrade",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "ISOLE TRAFFICO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "L'isola di traffico in figura indica un tratto di strada vietato al transito ed alla sosta dei veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "L'isola di traffico in figura è realizzata con strisce bianche oblique",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "L'isola di traffico in figura indica una parte della strada su cui non si può circolare",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "In presenza dell'isola di traffico rappresentata in figura il veicolo C deve svoltare a destra",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "In presenza dell'isola di traffico rappresentata in figura il veicolo B deve svoltare a destra",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "In presenza dell'isola di traffico rappresentata in figura il veicolo A deve andare diritto",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "L'isola di traffico in figura può anche essere realizzata con strisce azzurre trasversali",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "L'isola di traffico in figura indica una zona dove è possibile la sosta dei veicoli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "L'isola di traffico in figura indica una parte della carreggiata sulla quale si può sostare solo per 30 minuti",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "In presenza dell'isola di traffico rappresentata in figura il veicolo C può andare in qualsiasi direzione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "In presenza dell'isola di traffico rappresentata in figura il veicolo B può svoltare a sinistra, dando la precedenza al veicolo A",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "In presenza dell'isola di traffico rappresentata in figura il veicolo A può svoltare a sinistra, dando la precedenza al veicolo C",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "STRISCIA CONTINUA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Rispetto al veicolo che procede nel senso della freccia, la striscia continua centrale in figura si trova prima di una curva",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Rispetto al veicolo che procede nel senso della freccia, la striscia continua centrale in figura si trova sul tratto in salita di un dosso",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Rispetto al veicolo che procede nel senso della freccia, la striscia continua centrale in figura si trova prima di un incrocio",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il veicolo in figura non può superare la striscia continua centrale",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Rispetto al veicolo che procede nel senso della freccia, la striscia continua centrale in figura si trova, di norma, su strade a senso unico di circolazione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Rispetto al veicolo che procede nel senso della freccia, la striscia continua centrale in figura si trova ogni volta che si supera il tratto in discesa di un dosso",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Rispetto al veicolo che procede nel senso della freccia, la striscia continua centrale in figura si trova ogni volta che si supera un passaggio a livello",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Rispetto al veicolo che procede nel senso della freccia, la striscia continua centrale in figura consente l'inversione del senso di marcia",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il veicolo in figura può effettuare un sorpasso anche superando la striscia continua centrale",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "STRISCIA DISCONTINUA CENTRALE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Rispetto al veicolo che procede nel senso della freccia, la striscia discontinua in figura si trova subito dopo una curva",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Rispetto al veicolo che procede nel senso della freccia, la striscia discontinua in figura consente di effettuare un sorpasso anche superando tutte e due le strisce",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Rispetto al veicolo che procede nel senso della freccia, la striscia discontinua in figura si trova dopo un passaggio a livello",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Rispetto al veicolo che procede nel senso della freccia, la striscia discontinua in figura si può trovare nel tratto in discesa di un dosso",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Rispetto al veicolo che procede nel senso della freccia, la striscia discontinua in figura consente anche al veicolo che viene di fronte di superare le strisce",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Rispetto al veicolo che procede nel senso della freccia, la striscia discontinua in figura si trova, di norma, su strade a senso unico di circolazione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Rispetto al veicolo che procede nel senso della freccia, la striscia discontinua in figura si trova sul tratto in salita di un dosso",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Rispetto al veicolo che procede nel senso della freccia, la striscia discontinua in figura si trova subito prima di un incrocio",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Rispetto al veicolo che procede nel senso della freccia, la striscia discontinua in figura si trova prima di una curva",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "SEGNI GIALLI NERI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "I segni gialli e neri in figura dipinti sul bordo del marciapiede indicano un divieto di sosta",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "I segni gialli e neri in figura sono posti lungo la parte verticale del marciapiede",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "I segni gialli e neri in figura dipinti sul bordo del marciapiede indicano che su quel lato della strada non è possibile sostare",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "I segni gialli e neri in figura dipinti sul bordo del marciapiede consentono la fermata",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "I segni gialli e neri in figura dipinti sul bordo del marciapiede indicano che la sosta è consentita solo agli autobus",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "I segni gialli e neri in figura dipinti sul bordo del marciapiede segnalano un ostacolo al centro della carreggiata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "I segni gialli e neri in figura dipinti sul bordo del marciapiede avvertono i pedoni di fare attenzione al gradino",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "I segni gialli e neri in figura dipinti sul bordo del marciapiede indicano che è vietata anche la fermata",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FERMATA AUTOBUS",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "La segnaletica in figura indica una zona per la fermata degli autobus in servizio pubblico di linea",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La segnaletica in figura indica lo spazio per la fermata di autobus e filobus in servizio pubblico di linea",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "La striscia a zig zag della segnaletica in figura serve agli autobus per facilitare la manovra di accostamento e per ripartire",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "La segnaletica in figura vieta la sosta ma non la fermata anche nelle parti con striscia gialla a zig zag",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "La segnaletica in figura indica lo spazio per la fermata di autosnodati in servizio pubblico di linea",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "La segnaletica in figura indica lo spazio riservato alla sosta anche dei taxi",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "La segnaletica in figura non consente alle autovetture di circolare all'interno dell'area segnata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "La segnaletica in figura non consente la sosta 20 metri prima della striscia gialla a zig zag",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "La segnaletica in figura vieta agli autocarri di circolare all'interno dell'area segnata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "La segnaletica in figura può anche essere realizzata con strisce di colore bianco",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "La segnaletica in figura consente la sosta delle autovetture dalle ore 20.00 alle ore 8.00",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "STRISCE GUIDA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "In presenza delle strisce di guida in figura il veicolo C può andare diritto",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "In presenza delle strisce di guida in figura il veicolo B può svoltare a sinistra, dando però la precedenza al veicolo A",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "In presenza delle strisce di guida in figura il veicolo A può andare in qualsiasi direzione",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "In presenza delle strisce di guida in figura il veicolo C deve svoltare a destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "In presenza delle strisce di guida in figura il veicolo B deve svoltare a destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "In presenza delle strisce di guida in figura il veicolo A deve andare diritto",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "CORSIE ARRESTO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Tutte e tre le corsie rappresentate in figura consentono al conducente di proseguire dritto",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La corsia di sinistra rappresentata in figura consente al conducente di proseguire dritto o svoltare a sinistra",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "La corsia di mezzo rappresentata in figura consente al conducente solo di proseguire diritto",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "La corsia di destra rappresentata in figura consente al conducente di proseguire diritto o svoltare a destra",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "E' possibile cambiare corsia finché le strisce sono ancora discontinue (tratteggiate)",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il veicolo rappresentato in figura può svoltare a sinistra rimanendo nella stessa corsia",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "La corsia di sinistra rappresentata in figura consente al conducente solo di svoltare a sinistra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "La corsia di destra rappresentata in figura è riservata ai veicoli lenti",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "La corsia di destra rappresentata in figura consente al conducente solo di svoltare a destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Con la segnaletica rappresentata in figura è consentito al conducente cambiare corsia anche superando la striscia continua",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "CORSIE PRESELEZIONE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Le corsie A, B e C rappresentate in figura non consentono al conducente di proseguire diritto",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La corsia A, rappresentata in figura, consente al conducente di svoltare solo a sinistra",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Con la segnaletica indicata in figura è consentito al conducente cambiare corsia dove le strisce di corsia sono ancora discontinue(tratteggiate)",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Le corsie A,B e C rappresentate in figura sono a doppio senso di circolazione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Le corsie A, B e C rappresentate in figura consentono al conducente di andare in tutte le direzioni",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "La corsia B rappresentata in figura consente al conducente di svoltare e di proseguire diritto",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "CORSIE PRESELEZIONE STRADA DOPPIO SENSO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "La corsia A rappresentata in figura consente al conducente solo di svoltare a sinistra",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La corsia B rappresentata in figura consente al conducente di proseguire diritto e di svoltare a sinistra",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "In presenza della segnaletica in figura, la corsia C è l'unica che consente di svoltare a destra.",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "In presenza della segnaletica in figura è consentito cambiare corsia fino a che le strisce sono ancora discontinue(tratteggiate)",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Tutte e tre le corsie rappresentate in figura consentono al conducente di proseguire diritto",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "In presenza della segnaletica in figura, la corsia A è l'unica che consente di svoltare a sinistra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "La corsia B rappresentata in figura consente al conducente solo di proseguire diritto",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "La corsia C rappresentata in figura consente al conducente solo la svolta a destra",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "BORDO MARCIAPIEDE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il bordo del marciapiede come dipinto in figura vieta la sosta anche ai taxi",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il bordo del marciapiede dipinto come in figura indica che nessun veicolo può sostare",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il bordo del marciapiede dipinto come in figura indica che non si può sostare lungo quel tratto",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il bordo del marciapiede dipinto come in figura indica che la sosta è consentita solo a pagamento",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il bordo del marciapiede dipinto come in figura indica che la sosta è consentita solo per un'ora",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il bordo del marciapiede dipinto come in figura indica la presenza di lavori in corso",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il bordo del marciapiede dipinto come in figura indica una strada con diritto di precedenza",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "REGOLAMENTI SEGNALETICA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "E' regolamentare, nelle zone destinate alla fermata degli autobus in servizio pubblico di linea, trovare sulla pavimentazione la scritta BUS di colore giallo",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "E' regolamentare trovare sulla pavimentazione la scritta TAXI di colore giallo, per indicare zone riservate alla sosta dei taxi in servizio",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "E' regolamentare trovare sulla pavimentazione la scritta STOP, a completamento del relativo segnale verticale",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "E' regolamentare trovare sulla pavimentazione la scritta P L, con croce di S. Andrea, per segnalare un passaggio a livello",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Quando si incontrano le strisce di figura dipinte sulla pavimentazione occorre moderare la velocità",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "E' regolamentare trovare sulla pavimentazione la scritta indicante il nome di una località, a completamento della freccia direzionale",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "E' regolamentare trovare sulla pavimentazione la scritta STOP, per completare il segnale verticale di DARE PRECEDENZA",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "E' regolamentare trovare sulla pavimentazione la scritta indicante una prossima stazione di servizio",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "E' regolamentare trovare sulla pavimentazione una scritta pubblicitaria che indica un distributore di carburante",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "E' regolamentare trovare sulla pavimentazione una scritta di incoraggiamento per i corridori ciclisti",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "E' regolamentare trovare sulla pavimentazione la scritta TAXI, di colore bianco, nei parcheggi per taxi",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "E' regolamentare trovare sulla pavimentazione la scritta GIOCHI, in vicinanza di giardini pubblici",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "STRISCIA BIANCA DISCONTINUA STRADA SENSO UNICO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "In una strada a senso unico di circolazione con la segnaletica indicata in figura si può sorpassare anche superando la striscia di mezzo",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "In una strada a senso unico di circolazione con la segnaletica indicata in figura si può sorpassare anche in curva",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "In una strada a senso unico di circolazione con la segnaletica indicata in figura la carreggiata è divisa in due corsie",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "In una strada a senso unico di circolazione con la segnaletica indicata in figura la corsia di sinistra è, di norma, riservata al sorpasso",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "In una strada a senso unico di circolazione con la segnaletica indicata in figura è consentito il sorpasso in vicinanza o in corrispondenza di dossi",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "In una strada a senso unico di circolazione con la segnaletica indicata in figura si può sempre viaggiare per file parallele",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "In una strada a senso unico di circolazione con la segnaletica indicata in figura si può fare l'inversione del senso di marcia",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "In una strada a senso unico di circolazione con la segnaletica indicata in figura si può circolare stando a cavallo della striscia di mezzo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "In una strada a senso unico di circolazione con la segnaletica indicata in figura per svoltare a sinistra bisogna rimanere nella corsia di destra",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "STRISCE PEDONALI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "La segnaletica in figura indica, sia dentro che fuori dei centri abitati, un attraversamento pedonale",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La segnaletica in figura indica un attraversamento pedonale che può trovarsi anche nei piccoli centri abitati",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "La segnaletica in figura indica un attraversamento pedonale",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "La segnaletica in figura indica un attraversamento per pedoni",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "La segnaletica in figura indica un attraversamento in cui i pedoni hanno la precedenza",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "La segnaletica in figura può essere completata con l'apposito segnale verticale di ATTRAVERSAMENTO PEDONALE",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "La segnaletica in figura obbliga i conducenti ad arrestarsi quando vi sono pedoni che attraversano la carreggiata",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Un attraversamento pedonale può essere preceduto sulla destra da una striscia gialla a zig zag, come nella figura seguente",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "La segnaletica in figura posta su strade extraurbane secondarie deve essere preceduta dal segnale di pericolo ATTRAVERSAMENTO PEDONALE",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "La segnaletica in figura obbliga i conducenti a fermarsi e dare la precedenza ai pedoni che si accingono ad attraversare",
+          "answer": "VERO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "La segnaletica in figura indica un'isola di traffico",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "La segnaletica in figura indica un attraversamento per ciclisti",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "La segnaletica in figura indica un attraversamento ciclabile",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "La segnaletica in figura indica un passo carrabile",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "La segnaletica in figura è un'isola di rifugio per pedoni e ciclisti",
+          "answer": "FALSO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "La segnaletica in figura non consente ai veicoli di transitarci sopra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 17,
+          "number": 17,
+          "text": "La segnaletica in figura indica un'area riservata ai soli pedoni disabili",
+          "answer": "FALSO"
+        },
+        {
+          "id": 18,
+          "number": 18,
+          "text": "La segnaletica in figura non consente il transito ai pedoni",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "STRISCIA ARRESTO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "La striscia bianca trasversale in figura può essere abbinata ad un incrocio regolato da semaforo",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La striscia bianca trasversale in figura può essere completata con la scritta STOP, dipinta sulla pavimentazione stradale",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "La striscia bianca trasversale in figura indica il punto in cui i conducenti devono arrestarsi in presenza del segnale FERMARSI E DARE PRECEDENZA (STOP)",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "La striscia bianca trasversale in figura indica il punto in cui i conducenti devono arrestarsi in presenza del semaforo a luce rossa",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato è una striscia trasversale di arresto",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "La striscia bianca trasversale in figura viene abbinata con il segnale di DARE PRECEDENZA",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "La striscia bianca trasversale in figura indica un attraversamento pedonale non regolato",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "La striscia bianca trasversale in figura indica un attraversamento ciclabile",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "La striscia bianca trasversale in figura non può mai essere superata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "La striscia bianca trasversale in figura indica l'inizio del divieto di sosta",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "STRISCIA BIANCA DISCONTINUA STRADE DOPPIO SENSO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "In una strada a doppio senso di circolazione con la segnaletica indicata in figura si può effettuare un sorpasso anche superando la striscia di mezzo",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "In una strada a doppio senso di circolazione con la segnaletica indicata in figura non si può circolare stando a cavallo della striscia di mezzo",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "In una strada a doppio senso di circolazione con la segnaletica indicata in figura per svoltare a sinistra bisogna spostarsi verso il centro della carreggiata",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "In una strada a doppio senso di circolazione con la segnaletica indicata in figura si può sorpassare con qualsiasi condizione di visibilità e di traffico",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "In una strada a doppio senso di circolazione con la segnaletica indicata in figura si può sorpassare anche in curva, ma solo in città",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "In una strada a doppio senso di circolazione con la segnaletica indicata in figura si può fare l'inversione di marcia, ma senza occupare l'altra corsia",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "In una strada a doppio senso di circolazione con la segnaletica indicata in figura, fuori dei centri abitati la corsia di sinistra serve per la sosta d'emergenza",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "CARREGGIATA DOPPIO SENSO CIRCOLAZIONE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "In una carreggiata a doppio senso di circolazione la striscia di mezzo può essere continua o discontinua (tratteggiata)",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "In una carreggiata a doppio senso di circolazione la striscia di mezzo, se discontinua (tratteggiata), può essere superata durante un sorpasso",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "In una carreggiata a doppio senso di circolazione la linea di mezzo può essere costituita da due strisce continue affiancate, come in figura",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "In una carreggiata a doppio senso di circolazione la linea di mezzo se costituita da strisce continue, come in figura, consente il sorpasso senza superare le linee",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Nella carreggiata a doppio senso di circolazione le strisce di mezzo in figura dividono i sensi di marcia",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Nella carreggiata a doppio senso di circolazione la striscia di mezzo in figura, può essere superata con le sole ruote di sinistra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Nella carreggiata a doppio senso di circolazione come in figura la striscia di mezzo divide la strada in due carreggiate, ognuna a due corsie",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "STRISCIA BIANCA CONTINUA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "La striscia bianca continua di mezzo in figura divide la carreggiata in due corsie",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La striscia bianca continua di mezzo in figura non può essere superata",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "La striscia bianca continua di mezzo in figura, divide i sensi di marcia nelle strade a doppio senso",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "La striscia bianca continua di mezzo in figura, sulle strade a doppio senso si può trovare sul tratto in salita di un dosso",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "La striscia bianca continua di mezzo in figura, sulle strade a doppio senso può trovarsi in vicinanza degli attraversamenti pedonali",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "La striscia bianca continua di mezzo in figura permette la manovra di sorpasso senza superarla",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "La striscia bianca continua di mezzo in figura divide la strada in due carreggiate, ognuna a doppio senso",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "La striscia bianca continua di mezzo in figura consente di marciarvi a cavallo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "La striscia bianca continua di mezzo in figura consente il sorpasso anche superandola, purché con le sole ruote di sinistra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "La striscia bianca continua di mezzo in figura consente l'inversione di marcia nelle strade a doppio senso",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "DISPOSITIVI STRADA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "L'iscrizione in figura indica la velocità consigliata",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il dispositivo in figura è un dosso artificiale",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "L'elemento in figura è un rallentatore di velocità installato sulla strada",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "L'elemento in figura rappresenta un rallentatore di velocità",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Le strisce di delimitazione gialle in figura individuano un'area di parcheggio riservata a persone invalide",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Le strisce gialle diagonali in figura devono essere lasciate libere per consentire l'entrata e l'uscita dal veicolo delle persone invalide",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "In presenza dell'iscrizione in figura non è consentito il transito di veicoli con massa a pieno carico superiore a 50 quintali",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "L'elemento in figura è posto su un tratto di strada su cui è vietata la sosta",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "L'elemento in figura individua un attraversamento ciclabile",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "L'elemento in figura individua un attraversamento pedonale",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Le strisce gialle in figura delimitano un'area di parcheggio riservata ai taxi",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Le strisce gialle in figura delimitano un'area riservata al carico e allo scarico di merci",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "STRISCIA BIANCA LATERALE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "La striscia bianca laterale discontinua in figura separa la carreggiata da una piazzola di sosta",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La striscia bianca laterale discontinua in figura separa la carreggiata da un passo carrabile",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Le strisce bianche discontinue sull'intersezione in figura sono strisce di guida",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "La striscia bianca laterale discontinua in figura divide la carreggiata da una corsia di accelerazione",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "La striscia bianca laterale discontinua in figura individua il bordo della strada principale, separandolo da quello della strada secondaria",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "La striscia bianca laterale discontinua in figura può essere superata solo in caso di emergenza",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "La striscia bianca laterale discontinua in figura significa che la sosta non è possibile",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "La striscia bianca laterale discontinua separa la carreggiata dalla corsia di emergenza",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "La striscia bianca laterale discontinua segnala l'inizio di una banchina",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Le strisce bianche di guida in figura non consentono la svolta",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "La striscia bianca laterale discontinua in figura delimita l'accesso ad una pista ciclabile",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "La striscia bianca laterale discontinua in figura, delimita una piazzola di sosta",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "SEGNALETICA PASSAGGIO LIVELLO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "La segnaletica rappresentata in figura si trova vicino ad un passaggio a livello",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La segnaletica rappresentata in figura serve ad avvertire i conducenti che si è vicini ad un passaggio a livello senza barriere",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "La segnaletica rappresentata in figura serve ad avvertire i conducenti che si è vicini ad un passaggio a livello con barriere",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "In presenza della segnaletica rappresentata in figura non è consentito spostarsi nella parte sinistra della carreggiata",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "In presenza della segnaletica rappresentata in figura i conducenti devono prestare attenzione all'eventuale sopraggiungere di treni",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "La segnaletica rappresentata in figura serve ad indicare che a 150 metri vi è un attraversamento tranviario molto pericoloso",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "La segnaletica rappresentata in figura si trova solo in vicinanza di passaggi a livello con barriere",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "La segnaletica rappresentata in figura segnala la vicinanza di un incrocio regolato da Polizia locale",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "La segnaletica rappresentata in figura delimita un parcheggio di autobus in servizio pubblico di linea",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "CORSIA EMERGENZA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Nella segnaletica in figura la striscia bianca continua, che separa la carreggiata dalla corsia di emergenza (corsia A), può essere superata solo in caso di necessità (guasto del veicolo, malessere dei viaggiatori)",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La corsia di emergenza (corsia A) si può utilizzare in caso di guasto del veicolo, per un massimo di tre ore",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "La corsia di emergenza (corsia A) non si può occupare per le manovre di sorpasso",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Nella segnaletica in figura la striscia bianca continua, che delimita la corsia di emergenza, (corsia A), indica una zona di parcheggio a tempo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Nella segnaletica in figura la striscia bianca continua che delimita la corsia di emergenza, (corsia A), può essere sempre superata in caso di intenso traffico",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "La corsia di emergenza (corsia A) è riservata alla svolta a destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "La corsia di emergenza (corsia A) è riservata alla decelerazione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "La corsia di emergenza (corsia A) è vietata al transito degli autoveicoli ma non al transito dei motocicli",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "STRISCIA TRASVERSALE CONTINUA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "La striscia trasversale continua in figura indica il punto in cui bisogna arrestarsi ad un incrocio, se regolato da semaforo a luce rossa",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La striscia trasversale continua in figura indica il punto in cui dobbiamo sempre arrestarci ad un incrocio, se il vigile lo impone",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "La striscia trasversale continua in figura indica il punto dove occorre arrestarsi",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "La striscia trasversale continua in figura indica il punto in cui dobbiamo arrestarci ad un incrocio, se non è regolato",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "La striscia trasversale continua in figura indica il punto in cui bisogna sempre arrestarsi in vicinanza di un incrocio stradale",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "La striscia trasversale continua in figura indica che è obbligatorio dare la precedenza ai veicoli provenienti sia da destra sia da sinistra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "La striscia trasversale continua in figura si trova all'uscita di una proprietà privata",
+          "answer": "FALSO"
+        }
+      ]
+    }
+  ]
+}

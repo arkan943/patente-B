@@ -1,0 +1,2749 @@
+{
+  "id": 4,
+  "number": 4,
+  "topics": [
+    {
+      "name": "PREAVVISO DIREZIONE SINISTRA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato preannuncia che non è consentito proseguire diritto",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato preannuncia che non è consentito svoltare a destra",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato è posto prima di un incrocio",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato precede un segnale di DIREZIONE OBBLIGATORIA A SINISTRA",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato è un segnale d'obbligo",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato è un segnale di prescrizione",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato è preavviso dell'obbligo di svoltare a sinistra",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato precede un incrocio in cui non è consentito proseguire diritto o girare a destra",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato preannuncia l'obbligo di svoltare a sinistra al prossimo incrocio",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato precede un incrocio ove è obbligatorio svoltare a sinistra",
+          "answer": "VERO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il segnale raffigurato è un segnale di preavviso di direzione obbligatoria",
+          "answer": "VERO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il segnale raffigurato preannuncia l'unica direzione consentita",
+          "answer": "VERO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Il segnale raffigurato può essere integrato con pannello che indica la distanza dal punto in cui vige l'obbligo",
+          "answer": "VERO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Il segnale raffigurato preannuncia un senso unico",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Il segnale raffigurato è un segnale di indicazione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "Il segnale raffigurato indica che è obbligatorio passare a sinistra dell'ostacolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 17,
+          "number": 17,
+          "text": "Il segnale raffigurato è posto all'inizio di una strada in pendenza",
+          "answer": "FALSO"
+        },
+        {
+          "id": 18,
+          "number": 18,
+          "text": "Il segnale raffigurato indica l'obbligo di cambiare corsia",
+          "answer": "FALSO"
+        },
+        {
+          "id": 19,
+          "number": 19,
+          "text": "Il segnale raffigurato presegnala una curva pericolosa a sinistra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 20,
+          "number": 20,
+          "text": "Il segnale raffigurato indica che non è consentito svoltare a sinistra al prossimo incrocio",
+          "answer": "FALSO"
+        },
+        {
+          "id": 21,
+          "number": 21,
+          "text": "Il segnale raffigurato obbliga ad andare diritto o a svoltare a sinistra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 22,
+          "number": 22,
+          "text": "Il segnale raffigurato preannuncia di andare diritto ma non di svoltare a destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 23,
+          "number": 23,
+          "text": "Il segnale raffigurato presegnala il senso unico di circolazione nella svolta a sinistra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 24,
+          "number": 24,
+          "text": "Il segnale raffigurato è un segnale di divieto",
+          "answer": "FALSO"
+        },
+        {
+          "id": 25,
+          "number": 25,
+          "text": "Il segnale raffigurato preannuncia una corsia di accelerazione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 26,
+          "number": 26,
+          "text": "Il segnale raffigurato preannuncia una direzione consigliata",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "DIREZIONE DRITTO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato indica l'obbligo di proseguire diritto",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato non consente la svolta a sinistra",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato, posto prima di un incrocio, obbliga a proseguire diritto",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato, in corrispondenza di un incrocio, non consente la svolta a destra o a sinistra",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato indica l'unica direzione consentita",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato è un segnale di prescrizione",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato è un segnale di direzione obbligatoria",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato è un segnale di obbligo",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato non consente la svolta a destra",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato consente di svoltare a destra o a sinistra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il segnale raffigurato consente di svoltare all'incrocio",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il segnale raffigurato indica l'inizio del senso unico di circolazione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Il segnale raffigurato indica la fine del doppio senso di circolazione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Il segnale raffigurato impone la marcia in unica fila",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Il segnale raffigurato è un segnale di indicazione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "Il segnale raffigurato è un segnale di divieto",
+          "answer": "FALSO"
+        },
+        {
+          "id": 17,
+          "number": 17,
+          "text": "Il segnale raffigurato è un segnale di corsia",
+          "answer": "FALSO"
+        },
+        {
+          "id": 18,
+          "number": 18,
+          "text": "Il segnale raffigurato preannuncia una direzione consigliata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 19,
+          "number": 19,
+          "text": "Il segnale raffigurato obbliga a svoltare a destra o a sinistra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 20,
+          "number": 20,
+          "text": "Il segnale raffigurato esclude la possibilità che provengano veicoli di fronte",
+          "answer": "FALSO"
+        },
+        {
+          "id": 21,
+          "number": 21,
+          "text": "Il segnale raffigurato indica un senso unico frontale",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "DIREZIONE SINISTRA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato indica l'obbligo di svoltare a sinistra",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato non consente di svoltare a destra",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato, posto prima di un incrocio, obbliga a svoltare a sinistra",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato, in corrispondenza di un incrocio, non consente di proseguire diritto",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato indica l'unica direzione consentita",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato è un segnale di prescrizione",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato è un segnale di direzione obbligatoria",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato è un segnale di obbligo",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato indica che si può svoltare soltanto a sinistra",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato indica che non è consentito proseguire diritto",
+          "answer": "VERO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il segnale raffigurato consente di andare diritto all'incrocio",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il segnale raffigurato consente di svoltare a destra all'incrocio",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Il segnale raffigurato indica l'inizio del senso unico di circolazione dopo una svolta a sinistra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Il segnale raffigurato indica la fine del doppio senso di circolazione dopo una svolta a destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Il segnale raffigurato indica che è obbligatorio passare a sinistra di un ostacolo posto sulla carreggiata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "Il segnale raffigurato è un segnale di indicazione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 17,
+          "number": 17,
+          "text": "Il segnale raffigurato è un segnale di divieto",
+          "answer": "FALSO"
+        },
+        {
+          "id": 18,
+          "number": 18,
+          "text": "Il segnale raffigurato indica che la strada che si incrocia è a senso unico verso sinistra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 19,
+          "number": 19,
+          "text": "Il segnale raffigurato indica un senso unico parallelo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 20,
+          "number": 20,
+          "text": "Il segnale raffigurato indica il divieto di svoltare a sinistra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 21,
+          "number": 21,
+          "text": "Il segnale raffigurato indica che ci si può fermare sulla sinistra della strada",
+          "answer": "FALSO"
+        },
+        {
+          "id": 22,
+          "number": 22,
+          "text": "Il segnale raffigurato indica l'obbligo di proseguire diritto",
+          "answer": "FALSO"
+        },
+        {
+          "id": 23,
+          "number": 23,
+          "text": "Il segnale raffigurato significa che bisogna aggirare l'ostacolo a sinistra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 24,
+          "number": 24,
+          "text": "Il segnale raffigurato significa preavviso di curva a sinistra",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "DIREZIONE DESTRA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato indica l'obbligo di svoltare a destra",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato non consente di svoltare a sinistra",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato, in corrispondenza di un incrocio, obbliga a svoltare a destra",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato, posto prima di un incrocio, non consente di proseguire diritto",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato è un segnale di prescrizione",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato è un segnale di obbligo",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato è un segnale di direzione obbligatoria",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato indica l'unica direzione consentita",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato indica direzione obbligatoria a destra",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato indica che si può svoltare soltanto a destra",
+          "answer": "VERO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il segnale raffigurato indica che non è consentito proseguire diritto",
+          "answer": "VERO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il segnale raffigurato indica che si deve svoltare a destra",
+          "answer": "VERO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Il segnale raffigurato indica che è pericoloso svoltare a destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Il segnale raffigurato prescrive di proseguire diritto",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Il segnale raffigurato indica l'inizio del senso unico di circolazione nella svolta a destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "Il segnale raffigurato indica la fine del doppio senso di circolazione nella svolta a sinistra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 17,
+          "number": 17,
+          "text": "Il segnale raffigurato è un segnale di indicazione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 18,
+          "number": 18,
+          "text": "Il segnale raffigurato è un segnale di divieto",
+          "answer": "FALSO"
+        },
+        {
+          "id": 19,
+          "number": 19,
+          "text": "Il segnale raffigurato indica che la strada che si incrocia è a senso unico verso destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 20,
+          "number": 20,
+          "text": "Il segnale raffigurato indica un senso unico parallelo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 21,
+          "number": 21,
+          "text": "Il segnale raffigurato indica il divieto di svoltare a destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 22,
+          "number": 22,
+          "text": "Il segnale raffigurato indica un'area di parcheggio a destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 23,
+          "number": 23,
+          "text": "Il segnale raffigurato indica l'obbligo di proseguire diritto",
+          "answer": "FALSO"
+        },
+        {
+          "id": 24,
+          "number": 24,
+          "text": "Il segnale raffigurato indica di passare a destra dell'ostacolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 25,
+          "number": 25,
+          "text": "Il segnale raffigurato indica preavviso di curva a destra",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "PREAVVISO DIREZIONE DESTRA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato è un preavviso di obbligo di svoltare a destra",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato preannuncia che non è consentito proseguire diritto o svoltare a sinistra",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato precede un incrocio con obbligo di svoltare a destra",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato preannuncia un incrocio ove non è consentito proseguire diritto",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato preannuncia che non è consentito girare a sinistra",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato è un segnale di prescrizione",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato preannuncia l'unica direzione consentita",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato è un segnale d'obbligo",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato può essere integrato con un pannello che indica la distanza dal punto in cui vige l'obbligo",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato precede il segnale di DIREZIONE OBBLIGATORIA A DESTRA",
+          "answer": "VERO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il segnale raffigurato preannuncia che non è consentito proseguire diritto",
+          "answer": "VERO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il segnale raffigurato preannuncia che non è consentito svoltare a sinistra",
+          "answer": "VERO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Il segnale raffigurato è posto prima di un incrocio",
+          "answer": "VERO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Il segnale raffigurato è un segnale di obbligo",
+          "answer": "VERO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Il segnale raffigurato indica che non è consentito svoltare a destra al prossimo incrocio",
+          "answer": "FALSO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "Il segnale raffigurato obbliga ad andare diritto o svoltare a destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 17,
+          "number": 17,
+          "text": "Il segnale raffigurato prescrive l'obbligo di passare a destra di un ostacolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 18,
+          "number": 18,
+          "text": "Il segnale raffigurato indica una curva pericolosa a destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 19,
+          "number": 19,
+          "text": "Il segnale raffigurato presegnala una confluenza a destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 20,
+          "number": 20,
+          "text": "Il segnale raffigurato obbliga gli autocarri ed i veicoli lenti ad incolonnarsi sulla corsia di destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 21,
+          "number": 21,
+          "text": "Il segnale raffigurato è un segnale di divieto",
+          "answer": "FALSO"
+        },
+        {
+          "id": 22,
+          "number": 22,
+          "text": "Il segnale raffigurato è un segnale di indicazione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 23,
+          "number": 23,
+          "text": "Il segnale raffigurato è un segnale di preavviso di pericolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 24,
+          "number": 24,
+          "text": "Il segnale raffigurato preannuncia una corsia di decelerazione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 25,
+          "number": 25,
+          "text": "Il segnale raffigurato preannuncia un senso unico",
+          "answer": "FALSO"
+        },
+        {
+          "id": 26,
+          "number": 26,
+          "text": "Il segnale raffigurato obbliga a svoltare subito a destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 27,
+          "number": 27,
+          "text": "Il segnale raffigurato non consente la svolta a destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 28,
+          "number": 28,
+          "text": "Il segnale raffigurato indica che è obbligatorio passare a destra dell'ostacolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 29,
+          "number": 29,
+          "text": "Il segnale raffigurato preannuncia l'obbligo di svoltare a sinistra",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "OBBLIGO DESTRA SINISTRA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato indica le direzioni consentite a destra e a sinistra",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato obbliga a svoltare a destra o a sinistra al prossimo incrocio",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato indica che non è consentito proseguire diritto all'incrocio",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato è un segnale di obbligo",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato indica l'impossibilità di proseguire diritto",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato indica le uniche direzioni consentite",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato è un segnale di prescrizione",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato indica che è consentito svoltare a destra",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato indica che è consentito svoltare a sinistra",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato indica che non è consentito proseguire diritto",
+          "answer": "VERO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il segnale raffigurato indica che si può scegliere fra le due direzioni consentite",
+          "answer": "VERO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il segnale raffigurato indica di disporsi su due file per proseguire diritto",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Il segnale raffigurato indica che il sorpasso è consentito sia a destra che a sinistra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Il segnale raffigurato indica l'inizio del doppio senso di circolazione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Il segnale raffigurato indica la facoltà di passare a destra o a sinistra di un'isola spartitraffico",
+          "answer": "FALSO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "Il segnale raffigurato indica passaggio consentito alla destra ed alla sinistra di un ostacolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 17,
+          "number": 17,
+          "text": "Il segnale raffigurato è un segnale di divieto",
+          "answer": "FALSO"
+        },
+        {
+          "id": 18,
+          "number": 18,
+          "text": "Il segnale raffigurato è un segnale di indicazione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 19,
+          "number": 19,
+          "text": "Il segnale raffigurato indica l'inizio della circolazione per file parallele",
+          "answer": "FALSO"
+        },
+        {
+          "id": 20,
+          "number": 20,
+          "text": "Il segnale raffigurato indica che nelle immediate vicinanze c'è una biforcazione pericolosa",
+          "answer": "FALSO"
+        },
+        {
+          "id": 21,
+          "number": 21,
+          "text": "Il segnale raffigurato indica che bisogna disporsi su due file per proseguire diritto",
+          "answer": "FALSO"
+        },
+        {
+          "id": 22,
+          "number": 22,
+          "text": "Il segnale raffigurato indica che è consentito passare sia a destra che a sinistra della striscia continua",
+          "answer": "FALSO"
+        },
+        {
+          "id": 23,
+          "number": 23,
+          "text": "Il segnale raffigurato indica due sensi unici paralleli",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "DRITTO DESTRA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato obbliga a proseguire diritto o svoltare a destra all'incrocio",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato consente solo di proseguire diritto o svoltare a destra",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato non consente la svolta a sinistra all'incrocio",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato indica l'impossibilità di svoltare a sinistra",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato indica le uniche direzioni consentite",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato è un segnale di prescrizione",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato è un segnale di obbligo",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato indica che non è consentito svoltare a sinistra",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato indica che è consentito svoltare a destra",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato indica che è consentito proseguire diritto",
+          "answer": "VERO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il segnale raffigurato indica che si può scegliere fra le due direzioni consentite",
+          "answer": "VERO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il segnale raffigurato consente solo di proseguire diritto",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Il segnale raffigurato indica che è consentito soltanto svoltare a destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Il segnale raffigurato obbliga a passare a destra di un cantiere stradale",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Il segnale raffigurato è un segnale di indicazione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "Il segnale raffigurato è un segnale di pericolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 17,
+          "number": 17,
+          "text": "Il segnale raffigurato indica il prossimo inizio di una corsia supplementare riservata ai veicoli lenti",
+          "answer": "FALSO"
+        },
+        {
+          "id": 18,
+          "number": 18,
+          "text": "Il segnale raffigurato indica che è obbligatorio svoltare unicamente a destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 19,
+          "number": 19,
+          "text": "Il segnale raffigurato indica che è obbligatorio proseguire solo diritto",
+          "answer": "FALSO"
+        },
+        {
+          "id": 20,
+          "number": 20,
+          "text": "Il segnale raffigurato indica che è obbligatorio dare la precedenza a sinistra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 21,
+          "number": 21,
+          "text": "Il segnale raffigurato indica che in ogni caso bisogna tenersi il più possibile sul margine destro della carreggiata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 22,
+          "number": 22,
+          "text": "Il segnale raffigurato indica che è prossima una biforcazione pericolosa",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "DRITTO SINISTRA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato consente solo di proseguire diritto o svoltare a sinistra",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato non consente la svolta a destra",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato obbliga a svoltare a sinistra o a proseguire diritto",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato indica che non si deve svoltare a destra",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato è un segnale di prescrizione",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato si trova anche fuori dei centri abitati",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato indica che è consentito proseguire diritto",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato indica che è consentito svoltare a sinistra",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato indica che si può scegliere fra le due direzioni consentite",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato consente solo di proseguire diritto",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il segnale raffigurato indica che è consentito soltanto svoltare a sinistra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il segnale raffigurato obbliga a passare a sinistra di un cantiere stradale",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Il segnale raffigurato consente di sorpassare a sinistra lo spartitraffico",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Il segnale raffigurato è un segnale di indicazione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Il segnale raffigurato è un segnale di pericolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "Il segnale raffigurato indica che si deve dare la precedenza a destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 17,
+          "number": 17,
+          "text": "Il segnale raffigurato indica che è obbligatorio proseguire solo diritto",
+          "answer": "FALSO"
+        },
+        {
+          "id": 18,
+          "number": 18,
+          "text": "Il segnale raffigurato indica che è obbligatorio svoltare unicamente a sinistra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 19,
+          "number": 19,
+          "text": "Il segnale raffigurato indica che si sta incrociando una biforcazione pericolosa",
+          "answer": "FALSO"
+        },
+        {
+          "id": 20,
+          "number": 20,
+          "text": "Il segnale raffigurato indica che bisogna in ogni caso avvicinarsi il più possibile all'asse della carreggiata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 21,
+          "number": 21,
+          "text": "Il segnale raffigurato indica che le corsie disponibili diventano due",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "PASSAGGIO SINISTRA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato obbliga i conducenti a passare a sinistra di un ostacolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato obbliga i conducenti a passare a sinistra di un'isola di traffico",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato obbliga i conducenti a passare a sinistra di un salvagente",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato obbliga i conducenti a passare a sinistra di un cantiere stradale",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato obbliga i conducenti a passare a sinistra di uno spartitraffico",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato indica passaggio obbligatorio a sinistra",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato prescrive di non superare l'ostacolo a destra",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato indica obbligo di superare un cantiere stradale dalla parte sinistra",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato indica obbligo di lasciare l'ostacolo a destra",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato può essere preceduto dal segnale ROTATORIA",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il segnale raffigurato indica una discesa pericolosa a sinistra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il segnale raffigurato obbliga i conducenti a svoltare a sinistra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Il segnale raffigurato preannuncia l'obbligo di svoltare a sinistra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Il segnale raffigurato indica che è obbligatorio svoltare a destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Il segnale raffigurato è un segnale di indicazione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "Il segnale raffigurato indica obbligo di svoltare a sinistra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 17,
+          "number": 17,
+          "text": "Il segnale raffigurato indica che bisogna superare il salvagente lasciandolo alla propria sinistra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 18,
+          "number": 18,
+          "text": "Il segnale raffigurato indica direzione obbligatoria a sinistra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 19,
+          "number": 19,
+          "text": "Il segnale raffigurato indica che siamo in prossimità di un incrocio",
+          "answer": "FALSO"
+        },
+        {
+          "id": 20,
+          "number": 20,
+          "text": "Il segnale raffigurato indica che non è possibile proseguire su quella strada",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "PASSAGGIO DESTRA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato obbliga i conducenti a passare a destra di un ostacolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato, posto in presenza di un'isola di traffico, obbliga i conducenti a passare a destra",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato, posto in presenza di un salvagente, obbliga i conducenti a passare a destra",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato, posto in presenza di un cantiere stradale, obbliga i conducenti a passare a destra",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato obbliga i conducenti a passare a destra di uno spartitraffico",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato indica passaggio obbligatorio a destra",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato indica che non è consentito superare l'ostacolo a sinistra",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato indica obbligo di superare lo spartitraffico dalla parte destra",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato indica obbligo di lasciare un'isola salvagente a sinistra",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato indica obbligo di passare a destra di un cantiere stradale",
+          "answer": "VERO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il segnale raffigurato presegnala una curva pericolosa a destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il segnale raffigurato indica una strada deformata a destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Il segnale raffigurato obbliga i conducenti a svoltare a destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Il segnale raffigurato preannuncia l'obbligo di svoltare a destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Il segnale raffigurato indica obbligo di svoltare a destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "Il segnale raffigurato indica obbligo di superare l'ostacolo lasciandolo alla propria destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 17,
+          "number": 17,
+          "text": "Il segnale raffigurato indica direzione obbligatoria a destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 18,
+          "number": 18,
+          "text": "Il segnale raffigurato indica che siamo in prossimità di un incrocio",
+          "answer": "FALSO"
+        },
+        {
+          "id": 19,
+          "number": 19,
+          "text": "Il segnale raffigurato indica che non è possibile proseguire su quella strada",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "PASSAGGIO DESTRA SINISTRA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato indica al conducente gli unici passaggi consentiti",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato indica i passaggi consentiti a destra e a sinistra di un'isola di traffico",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato consente ai conducenti di passare sia a destra che a sinistra di un salvagente",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato consente il passaggio a destra e a sinistra di un cantiere stradale",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato indica che si può transitare a destra e a sinistra di uno spartitraffico",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato consente il passaggio da ambedue i lati dell'ostacolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato obbliga a svoltare a sinistra o a destra all'incrocio",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato vieta di proseguire in quella strada",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato è, di norma, preceduto dal segnale ROTATORIA",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato è un segnale di indicazione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il segnale raffigurato è un segnale di divieto",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "ROTATORIA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato presegnala un incrocio regolato con circolazione rotatoria",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato, in corrispondenza di una piazza, prescrive l'obbligo di circolazione secondo il verso indicato",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato è posto prima dello sbocco su un'area in cui è prescritta la circolazione rotatoria",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato è un segnale di prescrizione",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato è posto prima dello sbocco in una piazza con circolazione rotatoria",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato indica la presenza di un incrocio nel quale la circolazione è regolata a rotatoria",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato è un segnale di obbligo",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato obbliga i conducenti a circolare secondo il verso indicato dalle frecce",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale di figura (A) su strade extraurbane è preceduto dal segnale di pericolo di CIRCOLAZIONE ROTATORIA in figura (B)",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato è un segnale di divieto",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il segnale raffigurato preannuncia una direzione obbligatoria a sinistra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il segnale raffigurato è collocato sulla colonnina luminosa posta al centro di una rotatoria",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Il segnale raffigurato è integrato con un segnale di PASSAGGIO OBBLIGATORIO A SINISTRA",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Il segnale raffigurato è un segnale di indicazione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Il segnale raffigurato prescrive un obbligo di ROTATORIA solo per le autovetture",
+          "answer": "FALSO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "Il segnale raffigurato è posto su colonnina al centro dell'incrocio intorno alla quale bisogna girare secondo le frecce",
+          "answer": "FALSO"
+        },
+        {
+          "id": 17,
+          "number": 17,
+          "text": "Il segnale raffigurato è posto all'inizio di una strada senza uscita",
+          "answer": "FALSO"
+        },
+        {
+          "id": 18,
+          "number": 18,
+          "text": "Il segnale raffigurato indica l'obbligo di tornare indietro",
+          "answer": "FALSO"
+        },
+        {
+          "id": 19,
+          "number": 19,
+          "text": "Il segnale raffigurato non vale per i ciclomotori",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "LIMITE MINIMO VELOCITA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "In presenza del segnale raffigurato è consentito marciare alla velocità di 40 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato indica il limite di velocità al di sotto del quale è vietato circolare",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato è un segnale di obbligo",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato impone di circolare ad una velocità di almeno 30 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato obbliga i veicoli a mantenere almeno la velocità indicata",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato vieta il transito ai veicoli che non siano in grado di osservare la prescrizione",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato vieta la circolazione ai veicoli che non sono in grado di marciare almeno a 30 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato prescrive un limite minimo di velocità",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato obbliga a mantenere una velocità non inferiore a 30 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "In presenza del segnale raffigurato è consentito circolare entro i limiti massimi di velocità vigenti per quella strada",
+          "answer": "VERO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il segnale raffigurato consente la circolazione ai veicoli che procedono a velocità uguale o superiore a quella indicata",
+          "answer": "VERO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il segnale raffigurato consente di marciare alla velocità di 20 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Il segnale raffigurato indica la fine del limite massimo di velocità",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Il segnale raffigurato vieta di superare la velocità indicata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Il segnale raffigurato consente di marciare ad una velocità superiore a 30 km/h, senza alcun limite",
+          "answer": "FALSO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "Il segnale raffigurato prescrive di marciare alla velocità costante di 30 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 17,
+          "number": 17,
+          "text": "Il segnale raffigurato è un segnale di indicazione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 18,
+          "number": 18,
+          "text": "Il segnale raffigurato indica il limite massimo di velocità",
+          "answer": "FALSO"
+        },
+        {
+          "id": 19,
+          "number": 19,
+          "text": "Il segnale raffigurato indica che la circolazione è riservata ai veicoli con velocità massima inferiore a quella indicata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 20,
+          "number": 20,
+          "text": "Il segnale raffigurato vieta di marciare a velocità superiore a quella indicata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 21,
+          "number": 21,
+          "text": "Il segnale raffigurato consente di marciare alla velocità di 25 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 22,
+          "number": 22,
+          "text": "Il segnale raffigurato obbliga a mantenere la distanza minima di sicurezza di 30 metri dal veicolo che precede",
+          "answer": "FALSO"
+        },
+        {
+          "id": 23,
+          "number": 23,
+          "text": "Il segnale raffigurato indica il divieto di transito ai veicoli con massa complessiva superiore a 30 t",
+          "answer": "FALSO"
+        },
+        {
+          "id": 24,
+          "number": 24,
+          "text": "Il segnale raffigurato consente di circolare a velocità inferiore a quella indicata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 25,
+          "number": 25,
+          "text": "Il segnale raffigurato indica la velocità consigliata",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FINE LIMITE MINIMO VELOCITA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato indica la fine di una prescrizione",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato indica la fine del limite minimo di velocità",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato indica che non si ha più l'obbligo di circolare ad una velocità almeno pari a quella indicata",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato consente di circolare entro i limiti massimi di velocità vigenti per quella strada",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato consente di circolare a velocità superiore a quella indicata",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato indica la fine del limite massimo di velocità",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato indica la fine del divieto di transito ai veicoli con massa complessiva superiore a 30 tonnellate",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato vieta la circolazione ai veicoli di massa superiore a 30 tonnellate",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato indica la fine del limite di lunghezza massima dei complessi di veicoli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato indica la fine dell'obbligo di mantenere la distanza di almeno 30 metri dal veicolo che precede",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il segnale raffigurato vieta di circolare alla velocità di 30 km/h",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "OBBLIGO CATENE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato prescrive di circolare con catene o pneumatici invernali",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato indica che la circolazione è consentita solo con catene o pneumatici invernali",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato consente il transito solo ai veicoli muniti di catene o pneumatici invernali",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato vieta il transito a veicoli sprovvisti di catene o pneumatici invernali",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato presegnala un tratto di strada ove occorre procedere con particolare prudenza",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato si trova su strade che, in particolari condizioni, sono innevate o ghiacciate",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato vieta la circolazione ai veicoli muniti di pneumatici con catene",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato presegnala la progressiva chilometrica oltre la quale è obbligatorio l'uso delle catene",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato vieta la circolazione a veicoli muniti di pneumatici con spessore del battistrada inferiore a 3 millimetri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato obbliga a togliere le catene per non rovinare l'asfalto",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il segnale raffigurato, con pannello integrativo, indica la distanza a cui si trova un'officina per montare le catene",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "PERCORSO PEDONALE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato indica l'inizio di un viale pedonale",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato è un segnale di obbligo",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato vale anche di giorno",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato indica un percorso pedonale",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato consente il transito anche ai veicoli, ma solo con particolare prudenza ed attenzione ai pedoni",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato indica un divieto di transito per i pedoni",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato indica un attraversamento pedonale",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato obbliga i conducenti di veicoli a dare la precedenza ai pedoni",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato indica un percorso pedonale e ciclabile",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FINE PERCORSO PEDONALE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato è posto in corrispondenza della fine del percorso pedonale",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato è posto in corrispondenza della fine del viale pedonale",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato indica che da lì in poi i pedoni non circolano più su un percorso riservato",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato preannuncia un attraversamento pedonale",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato preannuncia un divieto di transito per i pedoni",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato vieta ai pedoni di attraversare la strada",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato preannuncia la fine di un'area vietata ai pedoni",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "PERCORSO BICICLETTE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato è posto in corrispondenza di un percorso vietato alle autovetture e ai motocicli",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato è posto in corrispondenza di una corsia riservata alle biciclette",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato è posto in corrispondenza di un percorso riservato alle biciclette",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato è posto in corrispondenza di un itinerario che si può percorrere solo con le biciclette",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato è posto in corrispondenza di un attraversamento ciclabile regolato da semaforo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato vieta il transito alle biciclette",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato è posto in corrispondenza di un percorso per pedoni e biciclette",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato è posto in corrispondenza di una pista riservata alle biciclette e ai ciclomotori",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato è posto in corrispondenza di un percorso consentito al transito di pedoni e di biciclette",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato è posto in corrispondenza di un'area vietata al transito delle biciclette",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FINE PERCORSO BICICLETTE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato è posto in corrispondenza della fine della pista ciclabile",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato è posto in corrispondenza della fine di un itinerario percorribile solo con biciclette",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato è posto in corrispondenza della fine di una corsia riservata ai ciclisti",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato è posto in corrispondenza della fine di una pista riservata alle biciclette",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato indica un divieto di sosta per le biciclette",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato vieta il transito alle biciclette e ai ciclomotori",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato è posto in corrispondenza della fine del percorso pedonale e ciclabile",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato preannuncia che non è più consentito il transito ai ciclisti e ai pedoni",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato è posto all’inizio di un’area vietata alle biciclette",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "PISTA CICLABILE MARCIAPIEDE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato è posto in corrispondenza dell'inizio di una pista ciclabile accanto al marciapiede",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato è posto in corrispondenza dell'inizio di una corsia riservata alle biciclette accanto ad un percorso pedonale",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato è posto in corrispondenza dell'inizio di una pista riservata alle biciclette, affiancata da un viale pedonale",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato è posto in corrispondenza dell'inizio di un percorso ciclabile accanto ad un percorso pedonale",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato non consente la circolazione dei veicoli a motore",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato è posto in corrispondenza di un percorso unico per pedoni e ciclisti",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato è posto in corrispondenza di un viale misto, riservato sia ai pedoni che ai ciclisti",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato è posto in corrispondenza della fine delle corsie riservate ai pedoni e alle biciclette",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato preannuncia l'obbligo di condurre a mano la bicicletta",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato preannuncia l'obbligo di parcheggiare la bicicletta e proseguire a piedi",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "PEDONI CICLISTI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato è posto in corrispondenza di un percorso unico per pedoni e ciclisti",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato è posto in corrispondenza di un viale misto, riservato sia ai pedoni che ai ciclisti",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato è posto in corrispondenza di un itinerario riservato solo al transito di pedoni e ciclisti",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato non consente la circolazione dei veicoli a motore",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato è posto in corrispondenza di una pista ciclabile a fianco del marciapiede",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato è posto in corrispondenza di una pista ciclabile a fianco di un percorso riservato ai pedoni",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato è posto in corrispondenza di un'area pedonale accanto ad un percorso per ciclisti",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato è posto in corrispondenza di un percorso pedonale accanto ad un percorso per le biciclette, separati da spartitraffico",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato è posto in corrispondenza di un'area transitabile con biciclette soltanto se condotte a mano",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FINE PISTA MARCIAPIEDE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato è posto in corrispondenza della fine della pista ciclabile accanto al marciapiede",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato è posto in corrispondenza della fine della pista ciclabile accanto ad un percorso riservato ai pedoni",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato è posto in corrispondenza della fine del percorso pedonale a fianco della pista ciclabile",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato è posto in corrispondenza della fine del percorso pedonale accanto ad un percorso ciclabile",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato vieta il transito a tutti i veicoli a due ruote",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato vieta il transito di biciclette condotte a mano",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato è posto in corrispondenza di una pista riservata in alcuni giorni ai pedoni e in altri alle biciclette",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato vieta ai pedoni di entrare nelle ore notturne",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FINE PERCORSO CICLISTI PEDONI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato è posto in corrispondenza della fine del percorso unico pedonale e ciclabile",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato è posto in corrispondenza della fine di un percorso misto, riservato sia ai pedoni che alle biciclette",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato è posto in corrispondenza della fine del percorso riservato alla circolazione mista di pedoni e di ciclisti",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato è posto in corrispondenza di un percorso riservato ai pedoni e alle biciclette",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato è posto in corrispondenza della fine della sola pista ciclabile",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato vieta il transito delle biciclette condotte a mano",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato è posto in corrispondenza della fine del solo percorso pedonale",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "ANIMALI SELLA SOMA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato non consente il transito ai veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato non consente il transito alle biciclette",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato non consente il transito ai veicoli con motore elettrico",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato è posto all'inizio di un percorso riservato agli animali da sella",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato è posto all'inizio di un percorso riservato agli animali da soma",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato è posto nelle vicinanze di una scuola di equitazione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato è un segnale di pericolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato vieta il passaggio agli animali da soma e da sella",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato preannuncia la presenza di animali vaganti",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato preannuncia l'obbligo di dare precedenza agli animali che attraversano",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FINE PERCORSO SELLA SOMA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato è posto in corrispondenza della fine di un percorso per gli animali da soma",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato è posto in corrispondenza della fine di un percorso per gli animali da sella",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato è posto in corrispondenza della fine del percorso riservato agli animali da soma e da sella",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato è posto in vicinanza di un ippodromo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato vieta il transito ai veicoli a trazione animale",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato è posto in corrispondenza della fine di un tratto di strada vietato ai cavalli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato è posto in corrispondenza della fine di un percorso riservato solo ai cavalli da corsa",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "ALT DOGANA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato prescrive di arrestarsi al varco doganale",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato obbliga ad arrestarsi alla frontiera per il controllo doganale",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato indica che bisogna rallentare e fermarsi alla dogana",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato segnala un varco doganale al quale è obbligatorio fermarsi",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato preannuncia la presenza di un commissariato di polizia",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato obbliga a rallentare fermandosi al varco doganale solo se si hanno oggetti o merci da dichiarare",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato preannuncia la presenza di un comando stazione carabinieri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato si trova solo alla frontiera con un paese della Comunità Europea",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "ALT POLIZIA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato preannuncia la presenza di un posto di blocco stradale istituito da organi di polizia",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato obbliga ad arrestarsi in prossimità di blocco stradale istituito da organi di polizia",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato indica l'obbligo di arresto ad un posto di blocco stradale istituito dagli organi di polizia",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato segnala posto di blocco stradale istituito da organi di polizia al quale è obbligatorio fermarsi",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato, situato a distanza opportuna dal posto di blocco, è ripetuto all'altezza del punto di arresto",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato obbliga a rallentare per essere pronti a fermarsi in caso di segnalazione da parte degli agenti",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato presegnala un confine di Stato con obbligo di arrestarsi",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato segnala una stazione autostradale alla quale è obbligatorio fermarsi",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato impone di fermarsi e dare precedenza ai mezzi della polizia",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato segnala la vicinanza di un controllo doganale",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "ALT STAZIONE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato obbliga ad arrestarsi all'accesso autostradale",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato impone l'obbligo di rallentare e fermarsi per le operazioni di pedaggio autostradale",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato segnala una stazione autostradale alla quale è obbligatorio fermarsi",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato prescrive di arrestarsi al casello autostradale per le operazioni di pedaggio",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato è posto in corrispondenza degli accessi autostradali controllati dove è obbligatorio fermarsi",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato segnala la presenza di un comando stazione carabinieri, con posto di blocco",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato preannuncia una stazione ferroviaria",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato vieta l'accesso ad un'area riservata ai mezzi della società autostradale",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato indica il punto ove occorre fermarsi per caricare l'autovettura sul treno",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato può indicare il punto di arresto nei pontili d'imbarco di navi traghetto",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "SVOLTA VEICOLI PESANTI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato preannuncia una svolta obbligatoria a destra per gli autocarri di massa superiore a 3,5 t",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato vieta agli autocarri di massa superiore a 3,5 t di proseguire diritto",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato preannuncia l'obbligo di svoltare a destra per i veicoli rappresentati nel segnale stesso",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato preannuncia un divieto di svolta a sinistra per gli autocarri di massa superiore a 3,5 t",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato preannuncia una svolta obbligatoria per i veicoli rappresentati nel segnale stesso",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato preannuncia che gli autocarri oltre 3,5 t devono svoltare nella direzione della freccia",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato preannuncia un posto di rifornimento per autocarri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato preannuncia che per gli autocarri è consigliato svoltare a destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato preannuncia il divieto di svoltare a destra per i veicoli rappresentati in figura",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato preannuncia un'area di parcheggio riservata agli autocarri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il segnale raffigurato preannuncia un segnale di obbligo di svoltare a sinistra per tutti gli autocarri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il segnale raffigurato preannuncia una curva pericolosa a destra per gli autocarri in transito",
+          "answer": "FALSO"
+        }
+      ]
+    }
+  ]
+}

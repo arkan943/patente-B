@@ -1,0 +1,992 @@
+{
+  "id": 15,
+  "number": 15,
+  "topics": [
+    {
+      "name": "CONDUCENTE INTENDE SORPASSARE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il conducente che intende sorpassare deve accertarsi che la visibilità sia tale da consentire la manovra",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il conducente che intende sorpassare deve accertarsi che la manovra possa compiersi senza costituire intralcio",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il conducente che intende sorpassare deve accertarsi che il conducente che lo precede nella stessa corsia non abbia segnalato di voler compiere analoga manovra",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il conducente che intende sorpassare deve accertarsi che il conducente che lo segue sulla stessa carreggiata non abbia iniziato il sorpasso",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il conducente che intende sorpassare deve accertarsi che la strada sia libera per consentire la completa esecuzione del sorpasso",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il conducente che intende sorpassare deve valutare lo spazio necessario per la manovra anche in relazione alla differenza di velocità tra il proprio veicolo e quello da sorpassare",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il conducente che intende sorpassare deve tener conto di eventuali veicoli che provengono dalla direzione opposta",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il conducente che intende sorpassare deve valutare lo spazio necessario in relazione alla lunghezza del proprio veicolo e di quello da sorpassare",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il conducente che intende sorpassare deve accertarsi che la larghezza della carreggiata consenta la manovra in condizioni di sicurezza",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il conducente che intende sorpassare deve accertarsi che nessun segnale verticale vieti la manovra",
+          "answer": "VERO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il conducente che intende sorpassare deve accertarsi semplicemente che nessun veicolo provenga dalla direzione opposta",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il conducente che intende sorpassare ha come unico obbligo quello di azionare l'indicatore di direzione (frecce)",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Il conducente che intende sorpassare deve unicamente accertarsi che non vi sia nessun segnale di divieto di sorpasso",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "MANOVRA SORPASSO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Prima di iniziare una manovra di sorpasso occorre azionare l'indicatore di direzione",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La manovra di sorpasso si effettua, di norma, a sinistra",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il sorpasso si effettua tenendo una adeguata distanza laterale dal veicolo che si sorpassa",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Dopo aver effettuato una manovra di sorpasso il conducente del veicolo deve riportarsi a destra appena possibile senza creare pericolo o intralcio",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il conducente del veicolo che viene sorpassato deve agevolare la manovra di sorpasso e non accelerare",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il conducente del veicolo che viene sorpassato, nelle strade ad una corsia per senso di marcia, deve tenersi il più vicino possibile al margine destro",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "La manovra di sorpasso non va effettuata se lo spazio visibile risulta insufficiente per completarla in sicurezza",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "La manovra di sorpasso non va effettuata se la carreggiata non è sufficientemente larga",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il conducente che intende effettuare il sorpasso ha l'obbligo di azionare il segnale acustico",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il conducente che intende iniziare una manovra di sorpasso non ha l'obbligo di azionare l'indicatore di direzione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Dopo il sorpasso il veicolo può immediatamente spostarsi a destra se taglia la strada a quello sorpassato",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il conducente del veicolo sorpassato può gareggiare in velocità con il conducente del veicolo che lo sta sorpassando",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "La manovra di sorpasso si effettua anche se lo spazio visibile risulta insufficiente per completarla in sicurezza",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "TRAM SORPASSI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Dopo aver eseguito una prima manovra di sorpasso, in strade ad almeno due corsie per senso di marcia, è possibile eseguirne un' altra senza rientrare a destra, se non si crea intralcio",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La manovra di sorpasso deve essere eseguita a destra se il conducente del veicolo da sorpassare ha segnalato l'intenzione di voler svoltare a sinistra",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "La manovra di sorpasso deve essere eseguita a destra se, su strada a senso unico, il conducente del veicolo da sorpassare ha segnalato l'intenzione di voler accostare a sinistra",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "La manovra di sorpasso del tram può effettuarsi su ambo i lati se la strada è a senso unico e la larghezza della carreggiata lo consente",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Se il tram o il filobus sono fermi la manovra di sorpasso può effettuarsi a destra se esiste il salvagente",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Se il tram o il filobus sono fermi la manovra di sorpasso non può effettuarsi a destra se manca il salvagente",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Se il tram o il filobus sono fermi per la salita e la discesa dei passeggeri, la manovra di sorpasso può sempre effettuarsi a destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "E' sempre vietato effettuare la manovra di sorpasso a destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "La manovra di sorpasso può, di norma, effettuarsi a destra sulle autostrade",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "La manovra di sorpasso può effettuarsi a sinistra soltanto se il veicolo da sorpassare sta svoltando a destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "E' vietato effettuare un secondo sorpasso senza prima essersi riportati a destra",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "SPAZIO NECESSARIO SORPASSO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il sorpasso è vietato in prossimità delle curve su strade a due corsie a doppio senso di marcia",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il sorpasso è vietato in prossimità dei dossi su strade a due corsie a doppio senso di marcia",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il sorpasso è vietato in caso di scarsa visibilità",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il sorpasso è consentito in curva se la strada è a due carreggiate separate con almeno due corsie per ogni senso di marcia",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il sorpasso è consentito su dossi se la strada è a due carreggiate separate e a due corsie per senso di marcia",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "E' vietato il sorpasso di un veicolo che ne stia superando un altro se ciò impone di spostarsi sul lato riservato all'altro senso di marcia",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "E' vietato il sorpasso di veicoli fermi ai passaggi a livello, se bisogna impegnare la semicarreggiata opposta",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "E' vietato il sorpasso di veicoli in lento movimento ai passaggi a livello quando, a tal fine è necessario spostarsi sul lato riservato all'altro senso di marcia",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "E' vietato il sorpasso di veicoli fermi ai semafori quando, a tal fine è necessario spostarsi sul lato riservato all'altro senso di marcia",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "E' vietato il sorpasso di veicoli in lento movimento a causa di congestione della circolazione quando, a tal fine è necessario spostarsi sul lato riservato all'altro senso di marcia",
+          "answer": "VERO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "E' consentito il sorpasso in prossimità o in corrispondenza delle intersezioni se regolate dai semafori",
+          "answer": "VERO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "E’ consentito il sorpasso a destra nelle intersezioni regolate da semaforo, se il veicolo da sorpassare ha indicato di voler svoltare a sinistra ed ha iniziato la manovra",
+          "answer": "VERO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "E' consentito il sorpasso nelle intersezioni se la strada è a precedenza purché a due carreggiate separate e le corsie siano delimitate dall'apposita segnaletica orizzontale",
+          "answer": "VERO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "E' consentito il sorpasso in corrispondenza delle intersezioni se si supera un veicolo a due ruote non a motore e non si invade il lato riservato al senso opposto",
+          "answer": "VERO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "E' consentito il sorpasso nelle intersezioni regolate da agenti del traffico",
+          "answer": "VERO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "E' consentito il sorpasso in prossimità o in corrispondenza di passaggi a livello senza barriere se la circolazione è regolata da semafori",
+          "answer": "VERO"
+        },
+        {
+          "id": 17,
+          "number": 17,
+          "text": "E' vietato il sorpasso di un veicolo che si sia arrestato in corrispondenza di un passaggio pedonale per consentire l'attraversamento di pedoni",
+          "answer": "VERO"
+        },
+        {
+          "id": 18,
+          "number": 18,
+          "text": "E' vietato il sorpasso di un veicolo che abbia rallentato in corrispondenza di un passaggio pedonale per consentire l'attraversamento dei pedoni",
+          "answer": "VERO"
+        },
+        {
+          "id": 19,
+          "number": 19,
+          "text": "E' vietato sorpassare sulle corsie di accelerazione o di decelerazione",
+          "answer": "VERO"
+        },
+        {
+          "id": 20,
+          "number": 20,
+          "text": "E' vietato il sorpasso se si deve valicare la striscia longitudinale bianca continua semplice o doppia",
+          "answer": "VERO"
+        },
+        {
+          "id": 21,
+          "number": 21,
+          "text": "Lo spazio necessario al sorpasso aumenta se il veicolo da sorpassare accelera",
+          "answer": "VERO"
+        },
+        {
+          "id": 22,
+          "number": 22,
+          "text": "Lo spazio necessario al sorpasso aumenta in relazione alla maggiore lunghezza del veicolo da sorpassare",
+          "answer": "VERO"
+        },
+        {
+          "id": 23,
+          "number": 23,
+          "text": "Lo spazio necessario alla manovra di sorpasso aumenta in relazione alla maggiore lunghezza del veicolo che sorpassa",
+          "answer": "VERO"
+        },
+        {
+          "id": 24,
+          "number": 24,
+          "text": "Lo spazio necessario al sorpasso è maggiore se vi è poca differenza di velocità tra i veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 25,
+          "number": 25,
+          "text": "La distanza di sicurezza va rispettata anche quando si inizia la manovra di sorpasso",
+          "answer": "VERO"
+        },
+        {
+          "id": 26,
+          "number": 26,
+          "text": "E' consentito il sorpasso sul tratto discendente di un dosso in una strada a due corsie a doppio senso di marcia",
+          "answer": "VERO"
+        },
+        {
+          "id": 27,
+          "number": 27,
+          "text": "E' obbligatorio accertarsi prima di effettuare il sorpasso che non vi siano segnali che lo vietino",
+          "answer": "VERO"
+        },
+        {
+          "id": 28,
+          "number": 28,
+          "text": "La pericolosità del sorpasso nasce dalla possibilità di urtare altri veicoli che, davanti o dietro, intendano compiere la stessa manovra",
+          "answer": "VERO"
+        },
+        {
+          "id": 29,
+          "number": 29,
+          "text": "E' vietato il sorpasso se il veicolo da superare si è fermato per dare precedenza ai pedoni, anche fuori dagli attraversamenti pedonali",
+          "answer": "VERO"
+        },
+        {
+          "id": 30,
+          "number": 30,
+          "text": "E' pericoloso effettuare il rientro dopo il sorpasso se la manovra costringe i veicoli sorpassati a frenare bruscamente",
+          "answer": "VERO"
+        },
+        {
+          "id": 31,
+          "number": 31,
+          "text": "Prima di rientrare nella corsia di destra dopo il sorpasso, occorre controllare la posizione del veicolo sorpassato attraverso gli specchietti retrovisori",
+          "answer": "VERO"
+        },
+        {
+          "id": 32,
+          "number": 32,
+          "text": "Il sorpasso è consentito in caso di scarsa visibilità purché si lampeggi durante la manovra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 33,
+          "number": 33,
+          "text": "Il sorpasso è vietato in curva anche se la strada è a due carreggiate separate",
+          "answer": "FALSO"
+        },
+        {
+          "id": 34,
+          "number": 34,
+          "text": "Il sorpasso è vietato in curva anche se la strada è ad almeno due corsie per senso di marcia",
+          "answer": "FALSO"
+        },
+        {
+          "id": 35,
+          "number": 35,
+          "text": "E' consentito il sorpasso di veicoli fermi ai passaggi a livello senza barriere se il treno è distante",
+          "answer": "FALSO"
+        },
+        {
+          "id": 36,
+          "number": 36,
+          "text": "E' consentito il sorpasso di veicoli in lento movimento ai passaggi a livello senza barriere se il treno è distante",
+          "answer": "FALSO"
+        },
+        {
+          "id": 37,
+          "number": 37,
+          "text": "E' consentito il sorpasso sulle intersezioni purché non provenga nessuno dalla destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 38,
+          "number": 38,
+          "text": "E' consentito il sorpasso sulle corsie d'accelerazione purché la manovra venga effettuata con attenzione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 39,
+          "number": 39,
+          "text": "E' sempre consentito superare un veicolo a due ruote",
+          "answer": "FALSO"
+        },
+        {
+          "id": 40,
+          "number": 40,
+          "text": "E' vietato il sorpasso nelle strade a senso unico",
+          "answer": "FALSO"
+        },
+        {
+          "id": 41,
+          "number": 41,
+          "text": "E' vietato il sorpasso di veicoli della polizia",
+          "answer": "FALSO"
+        },
+        {
+          "id": 42,
+          "number": 42,
+          "text": "In autostrada si può sorpassare indifferentemente a destra e a sinistra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 43,
+          "number": 43,
+          "text": "Il sorpasso tra motocicli si può effettuare sia a destra che a sinistra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 44,
+          "number": 44,
+          "text": "Lo spazio necessario per il sorpasso aumenta se il veicolo da sorpassare rallenta",
+          "answer": "FALSO"
+        },
+        {
+          "id": 45,
+          "number": 45,
+          "text": "Lo spazio necessario per il sorpasso è indipendente dalla lunghezza dei veicoli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 46,
+          "number": 46,
+          "text": "E' vietato il sorpasso di un autobus fermo per la salita e la discesa dei passeggeri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 47,
+          "number": 47,
+          "text": "Il sorpasso è vietato sulle curve e sui dossi delle strade a senso unico",
+          "answer": "FALSO"
+        },
+        {
+          "id": 48,
+          "number": 48,
+          "text": "Il sorpasso è vietato se si è costretti a superare la linea longitudinale tratteggiata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 49,
+          "number": 49,
+          "text": "E' consentito il sorpasso a destra dei motocicli se vi è spazio sufficiente",
+          "answer": "FALSO"
+        },
+        {
+          "id": 50,
+          "number": 50,
+          "text": "In caso di intenso traffico è consentito ai motociclisti utilizzare per il sorpasso le corsie riservate",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "SORPASSO VIETATO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Quando si inizia il sorpasso è consentito segnalare la manovra ai veicoli che precedono lampeggiando con i proiettori abbaglianti",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Nell'eseguire la manovra di sorpasso occorre regolare la velocità in relazione a quella del veicolo da sorpassare",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Per eseguire la manovra di sorpasso nei centri urbani si possono momentaneamente superare i limiti di velocità",
+          "answer": "FALSO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Nell'eseguire la manovra di sorpasso bisogna mantenere strettamente la destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Nell'eseguire la manovra di sorpasso non bisogna accelerare",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Dopo il sorpasso bisogna rientrare immediatamente a destra, rallentando",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "È vietato il sorpasso degli autobus in servizio pubblico di linea",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "È vietato il sorpasso quando il veicolo che precede ha azionato l'indicatore di direzione destro",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "È vietato il sorpasso se nevica",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "È vietato il sorpasso in corrispondenza dei passi carrabili",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "È vietato il sorpasso in prossimità degli ospedali",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "È vietato il sorpasso in prossimità delle stazioni di servizio",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "SORPASSO PROSSIMITA DOSSO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il sorpasso in prossimità di un dosso è consentito sulle strade a senso unico",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il sorpasso in prossimità di un dosso è consentito sulle carreggiate a senso unico",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il sorpasso in prossimità di un dosso è consentito sulle strade a due corsie per senso di marcia",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il sorpasso in prossimità di un dosso è consentito sulle strade a due carreggiate separate",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "E'vietato sorpassare accodandosi ad un'ambulanza in servizio di emergenza",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Su carreggiate a due corsie e a doppio senso in prossimità di un dosso, è consentito sorpassare veicoli a trazione animale",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Su carreggiate a due corsie a doppio senso di marcia in prossimità di un dosso, è consentito sorpassare nella scia del veicolo che precede",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "In prossimità di un dosso è consentito invadere l'opposta semicarreggiata, per sorpassare autobus di linea fermi per la salita e discesa dei passeggeri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Non si può sorpassare in corrispondenza dei dossi su carreggiata a senso unico a due corsie",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Non si può sorpassare un veicolo che abbia segnalato l'intenzione di accostarsi al margine destro della carreggiata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Non si può sorpassare in corrispondenza dell'uscita di un pubblico parcheggio",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "E’ vietato il sorpasso se alla sinistra del veicolo si trova una linea bianca discontinua affiancata da una continua",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Non si può sorpassare sulla destra il tram che marcia al centro della carreggiata",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "PERICOLOSITA SORPASSO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Nella fase di sorpasso, il conducente è tenuto a evitare di stringere o di tagliare la strada al veicolo sorpassato",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La pericolosità del sorpasso è determinata dal rischio di urtare altri veicoli che manifestano l'intenzione di compiere la stessa manovra",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "La pericolosità del sorpasso è determinata dal rischio di collisione, in fase di avvicinamento, con il veicolo da sorpassare",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "La pericolosità del sorpasso è determinata dal rischio di collisione, in fase di rientro in corsia, con il veicolo sorpassato",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "La pericolosità del sorpasso è determinata dal rischio di urto frontale con un veicolo che provenga dal senso contrario",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "La pericolosità del sorpasso è determinata dalla ridotta larghezza della carreggiata",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Nella fase di sorpasso, il conducente è tenuto a mantenersi il più a lungo possibile nella corsia di sorpasso",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Nella fase di sorpasso, il conducente è tenuto a segnalare continuamente con l'avvisatore acustico l'effettuazione della manovra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Nella fase di sorpasso, il conducente è tenuto a mantenere una velocità almeno doppia di quella del veicolo sorpassato",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "La pericolosità del sorpasso è determinata dalla presenza, sulla strada, di delineatori normali di margine",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il sorpasso è vietato di notte, nei centri urbani con pubblica illuminazione insufficiente",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il sorpasso è vietato quando sulla carreggiata è tracciata la linea tratteggiata di mezzeria",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Il sorpasso è vietato quando sulle strade di montagna si è preceduti da un autobus di linea",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Nella fase di rientro dal sorpasso in autostrada, il conducente deve distanziarsi di almeno 100 m dal veicolo sorpassato",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Nella fase di rientro dal sorpasso il conducente deve segnalare acusticamente la manovra al veicolo sorpassato",
+          "answer": "FALSO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "Il sorpasso a destra è consentito quando il filobus è fermo per la salita e la discesa dei passeggeri, anche se non esiste salvagente",
+          "answer": "FALSO"
+        },
+        {
+          "id": 17,
+          "number": 17,
+          "text": "Il sorpasso a destra è consentito quando si percorre una strada extraurbana a senso unico",
+          "answer": "FALSO"
+        },
+        {
+          "id": 18,
+          "number": 18,
+          "text": "Il conducente che intende sorpassare deve assicurarsi che la potenza del motore del proprio veicolo sia maggiore di quella del veicolo da sorpassare",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "CONDUCENTE VEICOLO SORPASSARE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il conducente del veicolo da sorpassare ha l'obbligo di non gareggiare in velocità con il veicolo sorpassante",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il conducente del veicolo da sorpassare ha l'obbligo di non accelerare la propria andatura",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il conducente del veicolo da sorpassare ha l'obbligo di fermarsi appena possibile per far defluire il traffico se guida un veicolo molto lento",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il conducente del veicolo da sorpassare ha l'obbligo di tenersi il più possibile vicino al margine destro su strade ad unica corsia per senso di marcia",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il conducente del veicolo da sorpassare ha l'obbligo di portarsi al centro della carreggiata per evitare sorpassi in scia",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il conducente del veicolo da sorpassare ha l'obbligo di azionare la segnalazione luminosa di pericolo(lampeggio simultaneo di tutte le frecce) per segnalare che la strada è sgombra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il conducente del veicolo da sorpassare ha l'obbligo di ridurre sempre la propria velocità",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il conducente del veicolo da sorpassare ha l'obbligo di inserire le marce più basse per facilitare il sorpasso",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Per effettuare il sorpasso bisogna considerare che un veicolo trainante un caravan non può mai essere superato in una discesa a forte pendenza",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "NORME GENERICHE SORPASSO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "E' consentito sorpassare un'auto della Polizia, se non è in servizio di emergenza e non vi sono altri tipi di impedimenti",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Se si viene sorpassati mentre sopraggiunge un veicolo dal senso opposto, è consigliabile ridurre la velocità",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Se si viene sorpassati mentre sopraggiunge un veicolo dal senso opposto, occorre spostarsi il più vicino possibile al margine destro della carreggiata",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Se si viene sorpassati ed avviene un incidente, si può avere una parte di responsabilità, se non si è fatto il possibile per facilitare la manovra di sorpasso",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "E' vietato sorpassare un'auto della Polizia, non in servizio di emergenza, per non ostacolarne la marcia",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Sulle autostrade a tre corsie per senso di marcia è consentito sorpassare un'auto della polizia, anche se in servizio di emergenza",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Se si viene sorpassati mentre sopraggiunge un veicolo dal senso opposto, occorre tenere accesi i proiettori abbaglianti, come segnale di pericolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Se si viene sorpassati mentre sopraggiunge un veicolo dal senso opposto, si ha l'obbligo di mantenere la stessa velocità",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Se si viene sorpassati mentre sopraggiunge un veicolo dal senso opposto, occorre azionare l'indicatore di direzione destro, come segnale di pericolo",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "SORPASSO AUTOSTRADA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Durante un sorpasso in autostrada, la scarsa attenzione posta ai veicoli che seguono può essere causa di incidente",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Durante un sorpasso in autostrada, l'insufficiente distanza di sicurezza può essere causa di incidente",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Durante un sorpasso in autostrada, può essere causa di incidente l'improvviso spostamento sulla corsia di sorpasso di uno dei veicoli che precedono",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Durante un sorpasso in autostrada, mantenersi troppo a lungo sulla corsia di sorpasso può essere motivo di intralcio",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il sorpasso in autostrada può essere motivo di incidente, se viene effettuato accodandosi ad un veicolo che sta sorpassando",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il sorpasso in autostrada può essere motivo di incidente, se il forte vento laterale compromette la stabilità dei veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il sorpasso in autostrada può essere motivo di incidente, se viene effettuato in vicinanza di una piazzola di sosta",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il sorpasso in autostrada può essere motivo di incidente, se si viaggia con le luci anabbaglianti sempre accese",
+          "answer": "FALSO"
+        }
+      ]
+    }
+  ]
+}

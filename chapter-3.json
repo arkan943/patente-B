@@ -1,0 +1,3327 @@
+{
+  "id": 3,
+  "number": 3,
+  "topics": [
+    {
+      "name": "DIVIETO TRANSITO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato vieta la circolazione nei due sensi",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato vieta il transito a tutti i veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato vieta la circolazione ai quadricicli a motore",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato è posto su entrambi gli accessi della strada",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato vieta il transito agli autocarri",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato può avere validità limitata nel tempo, indicata in un pannello integrativo",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato consente il transito ai pedoni",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato vieta la circolazione ai ciclomotori",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato è un DIVIETO DI TRANSITO",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato consente il transito alle biciclette",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il segnale raffigurato vieta il transito unicamente ai veicoli a motore",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il segnale raffigurato consente, di norma, di entrare nella strada per effettuare la sosta e le operazioni di carico e scarico",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Il segnale raffigurato non consente l'ingresso, ma solo l'uscita dalla strada",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Il segnale raffigurato indica che la circolazione è a senso unico",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Il segnale raffigurato consente il transito alle autovetture con motore elettrico",
+          "answer": "FALSO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "Il segnale raffigurato è un segnale di pericolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 17,
+          "number": 17,
+          "text": "Il segnale raffigurato, se barrato in rosso, indica la fine del divieto",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "SENSO VIETATO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato vieta di entrare in una strada accessibile invece dall'altra parte",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "I veicoli senza motore devono rispettare il divieto imposto dal segnale rappresentato",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "I taxi devono rispettare il divieto imposto dal segnale rappresentato",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "I quadricicli a motore devono rispettare il divieto imposto dal segnale rappresentato",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il divieto imposto dal segnale raffigurato deve essere rispettato anche nelle ore notturne",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato è posto su una strada a senso unico",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato è un SENSO VIETATO",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato consente l'accesso ai motocicli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato consente l'accesso ai ciclomotori",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato non consente la circolazione dei veicoli in quella strada",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il segnale raffigurato è posto su una carreggiata a doppio senso di circolazione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il segnale raffigurato vieta la sosta, ma non la fermata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Il segnale raffigurato vieta il sorpasso",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Il segnale raffigurato consente la circolazione del traffico locale in entrambi i sensi",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Il divieto imposto dal segnale raffigurato deve essere rispettato, nei centri abitati, dalle ore 8.00 alle ore 20.00",
+          "answer": "FALSO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "Il segnale raffigurato è un DIVIETO DI TRANSITO",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "DIVIETO SORPASSO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato consente ad un'autovettura di sorpassare un motociclo",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato si può trovare sia sulle strade urbane che su quelle extraurbane",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale (A) può essere ripetuto dopo ogni incrocio con pannello integrativo (B)",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato vieta di sorpassare autocarri",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato consente di sorpassare i ciclomotori",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato vieta il sorpasso fra autoveicoli, anche se la manovra può compiersi entro la semicarreggiata",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "In presenza del segnale raffigurato un autocarro può sorpassare un motociclo",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "In presenza del segnale raffigurato un'autovettura può sorpassare un ciclomotore",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato consente il transito agli autotreni, autoarticolati ed autosnodati",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "In presenza del segnale raffigurato è vietato sorpassare anche gli autoveicoli di massa complessiva inferiore a 3,5 tonnellate",
+          "answer": "VERO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "In presenza del segnale raffigurato è vietato sorpassare veicoli a motore diversi dai motocicli e dai ciclomotori",
+          "answer": "VERO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "In presenza del segnale raffigurato è consentito sorpassare veicoli a trazione animale",
+          "answer": "VERO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "In presenza del segnale raffigurato è consentito sorpassare ciclomotori a due ruote",
+          "answer": "VERO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "In presenza del segnale raffigurato è consentito il sorpasso dei motocicli",
+          "answer": "VERO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Il segnale raffigurato consente il sorpasso delle biciclette",
+          "answer": "VERO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "In presenza del segnale raffigurato è consentito il sorpasso dei veicoli sprovvisti di motore",
+          "answer": "VERO"
+        },
+        {
+          "id": 17,
+          "number": 17,
+          "text": "In presenza del segnale raffigurato è consentito il sorpasso dei veicoli a braccia",
+          "answer": "VERO"
+        },
+        {
+          "id": 18,
+          "number": 18,
+          "text": "In presenza del segnale raffigurato è consentito il sorpasso delle carrozze a cavalli",
+          "answer": "VERO"
+        },
+        {
+          "id": 19,
+          "number": 19,
+          "text": "Il segnale raffigurato consente ad un motociclo di sorpassare un'autovettura",
+          "answer": "FALSO"
+        },
+        {
+          "id": 20,
+          "number": 20,
+          "text": "Il segnale raffigurato indica che la corsia di destra è riservata ai veicoli lenti",
+          "answer": "FALSO"
+        },
+        {
+          "id": 21,
+          "number": 21,
+          "text": "Il segnale raffigurato consente di sorpassare un'autovettura purché non si oltrepassi la striscia continua",
+          "answer": "FALSO"
+        },
+        {
+          "id": 22,
+          "number": 22,
+          "text": "Il segnale raffigurato vieta ad un motociclo di sorpassare una bicicletta",
+          "answer": "FALSO"
+        },
+        {
+          "id": 23,
+          "number": 23,
+          "text": "Il segnale raffigurato consente il sorpasso tra autovetture se non vi è la striscia bianca continua",
+          "answer": "FALSO"
+        },
+        {
+          "id": 24,
+          "number": 24,
+          "text": "Il segnale raffigurato consente ad un'autovettura di sorpassare un autocarro",
+          "answer": "FALSO"
+        },
+        {
+          "id": 25,
+          "number": 25,
+          "text": "Il segnale raffigurato si trova solo sulle strade extraurbane principali",
+          "answer": "FALSO"
+        },
+        {
+          "id": 26,
+          "number": 26,
+          "text": "In presenza del segnale raffigurato è vietato sorpassare qualsiasi veicolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 27,
+          "number": 27,
+          "text": "In presenza del segnale raffigurato è vietato il transito alle autovetture",
+          "answer": "FALSO"
+        },
+        {
+          "id": 28,
+          "number": 28,
+          "text": "Il segnale raffigurato impone di dare la precedenza nei sensi unici alternati",
+          "answer": "FALSO"
+        },
+        {
+          "id": 29,
+          "number": 29,
+          "text": "Il segnale raffigurato consente ad un motociclo di superare un autobus",
+          "answer": "FALSO"
+        },
+        {
+          "id": 30,
+          "number": 30,
+          "text": "In presenza del segnale raffigurato è consentito il sorpasso degli autoveicoli a motore elettrico",
+          "answer": "FALSO"
+        },
+        {
+          "id": 31,
+          "number": 31,
+          "text": "Il segnale raffigurato preannuncia una strettoia",
+          "answer": "FALSO"
+        },
+        {
+          "id": 32,
+          "number": 32,
+          "text": "In presenza del segnale raffigurato è consentito il sorpasso delle macchine agricole",
+          "answer": "FALSO"
+        },
+        {
+          "id": 33,
+          "number": 33,
+          "text": "In presenza del segnale raffigurato è consentito il sorpasso delle macchine operatrici",
+          "answer": "FALSO"
+        },
+        {
+          "id": 34,
+          "number": 34,
+          "text": "In presenza del segnale raffigurato è consentito il sorpasso dei veicoli a motore che procedono molto lentamente",
+          "answer": "FALSO"
+        },
+        {
+          "id": 35,
+          "number": 35,
+          "text": "In presenza del segnale raffigurato è consentito il sorpasso dei veicoli che hanno segnalato l'intenzione di svoltare a destra",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "OBBLIGO DISTANZA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "In presenza del segnale raffigurato è obbligatorio mantenere una distanza di almeno 70 metri dal veicolo che precede",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "In presenza del segnale raffigurato è consentito ad un veicolo di circolare alla distanza di 80 metri da quello che lo precede",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato vieta ad un veicolo di circolare a meno di 70 metri da quello che lo precede",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato vale anche per i motocicli",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato deve essere rispettato anche quando si viaggia a bassa velocità",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato obbliga a rispettare la distanza minima indicata",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato obbliga i veicoli a marciare a meno di 70 metri di distanza l'uno dall'altro",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato obbliga il veicolo che precede a distanziare quello che lo segue di almeno 70 metri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato indica la distanza massima da mantenere esclusivamente nei tratti di strada dove il sorpasso è vietato",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato preavvisa che a 70 metri inizia il divieto di transito per le autovetture",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "In presenza del segnale raffigurato le autovetture non possono superare la velocità di 70 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il segnale raffigurato indica la lunghezza massima del cavo di traino",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "LIMITE 80",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato è un segnale di divieto",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "In presenza del segnale raffigurato è vietato superare la velocità di 80 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato può trovarsi anche sulle autostrade",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il limite di velocità indicato sul segnale raffigurato ha validità immediatamente dopo il segnale stesso",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato prescrive di marciare a velocità inferiore o uguale a 80 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato è un segnale di prescrizione",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato vieta ai veicoli di superare la velocità indicata",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato obbliga a rispettare un limite massimo di velocità",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato indica la velocità massima alla quale i veicoli possono procedere",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato prescrive l'obbligo di viaggiare a velocità non superiore a 80 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il numero raffigurato nel segnale indica la velocità massima consentita",
+          "answer": "VERO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il segnale raffigurato consente di circolare a velocità inferiore a quella indicata",
+          "answer": "VERO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Il segnale raffigurato impone di mantenere una distanza di sicurezza di almeno 80 metri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Il segnale raffigurato non si riferisce ai motocicli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Il segnale raffigurato indica la velocità consigliata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "Il segnale raffigurato permette di effettuare il sorpasso a velocità superiore a 80 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 17,
+          "number": 17,
+          "text": "Il segnale raffigurato vieta la circolazione dei veicoli di massa totale superiore a 80 quintali",
+          "answer": "FALSO"
+        },
+        {
+          "id": 18,
+          "number": 18,
+          "text": "Il segnale raffigurato obbliga a rispettare un limite minimo di velocità",
+          "answer": "FALSO"
+        },
+        {
+          "id": 19,
+          "number": 19,
+          "text": "Il segnale raffigurato vieta il transito ai veicoli che, per costruzione, non possono raggiungere la velocità indicata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 20,
+          "number": 20,
+          "text": "Il segnale raffigurato indica un limite di velocità valido solo per autoveicoli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 21,
+          "number": 21,
+          "text": "Il segnale raffigurato obbliga a rispettare il limite minimo di velocità indicato",
+          "answer": "FALSO"
+        },
+        {
+          "id": 22,
+          "number": 22,
+          "text": "Il segnale raffigurato impone ai veicoli che non sono in grado di superare gli 80 km/h di marciare sulla corsia di destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 23,
+          "number": 23,
+          "text": "Il limite di velocità indicato dal segnale raffigurato entra in vigore 150 metri dopo il segnale stesso",
+          "answer": "FALSO"
+        },
+        {
+          "id": 24,
+          "number": 24,
+          "text": "Il segnale raffigurato vieta il transito agli autoveicoli con massa complessiva superiore al valore indicato",
+          "answer": "FALSO"
+        },
+        {
+          "id": 25,
+          "number": 25,
+          "text": "Il segnale raffigurato indica un limite di velocità valido dalle ore 8.00 alle ore 20.00",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "DIVIETO CLACSON",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato vieta l'uso del clacson",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato vieta le segnalazioni acustiche",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "In presenza del segnale raffigurato è consentito l'uso del clacson solo in caso di pericolo immediato",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato indica l'inizio di una zona in cui è vietato suonare il clacson",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "In presenza del segnale raffigurato si può utilizzare il clacson se si trasportano feriti o ammalati gravi",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato consente l'uso del clacson per richiamare l'attenzione in qualsiasi circostanza",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato deve essere rispettato soltanto dalle ore 20.00 alle ore 8.00",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato preavvisa la possibilità di incontrare una caserma dei vigili del fuoco",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato preavvisa una strettoia su strade di montagna",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato consente l'uso del clacson nei casi di ingorgo stradale",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il segnale raffigurato indica la fine del divieto di segnalazioni acustiche",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "DIVIETO SORPASSO CAMION",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato vieta ai veicoli di massa a pieno carico superiore a 3,5 tonnellate non destinati al trasporto di persone, di sorpassare veicoli a motore",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "In presenza del segnale raffigurato, un autocarro non può sorpassare veicoli a motore se sulla sua carta di circolazione è indicata una massa complessiva a pieno carico superiore a 3,5 tonnellate",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato consente ad un autocarro di massa a pieno carico inferiore a 3,5 tonnellate di sorpassare un autoarticolato",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato consente ad un autobus di massa a pieno carico pari a 18 tonnellate di sorpassare un autotreno",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "In presenza del segnale raffigurato un'autovettura con massa a pieno carico pari a 3 tonnellate trainante un carrello appendice, può sorpassare veicoli a motore",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "In presenza del segnale raffigurato un'autovettura può sorpassare un autotreno",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "In presenza del segnale raffigurato un autocaravan con massa a pieno carico pari a 4 tonnellate può effettuare manovre di sorpasso",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "In presenza del segnale raffigurato è vietato agli autocarri con massa a pieno carico superiore a 3,5 t di sorpassare un motociclo",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "In presenza del segnale raffigurato un autocarro con massa massima a pieno carico superiore a 3,5 tonnellate trainante un rimorchio leggero, può sorpassare un motociclo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "In presenza del segnale raffigurato un autocaravan di massa a pieno carico superiore a 3,5 tonnellate non può sorpassare veicoli a motore",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il segnale raffigurato consente ad un autocarro di massa complessiva superiore a 3,5 tonnellate di sorpassare un motociclo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il segnale raffigurato consente alle autovetture di sorpassare gli autocarri sulla corsia di destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Il segnale raffigurato vieta il sorpasso agli autosnodati",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Il segnale raffigurato vieta ad un'autocaravan di massa complessiva pari a 6 tonnellate di effettuare manovre di sorpasso",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "In presenza del segnale raffigurato, un autocarro di massa a pieno carico pari a 3 tonnellate non può effettuare manovre di sorpasso",
+          "answer": "FALSO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "In presenza del segnale raffigurato i veicoli con massa a pieno carico superiore a 3,5 tonnellate destinati al trasporto di persone, non possono effettuare manovre di sorpasso",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "VEICOLI TRAZIONE ANIMALE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato vieta il transito ai veicoli a trazione animale",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato vieta il transito ai veicoli trainati da cavalli",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato vieta la circolazione alle carrozze a cavalli",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato vieta il transito ai veicoli trainati da asini",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato consente il transito dei motocicli",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato consente il transito degli autoveicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato vieta il transito ai veicoli a motore",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato vige, nei centri abitati, dalle ore 8.00 alle ore 20.00",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato consente il transito ai veicoli a trazione animale se muniti di pneumatici",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato indica una strada riservata ai carri agricoli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il segnale raffigurato vieta il transito ai veicoli a braccia",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il segnale raffigurato vieta la circolazione a tutti i veicoli sprovvisti di motore",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "DIVIETO TRANSITO PEDONI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato vieta il transito ai pedoni",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato consente il transito agli autoveicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato consente il transito ai motocicli",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato consente il transito ai quadricicli a motore",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato consente il transito alle biciclette",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato vieta il transito ai ciclomotori",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato vale dalle ore 8.00 alle ore 20.00",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato indica un'area urbana riservata a parco giochi e divertimenti",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato obbliga i pedoni a circolare sul margine sinistro della carreggiata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato indica l'inizio di un percorso pedonale",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "TRANSITO BICICLETTE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato vieta il transito alle biciclette",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato è un segnale di divieto",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato consente il transito ai quadricicli a motore",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato consente il transito ai pedoni",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato consente il transito ai ciclomotori a due ruote",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato vieta il transito ai quadricicli a pedale",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato vieta il transito ai tandem",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato vale dalle ore 8.00 alle ore 20.00",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato consente il transito delle biciclette nelle ore notturne",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato vieta il transito ai motocicli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il segnale raffigurato vieta il transito ai ciclomotori",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il segnale raffigurato indica la presenza di una corsia riservata a biciclette e ciclomotori",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Il segnale raffigurato indica un parcheggio per le biciclette",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "DIVIETO TRANSITO MOTOCICLI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato vieta il transito ai motocicli",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato consente il transito ai tricicli e ai quadricicli a motore",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato consente il transito alle autovetture",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato consente il transito alle biciclette",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato vieta il transito ai motocicli di qualsiasi cilindrata",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato consente il transito ai motocicli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato vieta il transito a tutti i veicoli a due ruote",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato si riferisce ai soli motocicli di cilindrata superiore ai 125 cm3",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato consente il transito ai motocicli dotati di cellula di sicurezza",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato vieta il transito ai ciclomotori",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il segnale raffigurato vieta il transito ai quadricicli a motore",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il segnale raffigurato è un segnale di pericolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Il segnale raffigurato obbliga i motociclisti a servirsi della pista loro riservata",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "VEICOLI BRACCIA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato vieta il transito ai veicoli a braccia",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato consente il transito delle biciclette",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato consente il transito dei ciclomotori",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato consente il transito di autovetture che trainano un carrello-appendice",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato vieta il transito di carretti a mano",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato indica una strada riservata ai venditori ambulanti",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato vieta il transito dei veicoli a motore durante le ore di mercato",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato è un segnale di pericolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato vale, per tutti i veicoli, durante le ore di mercato",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato vieta il transito di veicoli a trazione animale",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il segnale raffigurato vieta il transito ad un motociclo, anche se spinto a braccia",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "DIVIETO TRANSITO AUTOVEICOLI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato vieta il transito a tutti gli autoveicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato vieta il transito ai tricicli a motore",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "In presenza del segnale raffigurato è permesso il transito ai motocicli",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "In presenza del segnale raffigurato è permesso il transito ai ciclomotori a due ruote",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato vieta il transito ai quadricicli a motore",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "In presenza del segnale raffigurato è permesso il transito ai veicoli sprovvisti di motore",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "In presenza del segnale raffigurato è permesso il transito ai quadricicli a motore",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato vieta il transito alle sole autovetture non catalizzate",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "In presenza del segnale raffigurato è consentito il transito alle autovetture adibite al servizio di taxi",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "In presenza del segnale raffigurato è permesso il transito a tutti i tricicli a motore",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "In presenza del segnale raffigurato è consentito il transito agli autobus",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "In presenza del segnale raffigurato è consentito il transito agli autocarri",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "DIVIETO TRANSITO AUTOBUS",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato indica il divieto di transito agli autobus",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "In presenza del segnale raffigurato è consentito il transito alle autovetture",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "In presenza del segnale raffigurato è consentito il transito agli autocarri",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "In presenza del segnale raffigurato è consentito il transito ai motocicli",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "In presenza del segnale raffigurato è consentito il transito alle autocaravan",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato vieta il transito anche agli autobus di massa a pieno carico inferiore a 3,5 tonnellate",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "In presenza del segnale raffigurato è consentito il transito agli autobus turistici",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato segnala una corsia riservata agli autobus",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato preannuncia un'area di sosta per autobus turistici",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "In presenza del segnale raffigurato è consentito il transito agli scuolabus",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il segnale raffigurato vieta il transito alle autocaravan",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il segnale raffigurato è valido solo nei giorni feriali",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "TRANSITO MEZZI PESANTI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato vieta il transito ai veicoli adibiti al trasporto di cose con massa a pieno carico superiore a 3,5 tonnellate",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "In presenza del segnale raffigurato è consentito il transito di autobus di massa complessiva superiore a 3,5 tonnellate",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "In presenza del segnale raffigurato è consentito il transito di un'autocaravan di massa a pieno carico superiore a 3,5 tonnellate",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato può essere munito di pannello integrativo con un diverso valore della massa ammessa al transito",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato vieta il transito di un autocarro di massa a pieno carico pari a 3 tonnellate",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato vieta il transito a tutti gli autocarri carrozzati con furgone chiuso",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "In presenza del segnale raffigurato è consentito il transito a tutti gli autocarri carrozzati con cassone aperto",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato vieta il transito ai veicoli di massa superiore a 3,5 tonnellate destinati al trasporto di persone",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "In presenza del segnale raffigurato è consentito il transito agli autotreni di massa superiore a 3,5 tonnellate non adibiti al trasporto di persone",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "MEZZI MOLTO PESANTI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "In presenza del segnale raffigurato è consentito il transito alle autocaravan",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "In presenza del segnale raffigurato è consentito il transito agli autobus",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato vieta il transito agli autocarri con massa a pieno carico superiore a 6,5 tonnellate",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "In presenza del segnale raffigurato è consentito il transito ai veicoli adibiti al trasporto di cose con massa complessiva pari o inferiore a quella indicata nel segnale",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "In presenza del segnale raffigurato è vietato il transito di autocarri se sulla carta di circolazione è indicata una massa a pieno carico superiore a 6,5 tonnellate",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "In presenza del segnale raffigurato è consentito il transito agli autocarri di massa complessiva pari a 7,5 tonnellate",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato vieta il transito ai veicoli di massa superiore a 6,5 tonnellate destinati al trasporto di persone",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "In presenza del segnale raffigurato è consentito il transito agli autoveicoli ad uso speciale di massa superiore a 6,5 tonnellate",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato preannuncia una pesa pubblica nelle vicinanze",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato vieta il transito di autobus di massa complessiva superiore a 10 tonnellate",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "TRANSITO VEICOLI RIMORCHIO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato può essere integrato con pannello che consente il traino di rimorchi di massa non superiore a quella indicata nel pannello stesso",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato vieta il transito agli autotreni",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "In presenza del segnale raffigurato è consentito il transito di un autoveicolo trainante un carrello-appendice",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato vieta il transito ai veicoli a motore trainanti un rimorchio",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "In presenza del segnale raffigurato è consentito il transito agli autosnodati",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "In presenza del segnale raffigurato è consentito il transito di un'autovettura trainante un caravan",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato vale soltanto per i veicoli adibiti al trasporto di merci",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato indica autocarri in rallentamento",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato indica che gli autotreni debbono procedere ad una distanza di almeno 100 metri tra di loro",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "In presenza del segnale raffigurato è consentito il transito ad un'autovettura che traina un rimorchio per imbarcazione",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "TRANSITO MACCHINE AGRICOLE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato vieta il transito alle trattrici agricole",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "In presenza del segnale raffigurato è consentito il transito di veicoli sgombraneve",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato vale sia di giorno che di notte",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "In presenza del segnale raffigurato è consentito il transito alle macchine operatrici destinate a lavori di manutenzione stradale",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato vale sia per le macchine agricole gommate, sia per quelle cingolate",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "In presenza del segnale raffigurato è consentito il transito ai motocicli",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "In presenza del segnale raffigurato è consentito il transito ai quadricicli a motore",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "In presenza del segnale raffigurato è consentito il transito alle macchine agricole",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "In presenza del segnale raffigurato è consentito il traino dei rimorchi agricoli di massa complessiva fino a 1,5 tonnellate",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato vieta il transito ai trattori stradali per semirimorchi",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il segnale raffigurato vieta il transito ai quadricicli a motore",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il segnale raffigurato è obbligatorio in corrispondenza degli accessi privati",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Il segnale raffigurato si trova soltanto sulla rete stradale delle aziende agricole",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "In presenza del segnale raffigurato è consentito il transito alle macchine agricole durante le fiere",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "MERCI PERICOLOSE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato vieta il transito ai veicoli che trasportano merci pericolose",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato vieta il transito alle autocisterne che trasportano benzina",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato vieta il transito ai veicoli che trasportano carni macellate",
+          "answer": "FALSO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato vieta il transito agli autoveicoli con motore alimentato a gas liquido (GPL)",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato vieta il transito agli autocarri telonati",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato vieta il transito ai veicoli che trasportano merci deperibili",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato vieta il transito ai veicoli con furgone frigorifero",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "TRASPORTO ESPLOSIVI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato vieta il transito ai veicoli che trasportano esplosivi",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il carburante contenuto nel serbatoio del veicolo non si considera trasporto di materiale infiammabile vietato dal segnale in figura",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "In presenza del segnale raffigurato è consentito il transito di autovetture alimentate a metano",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato vieta il transito ai veicoli che trasportano prodotti facilmente infiammabili",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "In presenza del segnale raffigurato gli autoveicoli che trasportano esplosivi possono effettuare manovre di sorpasso",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato prescrive di fare attenzione al transito di veicoli che trasportano esplosivo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "In presenza del segnale raffigurato è consentito il transito ai veicoli che trasportano prodotti facilmente infiammabili, purché non esplosivi",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "In presenza del segnale raffigurato è consentito il traino di veicoli che trasportano prodotti facilmente infiammabili",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "VEICOLI ACQUA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato vieta il transito ai veicoli che trasportano sostanze suscettibili di contaminare l'acqua",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "In presenza del segnale raffigurato è consentito il transito di autoveicoli che trasportano prodotti che non contaminano l'acqua",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "In presenza del segnale raffigurato è consentito il transito alle autocisterne che trasportano acqua",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "In presenza del segnale raffigurato è consentito il transito alle innaffiatrici stradali",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "In presenza del segnale raffigurato è consentito il transito di rimorchi che trasportano sostanze che possono contaminare l'acqua",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato preannuncia una zona soggetta ad allagamento",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato preannuncia la probabile presenza di acqua sulla carreggiata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato vieta la sosta delle autocisterne",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato vieta il transito alle cisterne vuote",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "DIVIETO VEICOLI LARGHI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato si riferisce ai veicoli anche se sprovvisti di motore",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato può trovarsi prima di una strettoia",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato è posto sulle strade sia urbane che extraurbane",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato indica la larghezza massima dei veicoli ammessi al transito",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "In presenza del segnale raffigurato è consentito il transito di autotreni larghi 2,30 metri",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato si riferisce a tutti i veicoli di larghezza superiore a 2,30 metri",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato indica la distanza minima di sicurezza tra due autoveicoli in transito su quella strada",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "In presenza del segnale raffigurato i veicoli a trazione animale larghi più di 2,30 m possono transitare",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato è un divieto che non riguarda gli autobus",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato indica la larghezza di una strettoia",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il segnale raffigurato è relativo al rimorchio, ma non alla motrice",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il segnale raffigurato indica una strada larga 2,30 metri",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "TRANSITO VEICOLI ALTI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato indica l'altezza massima, misurata dal piano stradale, dei veicoli che possono transitare",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato vieta il transito degli autoveicoli con altezza, comprensiva del carico, superiore a 3,50 metri",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato indica l'altezza massima dei veicoli ammessi al transito",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "In presenza del segnale raffigurato è consentito il transito di una macchina agricola alta 3,50 metri",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato può trovarsi sia nei centri abitati che fuori",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato può trovarsi in un punto in cui la strada passa sotto un ponte",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato vieta il transito degli autoveicoli di lunghezza superiore a 3,50 metri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato indica un passaggio alto 3,50 metri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato nei centri abitati vale soltanto dalle ore 8.00 alle ore 20.00",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato indica che possono passare gli autocarri con carico alto 3,50 metri dal piano del cassone",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il segnale raffigurato indica la distanza di sicurezza da tenere dal veicolo che precede",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "VEICOLI SUPERIORI 10METRI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato vieta il transito a tutti i veicoli di lunghezza complessiva superiore a 10 metri",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "In presenza del segnale raffigurato è consentito il transito di un autotreno lungo 10 metri",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato vieta il transito a veicoli di lunghezza superiore a quella indicata",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato deve essere rispettato anche dai conducenti di autobus",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato vige anche di notte",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato deve essere rispettato anche dai conducenti di complessi di veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato deve essere rispettato solo dai conducenti di veicoli adibiti al trasporto di cose",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato obbliga un veicolo a distanziare quello che lo segue di almeno 10 metri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato indica un'area di parcheggio per autocarri lunghi al massimo 10 metri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato impone il distanziamento minimo tra autocarri per consentire alle autovetture di sorpassarli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "In presenza del segnale raffigurato è consentito il transito di una autovettura che traina un caravan anche se insieme superano i 10 metri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "In presenza del segnale raffigurato è consentito il transito a tutti gli autosnodati per trasporto di persone",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Il segnale raffigurato preannuncia che gli autocarri devono mantenere una distanza di sicurezza di almeno 10 metri",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "SETTE TONNELLATE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato vieta il transito ai veicoli aventi una massa effettiva superiore a quella indicata",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato, integrato con pannello, può vietare il transito contemporaneo di più veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato vieta il transito agli autocarri di tara superiore a 7 tonnellate",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "In presenza del segnale raffigurato è consentito il transito di una macchina agricola di massa a pieno carico pari a 7 tonnellate",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato si può trovare prima di un ponte",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "In presenza del segnale raffigurato è consentito il transito ai veicoli il cui asse più caricato ha massa superiore a quella indicata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato, nei centri abitati, vige dalle ore 8.00 alle ore 20.00",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "In presenza del segnale raffigurato è consentito il transito di autobus di massa superiore a 7 tonnellate",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato vieta il transito ai soli veicoli per trasporto merci di massa superiore a 7 tonnellate",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato vieta il transito ai veicoli di lunghezza superiore a 7 metri",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "MASSA PER ASSE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato vieta il transito ai veicoli aventi sull'asse più caricato una massa effettiva superiore a quella indicata",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "In presenza del segnale raffigurato è consentito il transito di autocarri aventi massa effettiva per asse di 2,5 tonnellate",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato vieta il transito ai veicoli aventi una massa effettiva per asse superiore a 2,5 tonnellate",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato fa riferimento alla massa effettiva sull'asse al momento del transito",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato può trovarsi prima di un ponte",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato obbliga i veicoli aventi massa per asse superiore a 2,5 tonnellate a procedere a passo d'uomo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato vieta il transito agli autocarri di massa complessiva superiore a quella indicata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato vale solo per autoveicoli con ruote gemellate",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato nei centri abitati vige dalle ore 8.00 alle ore 20.00",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato vieta il transito a tutti i veicoli con massa complessiva a pieno carico superiore a 2,5 tonnellate",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FINE PRESCRIZIONE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato indica la fine delle prescrizioni precedentemente imposte",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato indica la fine di divieti precedentemente imposti",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato è un segnale di via libera",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato è un segnale di fine prescrizione",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato indica il punto dal quale le prescrizioni precedentemente indicate non sono più valide",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato indica la fine di un cantiere di lavoro",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato riguarda soltanto i veicoli in servizio pubblico",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato è un segnale di indicazione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato indica la fine di un centro abitato",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato indica la fine del pericolo precedentemente segnalato",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FINE PRESCRIZIONE VELOCITA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato indica la fine di una prescrizione",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato indica la fine del limite massimo di velocità",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato consente di circolare a velocità superiore a 50 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato consente di circolare entro i limiti di velocità vigenti per quel tipo di strada",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato consente di marciare anche a velocità inferiore a 50 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato indica la fine del relativo divieto",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato indica il limite di velocità per tutti i veicoli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato vieta di superare la velocità di 50 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato indica la fine del limite minimo di velocità",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato indica la fine dell'obbligo di mantenere una distanza di sicurezza di almeno 50 metri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il segnale raffigurato prescrive ai veicoli che non superano la velocità di 50 km/h di marciare sulla corsia di destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il segnale raffigurato indica la velocità consigliata",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FINE DIVIETO SORPASSO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato indica la fine del divieto di sorpasso precedentemente imposto",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "In presenza del segnale raffigurato è vietato il sorpasso se deve essere oltrepassata la striscia continua",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato indica il punto in cui termina il divieto di sorpasso",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato non impone un particolare limite di velocità",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato può essere posto sia nei centri urbani che fuori",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato è un segnale di fine prescrizione",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato ha validità per tutte le 24 ore",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato indica la fine del divieto di sorpasso tra le sole autovetture",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato indica la fine del divieto di transito per tutti gli autoveicoli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato prescrive il divieto di marcia per file parallele",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il segnale raffigurato indica la fine del limite massimo di velocità",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il segnale raffigurato indica la fine del divieto di sosta su entrambi i lati della strada",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Il segnale raffigurato indica che è finito l'obbligo di mantenere la distanza di sicurezza",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Il segnale raffigurato indica la fine del divieto di sosta in seconda fila",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FINE DIVIETO SORPASSO MEZZI PESANTI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "In presenza del segnale raffigurato un autotreno di massa pari a 44 tonnellate può sorpassare un'autovettura",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato indica la fine del divieto di sorpasso precedentemente imposto",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "In presenza del segnale raffigurato un autocarro può sorpassare un autobus",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato indica la fine del divieto di sorpasso per veicoli merci di massa a pieno carico superiore a 3,5 tonnellate",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato è un segnale di fine prescrizione",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "In presenza del segnale raffigurato è vietato il transito degli autotreni, autosnodati, autoarticolati",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "In presenza del segnale raffigurato le autovetture devono sorpassare gli autocarri sulla corsia di destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato indica la fine del divieto di sorpasso per autobus di massa a pieno carico superiore a 3,5 tonnellate",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato è un segnale di pericolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato non vale per gli autocarri di massa complessiva pari a 7 tonnellate",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "DIVIETO SOSTA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato è posto nei luoghi dove la sosta è vietata",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato vieta la sosta sulle strade urbane dalle ore 8.00 alle ore 20.00, salvo diversa indicazione",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato può essere integrato da pannelli per indicarne l'inizio, il proseguimento o la fine",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato cessa di validità dopo il primo incrocio, se non ripetuto",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato consente la fermata",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato consente la sosta nel tratto precedente",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato, opportunamente integrato, può vietare la sosta nei centri abitati dalle ore 0,00 alle 24,00",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato vieta la sosta, ma non la fermata",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato contraddistingue le aree dove è proibito lasciare in sosta un veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato, lungo strade extraurbane, indica divieto permanente di sosta in assenza di indicazioni integrative",
+          "answer": "VERO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il segnale (A), se integrato con pannello (B), indica una zona in cui vige divieto di sosta",
+          "answer": "VERO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il segnale raffigurato vieta la sosta sul lato della strada dove è posto",
+          "answer": "VERO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Il segnale (A) con il pannello (B) vieta la sosta solo nei giorni lavorativi",
+          "answer": "VERO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Il segnale (A), integrato con il pannello (B), indica una ZONA RIMOZIONE COATTA",
+          "answer": "VERO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Il segnale (A), se integrato con pannello (B), indica una zona in cui vige divieto di sosta, con rimozione del veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "Il segnale raffigurato non vieta la fermata",
+          "answer": "VERO"
+        },
+        {
+          "id": 17,
+          "number": 17,
+          "text": "Il segnale raffigurato è un segnale di prescrizione",
+          "answer": "VERO"
+        },
+        {
+          "id": 18,
+          "number": 18,
+          "text": "Il segnale raffigurato non è posto nei luoghi ove per regola generale vige il divieto di sosta",
+          "answer": "VERO"
+        },
+        {
+          "id": 19,
+          "number": 19,
+          "text": "Il segnale raffigurato vieta l'abbandono prolungato nel tempo del veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 20,
+          "number": 20,
+          "text": "Il segnale raffigurato, posto nei centri abitati, vieta, di norma, la sosta dalle ore 8.00 alle 20.00",
+          "answer": "VERO"
+        },
+        {
+          "id": 21,
+          "number": 21,
+          "text": "Il segnale (A), integrato con il pannello (B), consente la sosta agli autobus",
+          "answer": "VERO"
+        },
+        {
+          "id": 22,
+          "number": 22,
+          "text": "Il segnale (A), integrato con il pannello (B), vieta la sosta soltanto nei giorni festivi",
+          "answer": "VERO"
+        },
+        {
+          "id": 23,
+          "number": 23,
+          "text": "Il segnale raffigurato vieta la sosta ma non la fermata",
+          "answer": "VERO"
+        },
+        {
+          "id": 24,
+          "number": 24,
+          "text": "Il segnale raffigurato, se posto sul lato sinistro di una strada a senso unico, vieta la sosta anche sul lato destro",
+          "answer": "FALSO"
+        },
+        {
+          "id": 25,
+          "number": 25,
+          "text": "Il segnale raffigurato vieta la sosta sul tratto precedente",
+          "answer": "FALSO"
+        },
+        {
+          "id": 26,
+          "number": 26,
+          "text": "Il segnale raffigurato preannuncia un divieto di fermata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 27,
+          "number": 27,
+          "text": "Il segnale raffigurato non vale per i motocicli ed i ciclomotori",
+          "answer": "FALSO"
+        },
+        {
+          "id": 28,
+          "number": 28,
+          "text": "In presenza del segnale raffigurato è sempre prevista la rimozione forzata del veicolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 29,
+          "number": 29,
+          "text": "Il segnale raffigurato indica che la sosta è regolamentata con l'uso di parchimetri a pagamento",
+          "answer": "FALSO"
+        },
+        {
+          "id": 30,
+          "number": 30,
+          "text": "Il segnale raffigurato consente la sosta ai residenti",
+          "answer": "FALSO"
+        },
+        {
+          "id": 31,
+          "number": 31,
+          "text": "Il segnale raffigurato consente la sosta esponendo il tagliando emesso da un parchimetro",
+          "answer": "FALSO"
+        },
+        {
+          "id": 32,
+          "number": 32,
+          "text": "Il segnale raffigurato, nelle strade extraurbane, consente la sosta dopo le ore 20.00",
+          "answer": "FALSO"
+        },
+        {
+          "id": 33,
+          "number": 33,
+          "text": "Il segnale raffigurato consente la sosta soltanto ai veicoli a due ruote",
+          "answer": "FALSO"
+        },
+        {
+          "id": 34,
+          "number": 34,
+          "text": "Il segnale raffigurato consente la sosta ai quadricicli a motore",
+          "answer": "FALSO"
+        },
+        {
+          "id": 35,
+          "number": 35,
+          "text": "Il segnale raffigurato, nei centri urbani, prescrive il divieto di sosta dalle ore 20.00 alle ore 8.00, salvo diversa indicazione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 36,
+          "number": 36,
+          "text": "Il segnale raffigurato indica che la sosta è regolamentata mediante disco orario",
+          "answer": "FALSO"
+        },
+        {
+          "id": 37,
+          "number": 37,
+          "text": "Il segnale (A), se integrato con il pannello (B), è divieto di sosta permanente",
+          "answer": "FALSO"
+        },
+        {
+          "id": 38,
+          "number": 38,
+          "text": "Il segnale raffigurato, opportunamente integrato, può vietare la sosta in doppia fila",
+          "answer": "FALSO"
+        },
+        {
+          "id": 39,
+          "number": 39,
+          "text": "Il segnale raffigurato vieta la sospensione temporanea della marcia per la salita e discesa dei passeggeri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 40,
+          "number": 40,
+          "text": "Lungo le strade extraurbane, il segnale raffigurato vale soltanto nelle ore diurne",
+          "answer": "FALSO"
+        },
+        {
+          "id": 41,
+          "number": 41,
+          "text": "Il segnale raffigurato vieta la sosta dei veicoli su ambo i lati della carreggiata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 42,
+          "number": 42,
+          "text": "Il segnale raffigurato permette la sosta degli autobus",
+          "answer": "FALSO"
+        },
+        {
+          "id": 43,
+          "number": 43,
+          "text": "Il segnale raffigurato permette la sosta dei ciclomotori",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "DIVIETO FERMATA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato vieta la temporanea sospensione della marcia del veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato vieta la fermata volontaria di tutti i veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Lungo le strade dove è posto, il segnale raffigurato vale 24 ore su 24",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato vieta la sosta sia di giorno che di notte, anche nei centri abitati",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato vieta la fermata a tutti i veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato, in assenza di iscrizioni integrative, vige per tutto l'arco delle ventiquattro ore",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato vieta qualsiasi volontaria fermata del veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "In presenza del segnale raffigurato è sempre disposta la rimozione forzata del veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale (A), se integrato con il pannello (B), vieta la fermata nel tratto precedente",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale (A), se integrato con il pannello (B), indica la fine del divieto di fermata e di sosta",
+          "answer": "VERO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il segnale raffigurato vieta la sosta, ma consente la fermata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Lungo le strade urbane, il segnale raffigurato indica che il divieto di fermata vige dalle ore 8.00 alle 20.00",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Il segnale raffigurato consente la fermata per far salire o scendere passeggeri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Il segnale raffigurato consente la fermata se il veicolo non arreca intralcio alla circolazione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Il segnale raffigurato vieta la fermata, ma consente la sosta",
+          "answer": "FALSO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "Il segnale raffigurato non vale per gli autobus",
+          "answer": "FALSO"
+        },
+        {
+          "id": 17,
+          "number": 17,
+          "text": "Il segnale raffigurato non vale per i taxi",
+          "answer": "FALSO"
+        },
+        {
+          "id": 18,
+          "number": 18,
+          "text": "Il segnale raffigurato è un preavviso di divieto di sosta",
+          "answer": "FALSO"
+        },
+        {
+          "id": 19,
+          "number": 19,
+          "text": "Il segnale raffigurato vale solo nei giorni feriali, salvo diversa indicazione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 20,
+          "number": 20,
+          "text": "Il segnale raffigurato consente la fermata del veicolo per la salita e la discesa dei passeggeri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 21,
+          "number": 21,
+          "text": "Il segnale raffigurato preannuncia la fine del divieto di sosta",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "SEGNALE PARCHEGGIO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato indica un parcheggio autorizzato",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato indica un'area attrezzata ed organizzata per sostare a tempo indeterminato, salvo diversa indicazione",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato indica un'area di parcheggio e può essere integrato con un pannello che ne indica la distanza",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato indica un'area di parcheggio e può essere integrato con un pannello che indica le categorie cui la stessa è riservata",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato indica un'area di parcheggio e può essere integrato con pannello che indica le categorie di veicoli esclusi",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato indica un'area di parcheggio e può essere integrato con un pannello che ne indica la limitazione nel tempo",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato indica un'area di parcheggio e può essere integrato con un pannello che indica l'orario e le tariffe",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato indica un'area di parcheggio e può essere integrato con un pannello indicante la disposizione dei veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato indica un'area di sosta con parchimetro",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato indica che il parcheggio è ammesso dalle 8.00 alle 20.00",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il segnale raffigurato indica un’area in cui è possibile la sosta al massimo per un’ora",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il segnale raffigurato indica la sosta libera, ma con divieto di fermata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Il segnale raffigurato indica un'area di parcheggio riservato ai veicoli della Polizia di Stato",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Il segnale raffigurato indica un'area di parcheggio e può essere integrato con un pannello che indica la superficie disponibile",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Il segnale raffigurato indica un'area di parcheggio e può essere integrato con la prescrizione di lasciare la chiave nel quadro",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "PREANNUNCIO AREA PARCHEGGIO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato preannuncia che nella direzione della freccia vi è un parcheggio",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato preannuncia una zona di parcheggio procedendo nel senso della freccia",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato preannuncia un parcheggio a 300 metri nel senso della freccia",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato preannuncia un posto di pronto soccorso nel senso della freccia",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato preannuncia un parcheggio vietato nel senso della freccia",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato preannuncia che la sosta e il parcheggio sono vietati nel senso della freccia",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato preannuncia di procedere oltre perché il parcheggio è riservato",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "SEGNALE PASSO CARRABILE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato vieta la sosta nel luogo dove è posto",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato indica la zona per l'accesso dei veicoli alle proprietà laterali",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato indica lo sbocco di un passo carrabile",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato consente la fermata, purché il veicolo non sia di intralcio",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato, per essere valido, deve contenere l'indicazione dell'ente che ha concesso l'autorizzazione, il numero e l'anno del rilascio",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato è posto soltanto nelle strade urbane",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato vale solo nelle ore diurne",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato vale solo nelle ore notturne",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato consente la sosta a particolari categorie di veicoli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato consente la sosta ai veicoli adibiti al pronto soccorso non in servizio",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "DIVIETO SOSTA CONTRASSEGNO PERSONE INVALIDE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato consente la sosta ai veicoli al servizio di persone invalide munite dell'apposito contrassegno",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato è un segnale di prescrizione",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato rappresenta una specifica eccezione al divieto di sosta",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato non consente la sosta a veicoli diversi da quelli al servizio di persone invalide",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato consente la sosta agli scuolabus",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato indica una corsia riservata ai veicoli al servizio di persone invalide",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato è un divieto di sosta per i veicoli al servizio di invalidi, ed indica il più vicino parcheggio",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato preavvisa una zona vietata al traffico regolare perché attrezzata per persone invalide",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato, nella strada ove è posto, consente il transito ai soli veicoli al servizio di persone invalide",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato consente la sosta ai ciclomotori e ai motocicli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il segnale raffigurato consente la sosta esponendo il tagliando emesso da un parchimetro",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "REGOLAZIONE SOSTA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato rappresenta una regolazione della sosta",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato consente la sosta dalle ore 9.00 alle 17.00",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato vieta la sosta dalle ore 17.00 alle 20.00",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato consente la sosta in alcune ore e la vieta in altre",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato consente la sosta dalle ore 20.00 alle ore 7.00",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato vieta la sosta dalle ore 7.00 alle ore 9.00",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato, nei centri abitati, consente la sosta dalle ore 20.00 alle 8.00",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato indica una zona destinata al parcheggio con impiego del disco orario",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato vieta la fermata del veicolo tra le ore 17.00 e le 20.00",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato consente il parcheggio dalle ore 7.00 alle 9.00",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Nelle ore in cui è vietata la sosta, il segnale raffigurato comporta la rimozione del veicolo",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "DIVIETO SOSTA TEMPORANEO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato è un segnale di DIVIETO DI SOSTA TEMPORANEO",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato è posto nei tratti di strada ove vengono effettuate operazioni di pulizia meccanica delle strade",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato vieta la sosta nei periodi in cui viene effettuata la pulizia meccanica della strada",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato, nei centri urbani, segnala il divieto di sosta limitato ai giorni e alle ore indicate",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato indica la presenza di macchine sgombraneve al lavoro sulla strada",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato segnala che nelle ore indicate vige il DIVIETO DI SOSTA per i veicoli rappresentati in figura",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato indica che nei giorni e nelle ore indicate è vietata la sosta ai mezzi di pulizia",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato indica presenza di un deposito con probabile uscita di mezzi per pulizia meccanica delle strade",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "AUTOTRENI AUTOARTICOLATI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato vieta il transito ad autotreni ed autoarticolati",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "In presenza del segnale raffigurato è vietato il transito alle categorie di veicoli rappresentati in figura",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato è un divieto di transito per determinate categorie di veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato indica che i veicoli delle categorie rappresentate in figura non possono transitare",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato indica che possono transitare tutti i veicoli esclusi quelli delle categorie rappresentate in figura",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato indica un itinerario obbligatorio per gli autoveicoli delle categorie rappresentate in figura",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato preannuncia un parcheggio per autocarri ed autotreni",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato vieta il transito di tutti i veicoli con esclusione di quelli rappresentati in figura",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato vieta la sosta ad autotreni ed autoarticolati",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato presegnala una strada riservata ai veicoli delle categorie rappresentate in figura",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il segnale raffigurato indica un divieto di sosta per autotreni e autoarticolati",
+          "answer": "FALSO"
+        }
+      ]
+    }
+  ]
+}

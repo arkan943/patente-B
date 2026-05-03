@@ -1,0 +1,3442 @@
+{
+  "id": 1,
+  "number": 1,
+  "topics": [
+    {
+      "name": "CARREGGIATA DOPPIO SENSO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "In una carreggiata del tipo rappresentato si può sorpassare anche in curva",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La carreggiata del tipo rappresentato è a doppio senso di circolazione",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "In una carreggiata extraurbana del tipo rappresentato le corsie interne sono, di norma, riservate al sorpasso",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "In una carreggiata del tipo rappresentato non si può effettuare l'inversione di marcia",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "In una carreggiata extraurbana del tipo rappresentato si può sorpassare indifferentemente sia da destra che da sinistra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "In una carreggiata extraurbana del tipo rappresentato si può sempre marciare per file parallele",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "In una carreggiata del tipo rappresentato possiamo iniziare un sorpasso anche se il conducente che sta dietro ha già iniziato la stessa manovra",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "STRADA SEI CORSIE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Nella strada rappresentata, per ogni senso di marcia, la corsia di destra è, di norma, dedicata alla marcia ordinaria",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La strada rappresentata è composta da tre corsie per ogni senso di marcia",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Nella strada rappresentata, per ogni senso di marcia, le corsie di centro e di sinistra sono dedicate, di norma, al sorpasso",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "La strada rappresentata è composta da una carreggiata",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Nella strada rappresentata, per ogni senso di marcia, la corsia di centro è dedicata, di norma, alla marcia ordinaria",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Nella strada rappresentata, per ogni senso di marcia, la corsia di destra è dedicata, di norma, al sorpasso",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "La strada rappresentata è composta da due carreggiate",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Nella strada rappresentata, per ogni senso di marcia, la corsia di sinistra è dedicata, di norma, alla marcia ordinaria",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "STRADA TRE CARREGGIATE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "La strada rappresentata è composta da tre carreggiate",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La strada rappresentata è composta da otto corsie",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Nella strada rappresentata le carreggiate laterali sono, di norma, a senso unico",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Nella strada rappresentata la carreggiata centrale è, di norma, a doppio senso di circolazione",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "La strada rappresentata consente, di norma, il sorpasso anche in curva",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "La strada rappresentata è composta da quattro carreggiate, tutte a senso unico",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "La strada rappresentata è composta da otto carreggiate",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "La strada rappresentata, di norma, ha due carreggiate a doppio senso di circolazione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "La strada rappresentata è composta da tre corsie",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Nella strada rappresentata, la corsia centrale è a doppio senso di circolazione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Nelle carreggiate laterali della strada rappresentata è consentita, di norma, l'inversione di marcia",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "ATTRAVERSAMENTO PEDONALE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "L'attraversamento pedonale viene segnalato con strisce bianche parallele",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "L'attraversamento pedonale è una parte della carreggiata sulla quale è vietata la fermata dei veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "L'attraversamento pedonale è una parte della carreggiata, in cui i veicoli devono dare la precedenza ai pedoni, che attraversano sulle apposite strisce",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "L'attraversamento pedonale è una parte della carreggiata destinata al transito dei pedoni che attraversano",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "L'attraversamento pedonale è una parte della carreggiata sulla quale è vietata la sosta dei veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "L'attraversamento pedonale è una parte della strada, separata dalla carreggiata mediante una striscia gialla",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "L'attraversamento pedonale è una parte della carreggiata vietata al transito dei veicoli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "L'attraversamento pedonale non fa parte della carreggiata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "L'attraversamento pedonale è posto al di fuori della carreggiata ed è destinato al transito dei pedoni",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "L'attraversamento pedonale è una parte della carreggiata in cui è consentita la fermata ma non la sosta dei veicoli",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "STRADE EXTRAURBANE PRINCIPALI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Le strade extraurbane principali sono a carreggiate separate",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Le strade extraurbane principali sono dotate di apposite aree di sosta",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "La strada extraurbana principale non ha incroci a raso che l'attraversano",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Le strade extraurbane principali sono segnalate da cartelli stradali di inizio e fine",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Nelle strade extraurbane principali possono circolare solo alcune categorie di veicoli a motore",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Nelle strade extraurbane principali si possono trovare intersezioni (incroci) a livelli sfalsati",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Le strade extraurbane principali sono provviste di corsie di accelerazione per l'ingresso",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Sulle strade extraurbane principali è consentito circolare alla velocità massima di 130 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Le strade extraurbane principali sono contraddistinte da segnaletica verde",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Le strade extraurbane principali possono essere ad un'unica carreggiata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Sulle strade extraurbane principali è consentito circolare alla stessa velocità massima prevista per le autostrade",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Sulle strade extraurbane principali i quadricicli leggeri possono transitare",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Le strade extraurbane principali hanno una sola corsia per ogni senso di marcia",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Sulle strade extraurbane principali i ciclomotori possono transitare",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Nelle strade extraurbane principali non vi sono curve né dossi",
+          "answer": "FALSO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "Le strade extraurbane principali devono essere dotate di pannelli a messaggio variabile",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "ISOLA TRAFFICO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "L'isola di traffico serve a facilitare l'incanalamento dei veicoli verso varie direzioni",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "L'isola di traffico è delimitata da strisce bianche continue",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "L'isola di traffico può essere a raso o in rilievo (rialzata)",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "L'isola di traffico viene evidenziata mediante zebrature di colore bianco",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "L'isola di traffico è una parte della strada sulla quale è vietato il transito dei motocicli",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "L'isola di traffico a raso è costituita da zebrature di colore bianco",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "L'isola di traffico, se rialzata, è preceduta da zebrature di colore bianco",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "L'isola di traffico è una parte della strada sulla quale è vietato il transito dei veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "L'isola di traffico serve a separare la carreggiata dalla banchina",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "L'isola di traffico serve per il transito dei pedoni",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "L'isola di traffico è una piazzola di sosta per i veicoli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "L'isola di traffico può essere percorsa solo dai taxi e dagli autobus urbani",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "L'isola di traffico è la parte della città con maggiore traffico",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "L'isola di traffico corrisponde, in genere, al centro storico della città",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "L'isola di traffico è una piazzola per effettuare l'inversione di marcia",
+          "answer": "FALSO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "L'isola di traffico è posta al di fuori della strada",
+          "answer": "FALSO"
+        },
+        {
+          "id": 17,
+          "number": 17,
+          "text": "L'isola di traffico serve per la fermata dei veicoli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 18,
+          "number": 18,
+          "text": "L'isola di traffico facilita la salita e la discesa di passeggeri da tram, filobus e autobus",
+          "answer": "FALSO"
+        },
+        {
+          "id": 19,
+          "number": 19,
+          "text": "L'isola di traffico è una zona destinata al parcheggio dei veicoli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 20,
+          "number": 20,
+          "text": "L'isola di traffico è un'area pedonale urbana",
+          "answer": "FALSO"
+        },
+        {
+          "id": 21,
+          "number": 21,
+          "text": "L'isola di traffico è una parte della strada sulla quale è consentito il transito dei ciclomotori",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "INTERSEZIONE LIVELLI SFALSATI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "L'intersezione (incrocio) a livelli sfalsati comprende strade situate ad altezze diverse",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "L'intersezione (incrocio) a livelli sfalsati facilita la circolazione, perché esclude l'incrocio diretto fra i veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "L'intersezione (incrocio) a livelli sfalsati comprende rampe, sovrappassi o sottopassi",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "L'intersezione (incrocio) a livelli sfalsati è munita di infrastrutture (rampe, sovrappassi, sottopassi) per il collegamento fra strade poste a livelli diversi",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "L'intersezione a livelli sfalsati è un incrocio a raso fra una strada e i binari del treno",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Nell'intersezione (incrocio) a livelli sfalsati non valgono i limiti massimi generali di velocità",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "L'intersezione (incrocio) a livelli sfalsati è, di norma, regolata da semafori",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "INTERSEZIONE RASO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Nell'intersezione (incrocio) a raso due o più strade si incrociano allo stesso livello",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "L'intersezione (incrocio) a raso può essere regolata da semaforo",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "L'intersezione (incrocio) a raso è un'intersezione di due o più strade poste allo stesso livello",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "L'intersezione (incrocio) a raso richiede di fare attenzione ai veicoli provenienti dalle strade che si incrociano",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "L'intersezione (incrocio) a raso è un incrocio fra una strada statale e i binari del tram",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "L'intersezione (incrocio) a raso è un passaggio a livello dotato di barriere o semibarriere",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "L'intersezione (incrocio) a raso è un'intersezione a livelli sfalsati",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "L'intersezione (incrocio) a raso è un insieme di sovrappassi, sottopassi e rampe",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "L'intersezione (incrocio) a raso è un incrocio fra una strada statale e un passo carrabile",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "ZONA TRAFFICO LIMITATO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Una zona a traffico limitato è un'area in cui può essere limitata la circolazione dei veicoli solo in alcune ore",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Una zona a traffico limitato è un'area nella quale può essere limitata la circolazione solo di particolari categorie di veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "In una zona a traffico limitato possono circolare solo i veicoli autorizzati",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Una zona a traffico limitato è un'area nella quale può essere limitata la circolazione solo a particolari categorie di utenti",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Una zona a traffico limitato è delimitata da appositi segnali stradali di inizio e di fine",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "In una zona a traffico limitato non possono entrare più di un certo numero di veicoli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Una zona a traffico limitato è un'area nella quale è consentito solo il transito di ciclomotori e biciclette",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Una zona a traffico limitato è un'area sempre vietata al transito dei veicoli a motore",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Una zona a traffico limitato è un'area vietata al transito dei pedoni durante le ore notturne",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "PASSAGGIO LIVELLO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "In un passaggio a livello si possono trovare le barriere",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "In un passaggio a livello si possono trovare le semibarriere",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "In un passaggio a livello si possono trovare le luci rosse",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "In vicinanza di un passaggio a livello si trovano i pannelli distanziometrici",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "In un passaggio a livello si può trovare la croce di S. Andrea",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "In un passaggio a livello si può trovare un dispositivo di segnalazione acustica",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il passaggio a livello è un cavalcavia ferroviario o tranviario",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "In un passaggio a livello si possono trovare le luci gialle lampeggianti",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il passaggio a livello è caratterizzato dalla presenza di un attraversamento autostradale",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "In un passaggio a livello si possono trovare le corsie di accelerazione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il passaggio a livello è un passo carrabile",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il passaggio a livello è caratterizzato dalla presenza di un sottopassaggio",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "AREE PEDONALI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Nelle aree pedonali possono transitare i veicoli ad emissione zero (elettrici), se espressamente consentito",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Nelle aree pedonali possono transitare i pedoni",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Nelle aree pedonali possono transitare le biciclette",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Nelle aree pedonali possono transitare i veicoli al servizio di persone diversamente abili",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Nelle aree pedonali possono transitare i veicoli della polizia, con sirena e luce lampeggiante blu in funzione",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Nelle aree pedonali possono transitare gli autoveicoli dei vigili del fuoco, con luce lampeggiante blu e sirena in funzione",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Nelle aree pedonali possono transitare tutti i motocicli, purché diano la precedenza ai pedoni",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Nelle aree pedonali possono transitare i trattori stradali, con velocità non superiore a 30 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Nelle aree pedonali i ciclomotori possono transitare solo di giorno",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Nelle aree pedonali possono transitare tutti gli autoveicoli, ma con prudenza",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Nelle aree pedonali possono transitare i quadricicli a motore, purché non superino la velocità di 50 km/h",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "STRADA DEFINIZIONE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "La strada può essere suddivisa in carreggiate",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La strada può comprendere le piste ciclabili",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "La strada può essere a senso unico di circolazione",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "La strada può essere a doppio senso di circolazione",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "La strada è aperta alla circolazione dei pedoni, degli animali e dei veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "La strada non comprende le banchine",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "La strada è riservata alla circolazione dei soli autoveicoli e motocicli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "La strada è normalmente riservata alla circolazione dei soli veicoli e animali",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "La strada non comprende i marciapiedi",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "La strada è qualsiasi area asfaltata, limitata lateralmente dagli attraversamenti pedonali",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "AUTOSTRADA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "L'autostrada non ha incroci a raso che l'attraversano",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "L'autostrada è dotata di speciali corsie per l'ingresso e l'uscita dei veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "L'autostrada è a carreggiate indipendenti o separate da spartitraffico",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "I motocicli con cilindrata di almeno 150 cm3 possono circolare in autostrada",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Le macchine agricole non possono circolare in autostrada",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Non tutti i tipi di veicoli possono circolare in autostrada",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "L'uscita dei veicoli dalle autostrade avviene tramite corsie di decelerazione",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "L'autostrada deve essere lateralmente recintata",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Nelle autostrade possono circolare solo le autovetture",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Nelle autostrade possono circolare tutti i tipi di motocicli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "L'autostrada può comprendere piste ciclabili",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Nelle autostrade possono circolare i ciclomotori e i motocicli con cilindrata fino a 125 cm3",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Nelle autostrade possono circolare solo gli autoveicoli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Nelle autostrade possono circolare tutti i motocicli e i ciclomotori",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "CARREGGIATA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "La carreggiata può essere a senso unico di circolazione",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La carreggiata può essere a doppio senso di circolazione",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "La carreggiata può essere suddivisa in corsie",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "La carreggiata non comprende le piste ciclabili",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "La carreggiata non comprende i marciapiedi",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "La carreggiata è la parte della strada destinata normalmente alla circolazione dei veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "La carreggiata è destinata soltanto alla circolazione di carri a trazione animale",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "La carreggiata è destinata alla sosta di emergenza",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "La carreggiata è destinata alla sosta degli autocarri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "La carreggiata è la traccia lasciata dalle ruote dei veicoli sulle strade innevate",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "La carreggiata comprende le piazzole di sosta",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "PARTI CARREGGIATA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Fanno parte della carreggiata le corsie di marcia",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Fanno parte della carreggiata gli attraversamenti ciclabili",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Fanno parte della carreggiata gli attraversamenti pedonali",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Fanno parte della carreggiata le corsie di sorpasso",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Fanno parte della carreggiata le corsie di emergenza delle autostrade",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Fanno parte della carreggiata le banchine",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Fanno parte della carreggiata i marciapiedi",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "CORSIA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "La corsia può essere destinata alla normale marcia dei veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La corsia è limitata da strisce continue o discontinue",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "La corsia può essere di accelerazione",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "La corsia può essere di decelerazione",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Le corsie possono essere vietate a taluni tipi di veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "La corsia può essere riservata alla circolazione di alcune categorie di veicoli (taxi, autobus, ecc.)",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "La corsia può essere destinata ad effettuare sorpassi",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "L'ente proprietario della strada può imporre che su una corsia i veicoli transitino ad una velocità minima obbligatoria",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "La corsia è una parte della carreggiata che consente la circolazione di una sola fila di veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "La corsia può essere destinata alle soste di emergenza, in caso di guasto o malessere",
+          "answer": "VERO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "La corsia può essere riservata ai veicoli che intendono svoltare (corsia specializzata)",
+          "answer": "VERO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "La corsia può essere destinata al rallentamento dei veicoli in uscita dalle autostrade",
+          "answer": "VERO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "La corsia è destinata solo al transito dei pedoni",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "La corsia può essere a doppio senso di circolazione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "La corsia è una pista riservata alle vetture da corsa",
+          "answer": "FALSO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "La corsia non può mai essere attraversata dai pedoni",
+          "answer": "FALSO"
+        },
+        {
+          "id": 17,
+          "number": 17,
+          "text": "La corsia è formata da due carreggiate",
+          "answer": "FALSO"
+        },
+        {
+          "id": 18,
+          "number": 18,
+          "text": "La corsia è una strada a scorrimento veloce",
+          "answer": "FALSO"
+        },
+        {
+          "id": 19,
+          "number": 19,
+          "text": "Nei centri abitati, su una stessa corsia possono circolare affiancati due motocicli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 20,
+          "number": 20,
+          "text": "Fuori dai centri abitati, su una stessa corsia possono circolare affiancati due ciclomotori",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "CORSIA ACCELERAZIONE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "La corsia di accelerazione facilita l'ingresso dei veicoli in autostrada o su strade extraurbane principali",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La corsia di accelerazione serve ad entrare correttamente in autostrada",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "La corsia di accelerazione viene utilizzata per aumentare la velocità",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "La corsia di accelerazione serve per rientrare sulla carreggiata dell’autostrada dopo che si è usciti da un’area di servizio",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "La corsia di accelerazione può essere utilizzata per il sorpasso",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "La corsia di accelerazione serve per uscire da una piazzola di sosta",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "La corsia di accelerazione serve per abbandonare la carreggiata dell’autostrada ed entrare in un’area di sosta",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "CORSIA DECELERAZIONE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "La corsia di decelerazione facilita l'uscita dei veicoli dall'autostrada",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La corsia di decelerazione serve per uscire correttamente da una strada extraurbana principale",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "La corsia di decelerazione serve per uscire dalla carreggiata dell’autostrada ed entrare nell’area di servizio",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "La corsia di decelerazione può essere utilizzata per la sosta dei veicoli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "La corsia di decelerazione serve per entrare in una piazzola di sosta",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "La corsia di decelerazione serve ad entrare in autostrada",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "BANCHINA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "La banchina non consente, di norma, il transito ai veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La banchina è parte della strada, posta al di fuori della carreggiata",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "La banchina è parte della strada, situata oltre la linea bianca continua di margine della carreggiata",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "La banchina è riservata ai veicoli lenti, nelle strade in salita",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Sulle banchine la sosta dei veicoli è consentita per un massimo di 5 ore",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "La banchina divide la carreggiata in due corsie",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "La banchina è parte della carreggiata, destinata alla sosta dei veicoli",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "MARCIAPIEDE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il marciapiede è una parte della strada, rialzata o delimitata in altro modo, riservata ai pedoni",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il marciapiede è una parte della strada riservata, di norma, ai pedoni",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il marciapiede consente la sosta dei veicoli solo in presenza di apposite strisce di parcheggio",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il marciapiede è una parte della strada, al di fuori della carreggiata, destinata alla circolazione dei pedoni",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il marciapiede è una parte della carreggiata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il marciapiede è una parte della strada riservata anche alle biciclette",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il marciapiede è riservato ai pedoni e ai veicoli in sosta, qualora non sia rialzato",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il marciapiede è una parte della strada dove, di norma, è consentita la sosta dei ciclomotori",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "SALVAGENTE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il salvagente, posto in corrispondenza di attraversamenti pedonali, serve anche al riparo o alla sosta dei pedoni che attraversano la strada",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il salvagente facilita la salita e la discesa dei passeggeri da tram, filobus o autobus",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il salvagente può essere segnalato da colonnine luminose a luce gialla fissa",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il salvagente serve a dividere i sensi di marcia in una strada a doppio senso di circolazione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il salvagente serve a incanalare i veicoli in varie direzioni",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il salvagente è una persona preposta al primo soccorso",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il salvagente è un itinerario ciclopedonale",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "PASSO CARRABILE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il passo carrabile consente ai veicoli di accedere alle proprietà private laterali alla strada (garage, cortili, ecc.)",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il passo carrabile permette ai veicoli che circolano su una strada pubblica di accedere ad un'area laterale adibita alla sosta",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il passo carrabile deve essere corredato da apposito segnale, che riporti l'ente e il numero di autorizzazione",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il passo carrabile è una zona per l’accesso dei veicoli alle proprietà laterali alla strada",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "In corrispondenza del passo carrabile è consentita la fermata",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il passo carrabile è un parcheggio scambiatore",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il passo carrabile è una strada riservata ai carri trainati da animali",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il passo carrabile è una strada riservata agli autocarri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il passo carrabile è un salvagente circolare per i pedoni",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il passo carrabile è un segnale che impone la circolazione rotatoria su una piazza",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "In corrispondenza del passo carrabile è consentita la sosta",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "CICLOMOTORI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "I veicoli a due ruote, con motore termico fino a 50 cm3 di cilindrata e velocità massima di 45 km/h sono ciclomotori",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "I ciclomotori possono avere due o tre ruote",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Non tutti i veicoli a motore a due ruote vengono classificati ciclomotori",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "I ciclomotori a due ruote non possono avere un motore termico di cilindrata superiore a 50 cm3",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "I ciclomotori sono soggetti a revisione dopo quattro anni dalla prima immatricolazione, successivamente ogni due anni",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "I ciclomotori non hanno più di due ruote",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Le biciclette con pedalata assistita, dotate di motore elettrico ausiliario di potenza massima fino a 0,25 kW, sono definite ciclomotori",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Si definiscono ciclomotori tutti i veicoli a due ruote di cilindrata superiore a 50 cm3",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "I ciclomotori, per essere definiti tali, devono essere muniti di cambio manuale",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "I ciclomotori possono circolare alla velocità di 60 km/h fuori dai centri urbani",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "I ciclomotori non sono soggetti a revisione periodica",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "TRICICLI MOTORE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "I tricicli a motore sono veicoli a motore a tre ruote simmetriche",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "I tricicli a motore sono veicoli con motore di cilindrata superiore a 50 cm3",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "I tricicli a motore sono veicoli a motore aventi una velocità massima per costruzione superiore a 45 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "I tricicli a motore sono soggetti a revisione dopo quattro anni dalla prima immatricolazione, successivamente ogni due anni",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "I tricicli a motore sono veicoli a motore che possono essere condotti senza patente",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "I tricicli a motore sono costituiti da un motociclo e un sidecar",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "I tricicli a motore sono veicoli con motore di cilindrata inferiore a 50 cm3 e aventi velocità massima per costruzione fino a 45 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "I tricicli a motore non sono soggetti a revisione periodica",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "QUADRICICLI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "I quadricicli leggeri alimentati a benzina hanno cilindrata del motore inferiore o pari a 50 cm3",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "I quadricicli sono veicoli a motore a quattro ruote",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "I quadricicli leggeri, ai fini della circolazione, sono assimilati ai ciclomotori",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "La potenza dei quadricicli non leggeri è sempre inferiore o uguale a 15 kW",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "I quadricicli sono soggetti a revisione periodica",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "I quadricicli diversi da quelli leggeri possono essere guidati senza patente",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "I quadricicli non leggeri, ai fini della circolazione, sono equiparati ai ciclomotori",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "E' consentito sostituire il dispositivo di scarico dei quadricicli leggeri per aumentare la velocità massima, purché non si aumenti la cilindrata del motore",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "La guida dei quadricicli non leggeri è consentita già al compimento del quattordicesimo anno di età",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "I quadricicli non leggeri a manubrio e con carrozzeria aperta possono essere condotti senza casco",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "E' consentito aumentare la cilindrata dei quadricicli leggeri purché non si aumenti la velocità",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "E' consentito sostituire il motore del quadriciclo leggero per aumentare la velocità massima oltre i 45 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "I quadricicli non sono soggetti a revisione periodica",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "MACCHINE AGRICOLE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Le macchine agricole possono circolare su strada per il proprio trasferimento se immatricolate",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Le macchine agricole possono essere a ruote o a cingoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Le macchine agricole a ruote o a cingoli possono circolare su strada per il trasporto di prodotti agricoli per conto delle aziende agricole e forestali",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Le macchine agricole possono essere semoventi o trainate",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Le macchine agricole operatrici possono essere dotate di speciali attrezzature per l'esecuzione di operazioni agricole",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Le macchine operatrici possono essere semoventi o trainate",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Le macchine operatrici possono essere veicoli sgombraneve",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Le macchine operatrici possono circolare ad una velocità superiore a 50 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Le macchine operatrici a cingoli possono circolare ad una velocità superiore a 45 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Le macchine operatrici semoventi possono trasportare fino a quattro passeggeri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Per condurre macchine operatrici è necessario essere titolari della patente di guida della categoria A",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Le macchine agricole possono trasportare fino a quattro passeggeri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Sulle macchine agricole e sui loro rimorchi è consentito il trasporto di persone in piedi",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Con la patente di categoria A si possono guidare tutte le macchine agricole",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Con la patente di categoria B si possono guidare le macchine operatrici eccezionali",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "CARAVAN",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "I caravan (roulottes) sono rimorchi attrezzati per essere adibiti ad alloggio",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "I caravan (roulottes) sono utilizzabili come alloggio solo con veicolo fermo",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "I caravan (roulottes) sono muniti di targa",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "E' possibile alloggiare nei caravan (roulottes) durante la circolazione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "I caravan (roulottes) sono rimorchi destinati ai lavori agricoli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "I caravan (roulottes) sono rimorchi destinati esclusivamente al trasporto di attrezzature turistiche e sportive",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "AUTOCARAVAN CAMPER",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Le autocaravan (camper) sono veicoli aventi una speciale carrozzeria per essere adibiti al trasporto ed all'alloggio di persone",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Le autocaravan (camper) sono veicoli aventi una speciale carrozzeria per essere adibiti al trasporto ed all'alloggio al massimo del numero di persone indicato nella carta di circolazione",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Le autocaravan (camper) sono veicoli attrezzati permanentemente per essere adibiti al trasporto ed all'alloggio di persone",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Le autocaravan sono soggette a revisione periodica",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Le autocaravan (camper) sono rimorchi",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Le autocaravan (camper) sono veicoli destinati ai lavori agricoli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Le autocaravan (camper) sono veicoli destinati alla costruzione e alla manutenzione di opere stradali",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Sulle autocaravan (camper) è possibile viaggiare in piedi, solo per brevi tratti",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Le autocaravan sono soggette a revisione ogni cinque anni",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "STRISCE PANNELLI RETRORIFLETTENTI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Durante la circolazione, gli autocarri con massa massima a pieno carico superiore a 3,5 tonnellate devono essere segnalati posteriormente con pannelli retroriflettenti in figura",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Durante la circolazione, i rimorchi e i semirimorchi per trasporto di cose con massa massima a pieno carico superiore a 3,5 tonnellate devono essere segnalati posteriormente con pannelli retroriflettenti in figura",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Durante la circolazione, gli autocarri ed i rimorchi con massa massima a pieno carico superiore a 3,5 t devono essere segnalati con strisce posteriori e laterali retroriflettenti",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il pannello in figura segnala il trasporto di merci pericolose",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il pannello in figura segnala il trasporto di carichi sporgenti",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Le strisce retroriflettenti applicate lateralmente ad alcuni veicoli possono essere di colore bianco o giallo",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Le strisce retroriflettenti applicate dietro ad alcuni veicoli possono essere di colore rosso o giallo",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il conducente che vede i pannelli in figura sta seguendo un autocarro con massa a pieno carico superiore a 3,5 tonnellate",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il conducente che vede i pannelli in figura sta seguendo un rimorchio o semirimorchio per trasporto di cose con massa a pieno carico superiore a 3,5 tonnellate",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Le strisce retroriflettenti laterali devono essere apposte sugli autocarri di massa complessiva a pieno carico inferiore a 3,5 tonnellate",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Durante la circolazione, gli autocarri di massa complessiva a pieno carico inferiore o uguale a 3,5 tonnellate devono essere segnalati posteriormente con pannelli retroriflettenti gialli e rossi",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Nella parte posteriore degli autobus deve essere apposto un segnale che indica la velocità minima consentita",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Nella parte posteriore delle autovetture deve essere apposto un segnale che indica la velocità massima consentita",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "I caravan (roulottes) devono essere muniti posteriormente di strisce retroriflettenti di colore rosso o giallo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Gli autobus devono essere muniti, nella parte posteriore di strisce retroriflettenti di colore rosso o bianco",
+          "answer": "FALSO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "Il pannello in figura è installato posteriormente ai rimorchi o semirimorchi con massa a pieno carico superiore a 3,5 tonnellate",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "MOTOCICLI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "I motocicli sono veicoli a due ruote",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "I motocicli hanno cilindrata superiore a 50 cm3",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "I ciclomotori non rientrano nella categoria dei motocicli",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "I motocicli possono essere dotati di cambio automatico",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "I motocicli sono soggetti a revisione dopo quattro anni dalla prima immatricolazione, successivamente ogni due anni",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Tutti i veicoli a motore con tre ruote sono dei motocicli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "I motocicli sono veicoli a motore con più di due ruote",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il motociclo è un qualunque veicolo a due ruote",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Si definiscono motocicli solo i veicoli a due ruote di cilindrata fino a 125 cm3",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "I motocicli hanno motore di cilindrata fino a 50 cm3 e sviluppano una velocità fino a 45 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Ai fini della circolazione i quadricicli leggeri sono assimilati ai motocicli",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "AUTOVEICOLI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Gli autoveicoli sono veicoli a motore con almeno quattro ruote, esclusi i quadricicli",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "L'autoveicolo è un veicolo a motore con non meno di quattro ruote, eccetto i quadricicli",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "L'autobus viene classificato autoveicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "L'autocarro è un autoveicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "I quadricicli non sono autoveicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Gli autoveicoli sono tutti i veicoli a motore con quattro o più ruote, compresi i quadricicli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Gli autoveicoli sono tutti i veicoli con almeno due ruote",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Gli autoveicoli sono tutti i veicoli con almeno quattro ruote, compresi quelli senza motore",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il triciclo a motore è un autoveicolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "L'autoveicolo è un qualunque veicolo a motore",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "L'autoveicolo è un qualunque veicolo adibito al trasporto di merce",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "AUTOVETTURE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "L'autovettura è un veicolo a motore con quattro ruote, destinato al trasporto di massimo nove persone, compreso il conducente",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "L'autovettura fa parte degli autoveicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "L'autovettura non può avere più di nove posti, compreso il conducente",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "L'autobus non è un'autovettura",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Le autovetture possono avere motore elettrico",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Le autovetture sono soggette a revisione periodica",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Si definiscono autovetture tutti i veicoli a motore che hanno la trazione posteriore",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Le autovetture non possono trainare carrelli-appendice o rimorchi",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Vengono definite autovetture tutti i veicoli con motore anteriore",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "L'autovettura è un veicolo con dieci posti in totale, compreso il conducente",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Si definisce autovettura il veicolo blindato e appositamente attrezzato per il trasporto di valori",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "L'autocarro è un'autovettura",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "L'autovettura può avere, al massimo, cinque posti",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Le autovetture sono soggette a revisione ogni cinque anni",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "RIMORCHI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "I rimorchi o i semirimorchi sono veicoli privi di motore, destinati ad essere trainati",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "I rimorchi leggeri sono quelli di massa massima a pieno carico fino a 750 kg",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "L'autosnodato non è classificato rimorchio",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "L'autocaravan non è un rimorchio",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il caravan non è un rimorchio",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "I rimorchi leggeri sono quelli di massa massima a pieno carico fino a 500 kg",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "I semirimorchi sono rimorchi privi di impianto frenante",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "I rimorchi sono muniti di silenziatore",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "TRAFFICO INTENSO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Bisogna lasciare liberi gli incroci in caso di traffico intenso",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Bisogna lasciare liberi i passaggi a livello e i binari del tram anche in caso di traffico intenso",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Bisogna lasciare liberi gli attraversamenti pedonali e quelli ciclabili in caso di formazione di code di veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Bisogna lasciare libere le immissioni stradali (incroci, confluenze, ingressi dei parcheggi, ecc.) anche in caso di traffico intenso",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Bisogna lasciare liberi solo gli incroci regolati da semaforo in caso di formazione di code di veicoli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Bisogna lasciare liberi i cavalcavia in caso di traffico intenso",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Bisogna lasciare libere le gallerie in caso di formazione di code di veicoli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Bisogna lasciare liberi gli ingressi delle abitazioni private in caso di formazione di code di veicoli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Bisogna lasciare liberi i sottovia in caso di traffico intenso",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FILE VEICOLI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Quando si viaggia in fila con altri veicoli, non bisogna limitarsi a osservare solamente il veicolo che precede, ma occorre porre attenzione anche in lontananza, per controllare la situazione del traffico",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Per agevolare il traffico, è opportuno lasciare liberi gli sbocchi delle strade laterali quando si viaggia dietro ad una fila di veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Quando si viaggia in fila con altri veicoli, bisogna mantenere ugualmente la distanza di sicurezza",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Per una maggiore sicurezza, quando si viaggia in fila con altri veicoli, è opportuno non avvicinarsi troppo al veicolo che precede",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Per una maggiore sicurezza, quando nei centri urbani si viaggia in fila con altri veicoli, è opportuno tenere sempre accese le luci di emergenza",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Quando si viaggia in fila con altri veicoli è consentito distrarsi se si è a bassa velocità",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Quando si viaggia dietro in fila con altri veicoli, è opportuno spostarsi il più possibile a sinistra, per creare una corsia libera a destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Quando si viaggia in fila con altri veicoli, è opportuno spostarsi al centro della carreggiata, per controllare la situazione del traffico",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Anche in condizioni di scarsa visibilità quando si viaggia dietro ad un veicolo che solleva polvere, conviene sorpassarlo subito",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "CENTRO ABITATO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Entrando in un centro abitato bisogna tenere conto che può cambiare spesso la precedenza agli incroci",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Entrando in un centro abitato, bisogna tenere conto che il flusso della circolazione viene spesso intralciato o interrotto da veicoli che sono fermi, che partono o che cambiano direzione",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Entrati in un centro abitato, bisogna tenere conto che gli altri utenti della strada (quali pedoni e ciclisti) si mescolano maggiormente con il traffico motorizzato",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "In un centro abitato bisogna essere più attenti, prudenti e tolleranti, a causa del maggior numero di utenti che interagiscono nell'ambiente urbano",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Entrando in un centro abitato, bisogna continuare a mantenere la concentrazione alla guida anche se potrebbero aumentare i motivi per distrarsi",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Entrando in un centro abitato, bisogna considerare che è possibile sostare in corrispondenza di incroci non regolati",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "In un centro abitato è sempre consentita la marcia per file parallele",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "In un centro abitato, bisogna considerare che i pedoni e i diversamente abili devono sempre dare la precedenza ai veicoli a motore",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "SEGNALETICA STRADALE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "È vietato spostare o imbrattare la segnaletica stradale",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "È vietato rimuovere la segnaletica stradale",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Spostare la segnaletica stradale può comportare pericolo grave per gli altri utenti della strada",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "E' consentito spostare la segnaletica stradale, se non si tratta di segnali di pericolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "E' consentito spostare la segnaletica stradale, dopo aver avvisato gli organi di polizia",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "E' consentito spostare la segnaletica stradale, se si tratta delle barriere di delimitazione o dei coni stradali",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "GARE VELOCITA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Sulle strade è vietato gareggiare in velocità",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il conducente che partecipa a gare di velocità non autorizzate su aree pubbliche è punito con la reclusione",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "E' punito con la reclusione il conducente che gareggia in velocità su strade pubbliche",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "E' punito con la reclusione chi scommette su veicoli che partecipano a gare di velocità non autorizzate su strade pubbliche",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Le competizioni sportive con veicoli su aree pubbliche sono consentite senza autorizzazione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Sulle strade pubbliche sono consentite le gare di velocità, anche se non autorizzate, dalle ore 23.00 alle ore 6.00",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Sono consentite le gare di velocità, anche se non autorizzate, purché partecipino solo due autovetture",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Sulle strade pubbliche sono consentite le gare di velocità, anche se non autorizzate, tra motocicli e non tra autoveicoli",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "INQUINAMENTO STRADE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "E' vietato lanciare dal finestrino mozziconi di sigaretta accesi",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Gettare mozziconi di sigaretta accesi dai finestrini è molto pericoloso soprattutto se sopraggiungono veicoli a due ruote",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Gettare mozziconi accesi dai finestrini in prossimità di boschi o aree verdi potrebbe causare incendi",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "E' vietato spargere fango o detriti sulle strade con le ruote sporche dei veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il conducente che si accorge che il suo veicolo perde olio deve compiere tutte le azioni necessarie per evitare pericoli per altri utenti",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il conducente che si accorga che il suo veicolo ha forti perdite di olio o carburante, deve immediatamente avvisare l’ente proprietario della strada o gli organi di polizia",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il conducente di veicolo a due ruote può circolare portando con sé un animale domestico, se custodito in apposita gabbia, purché non sia sporgente di oltre 50 centimetri.",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Alla guida di un veicolo il conducente deve procedere a bassa velocità sopra le pozzanghere",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Se, uscendo da un sentiero fangoso, si sporca notevolmente la strada, si può incorrere in una sanzione amministrativa",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Per evitare di sporcare la carreggiata, bisogna pulire le ruote del veicolo, prima di uscire da un sentiero fangoso",
+          "answer": "VERO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Uscendo da un sentiero fangoso o da un cantiere, bisogna assicurarsi che durante la marcia non cada terriccio che possa sporcare la strada",
+          "answer": "VERO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "E' consentito spostare i segnali stradali verticali temporanei per parcheggiare il veicolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "E' consentito lanciare la carta dal finestrino",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Il conducente può lanciare oggetti dal finestrino sulla banchina",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Su una strada ricoperta da brecciolino il conducente può circolare a velocità sostenuta",
+          "answer": "FALSO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "Il conducente può superare i veicoli in coda accelerando bruscamente e cambiando ripetutamente corsia",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "COMPORTAMENTO CONDUCENTE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il conducente di un veicolo, oltre a rispettare le norme specifiche della circolazione, deve tenere un rapporto corretto e tollerante verso gli altri utenti della strada",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Quando si avvicina ad un incrocio, il conducente deve sempre usare la massima prudenza, anche quando gli altri conducenti devono dargli la precedenza",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il conducente di un veicolo deve tutelare la propria e l'altrui sicurezza",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il conducente di un veicolo deve rispettare gli agenti del traffico e collaborare con essi",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il conducente di un veicolo deve cercare di prevedere il comportamento degli altri utenti",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il conducente di un veicolo deve essere paziente e tollerante anche in caso di rallentamento della circolazione",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il conducente di un veicolo non deve fare sempre affidamento sul comportamento degli altri, che può non essere corretto",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il conducente di un veicolo non può pretendere di passare per primo quando sorge il dubbio che non gli venga concessa la precedenza",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il diritto di precedenza non autorizza il conducente ad attraversare l'incrocio senza usare prudenza",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il conducente di un veicolo di grandi dimensioni ha, di norma, la precedenza sul conducente di un veicolo più piccolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il conducente di un veicolo può approfittare della potenza del proprio veicolo per non dare la precedenza a chi spetta",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il conducente di un veicolo pesante può tenere un comportamento che è causa di insofferenza negli altri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Il conducente di un veicolo deve rispettare gli agenti del traffico solo se sono in divisa",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Il conducente di un veicolo può fare a meno di usare la massima prudenza quando si avvicina ad un incrocio in cui ha il diritto di precedenza",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Il conducente deve dare segni di impazienza, se il veicolo che sta davanti procede troppo lentamente",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "ATTENZION CONDUCENTE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Un incidente, anche a bassa velocità, potrebbe creare gravi problemi fisici a pedoni, ciclisti e motociclisti, se coinvolti",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Bisogna controllare frequentemente nello specchietto retrovisore se sopraggiunge un ciclista o un motociclista",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il conducente, dopo aver posteggiato il veicolo al lato della carreggiata, prima di aprire lo sportello deve controllare che non sopraggiungano ciclisti o motociclisti",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "I montanti interni degli autoveicoli condizionano la visibilità",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "I montanti interni degli autoveicoli riducono la possibilità di vedere un ciclista o un motociclista",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Un incidente a bassa velocità non crea problemi di incolumità ai conducenti coinvolti",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il conducente che scende da un veicolo in sosta non deve controllare se sopraggiungono ciclisti",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Nello specchietto retrovisore il conducente deve controllare solo se sopraggiungono autocarri o autobus",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il conducente di un motociclo può fare lo slalom tra i veicoli fermi al semaforo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il conducente del motociclo può parcheggiare sul marciapiede anche se non vi sono appositi spazi di posteggio",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il conducente del motociclo può circolare sul marciapiede se il traffico sulla carreggiata è bloccato",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "PRUDENZA CONDUCENTE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Bisogna usare maggiore prudenza nei confronti delle persone diversamente abili",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Bisogna usare maggiore prudenza nei confronti delle persone anziane",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Bisogna usare maggiore prudenza nei confronti dei bambini che attraversano la strada",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Bisogna usare maggiore prudenza nei confronti dei conducenti che dimostrano una guida incerta",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Bisogna usare maggiore prudenza nei confronti dei conducenti di veicoli adattati per persone diversamente abili",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Bisogna usare maggiore prudenza nei confronti delle persone in bicicletta e di quelle con scarsa capacità di movimento",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Bisogna usare particolare prudenza nei confronti dei conducenti che hanno conseguito la patente di guida in uno Stato estero",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Bisogna usare maggiore prudenza nei confronti dei conducenti di autoveicoli elettrici",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Bisogna usare maggiore prudenza nei confronti dei conducenti di taxi",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Bisogna usare maggiore prudenza nei confronti dei conducenti di tricicli a motore",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Bisogna usare maggiore prudenza nei confronti dei pedoni muniti di bastone bianco, ma non di quelli con bastone bianco-rosso",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "PERSONE ANZIANE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Quando le persone anziane attraversano la carreggiata bisogna tenere presente che potrebbero non fare adeguata attenzione ai veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Quando le persone anziane attraversano la carreggiata bisogna tenere presente che potrebbero fermarsi improvvisamente al centro della strada",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Quando le persone anziane attraversano la carreggiata bisogna tenere presente che potrebbero non guardare né a destra, né a sinistra",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Quando le persone anziane attraversano la carreggiata bisogna tenere presente che, data la loro età, non reagiscono prontamente alle situazioni di pericolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Quando le persone anziane attraversano la carreggiata non bisogna avvicinarsi troppo con il veicolo, per evitare che si sentano minacciati e reagiscano con movimenti pericolosi",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Le persone anziane che attraversano la carreggiata sono esposte a maggiori pericoli, perché le loro capacità visive e uditive non sono più eccellenti",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Le persone anziane che attraversano la carreggiata sono esposte a maggiori pericoli, perché potrebbero valutare male la velocità dei veicoli che sopraggiungono",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Quando le persone anziane attraversano la carreggiata bisogna tenere presente che hanno i riflessi più rapidi e quindi attraversano con più accortezza",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Quando le persone anziane attraversano la carreggiata bisogna tenere presente che, di solito, attraversano rapidamente e con prudenza",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Quando le persone anziane attraversano la carreggiata bisogna tenere presente che, avendo più esperienza e un campo visivo maggiore, intuiscono meglio le situazioni di pericolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Quando le persone anziane attraversano la carreggiata bisogna lampeggiare e suonare il clacson per farle attraversare rapidamente",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Quando le persone anziane attraversano la carreggiata bisogna dare la precedenza solo a coloro che attraversano da sinistra a destra",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "CONDUCENTE PRECEDENZE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il conducente deve fermarsi e dare la precedenza al pedone non vedente con il bastone bianco che si accinge ad attraversare la strada fuori dalle strisce pedonali",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il conducente deve fermarsi e facilitare l'attraversamento al pedone non vedente con il bastone bianco che attraversa la strada fuori dalle strisce pedonali",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il conducente deve dare la precedenza al pedone non vedente con il bastone bianco che attraversa la strada fuori dalle strisce pedonali, anche se non è accompagnato da un cane guida",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il conducente deve fermarsi per concedere la precedenza al pedone sordocieco che, con il bastone bianco-rosso, attraversa la strada fuori dalle strisce pedonali",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il conducente deve dare la precedenza al pedone con il bastone bianco o bianco-rosso che attraversa la strada, anche se è fuori dalle strisce di un attraversamento pedonale",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il conducente deve fermarsi quando un pedone non vedente con il bastone bianco si accinge ad attraversare la strada, evitando di frenare bruscamente per non spaventarlo",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il conducente deve accelerare per sgombrare rapidamente la carreggiata quando un pedone non vedente con il bastone bianco attraversa la strada senza cane guida",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il conducente deve passare per primo, in quanto ha la precedenza, quando un pedone non vedente con il bastone bianco attraversa la strada fuori dalle strisce pedonali",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il conducente, quando un pedone non vedente con il bastone bianco attraversa la strada fuori dalle strisce pedonali, deve dargli la precedenza solo se l'attraversamento pedonale dista oltre 100 metri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il conducente deve dare la precedenza a un pedone non vedente che attraversa la strada fuori dalle strisce pedonali, solo se munito di bastone bianco-rosso",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il conducente deve prevedere che un pedone non vedente con il bastone bianco che attraversa la strada fuori dalle strisce pedonali camminerà rapidamente e senza incertezza",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Se un pedone con bastone bianco attraversa la strada fuori dalle strisce pedonali, bisogna suonare il clacson per sollecitarlo ad attraversare rapidamente",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "VICINANZA PEDONALE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "In vicinanza di un attraversamento pedonale, il conducente deve considerare che il pedone, nell'attraversare la strada, può diventare insicuro e ritornare improvvisamente indietro",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "In vicinanza di un attraversamento pedonale, il conducente deve considerare che le persone anziane solitamente attraversano lentamente e con difficoltà",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "In vicinanza di un attraversamento pedonale, il conducente deve considerare che le reazioni dei bambini che attraversano sono imprevedibili e, quindi, possono creare pericolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "In vicinanza di un attraversamento pedonale, il conducente deve considerare che i bambini potrebbero avanzare sulle strisce, per poi tornare indietro improvvisamente, senza motivo apparente",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "In vicinanza di un attraversamento pedonale, il conducente deve considerare che il pedone potrebbe fermarsi improvvisamente sulle strisce dell'attraversamento pedonale",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "In vicinanza di un attraversamento pedonale, il conducente deve considerare che i pedoni, in special modo i bambini, possono sbucare all'improvviso tra i veicoli parcheggiati",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "In vicinanza di un attraversamento pedonale, il conducente deve considerare che i veicoli parcheggiati in prossimità delle strisce impediscono la visuale dei pedoni",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "In vicinanza di un attraversamento pedonale, il conducente deve aspettarsi dai bambini una reazione rapida e un comportamento corretto",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "In vicinanza di un attraversamento pedonale, i pedoni devono fare un cenno con la mano prima di iniziare l'attraversamento",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "In vicinanza di un attraversamento pedonale, il conducente deve considerare che un pedone munito di bastone bianco ha più esperienza su come attraversare la carreggiata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "In vicinanza di un attraversamento pedonale, il conducente deve arrestarsi se il pedone che attraversa è munito di bastone bianco-rosso; deve solo rallentare se, invece, è munito di bastone bianco",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "In vicinanza di un attraversamento pedonale, il conducente deve accelerare quel tanto che basta per passare davanti al pedone che attraversa",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "In vicinanza di un attraversamento pedonale, il conducente deve considerare che se il pedone si è fermato in mezzo alle strisce dell'attraversamento significa che ha rinunciato al suo diritto di passare",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "In vicinanza di un attraversamento pedonale, il conducente deve considerare che i pedoni devono attraversare la strada affiancati, in modo da impiegare meno tempo",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "BAMBINI SEMAFORO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Quando vi sono bambini fermi al semaforo bisogna usare prudenza, in quanto potrebbero attraversare improvvisamente la strada appena la luce del semaforo veicolare passa dal verde al giallo",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Quando vi sono bambini fermi al semaforo bisogna usare prudenza, in quanto potrebbero attraversare velocemente la strada anche con il rosso, ritenendo che duri troppo",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Quando vi sono bambini fermi al semaforo bisogna usare prudenza, perché può accadere che si spingano a vicenda, finendo sulla carreggiata",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Quando vi sono bambini fermi al semaforo bisogna usare prudenza, perché potrebbero scendere dal marciapiede, invadendo la carreggiata, quando ancora per loro il semaforo è disposto al rosso",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Prima di impegnare un incrocio, dopo che è scattata la luce verde del semaforo, il conducente deve attendere che i pedoni abbiano finito di attraversare la strada",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Quando vi sono bambini fermi al semaforo, bisogna tenere presente che possono attraversare la strada solo se accompagnati da un adulto",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "I bambini, al semaforo, possono attraversare la strada solo dopo aver ricevuto un gesto di consenso da parte degli automobilisti",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Quando vi sono bambini fermi al semaforo, si può essere certi che attraversino la strada solo quando il semaforo pedonale abbia la luce verde accesa",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Quando vi sono bambini fermi al semaforo, si può essere certi che non attraverseranno la strada se il semaforo è a luce gialla lampeggiante",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "PIAZZOLE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Alla guida di un veicolo, in vicinanza di una piazzola di fermata di autobus che trasporta scolari, occorre fare attenzione ai bambini che potrebbero aver iniziato ad attraversare la carreggiata nascosti dall'autobus",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Alla guida di un veicolo, in vicinanza di una piazzola per la fermata di autobus per scolari, occorre fare attenzione ai bambini, che potrebbero attraversare di corsa la strada per salire sullo scuolabus",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Alla guida di un veicolo, in vicinanza di una piazzola di fermata di autobus per scolari, occorre prepararsi a frenare, nel caso in cui dei bambini attraversino improvvisamente la strada",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Alla guida di un veicolo, in vicinanza di una piazzola di fermata di autobus per scolari, occorre essere prudenti e tenere conto dei comportamenti imprevedibili dei bambini",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "In vicinanza di una piazzola di fermata di autobus per scolari, può accadere che i bambini scendano dall'autobus senza fare attenzione ai veicoli che sopraggiungono",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Alla guida di un veicolo, in vicinanza di una piazzola di fermata di autobus per scolari, bisogna rallentare particolarmente se vi è lo scuolabus",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Alla guida di un veicolo, in vicinanza di una piazzola di fermata di autobus per scolari, non si deve rallentare, per evitare di ostacolare la circolazione degli altri veicoli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Alla guida di un veicolo, in vicinanza di una piazzola di fermata di autobus per scolari, occorre passare per primi, avendo sempre la precedenza sui bambini che attraversano la strada",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Alla guida di un veicolo, in vicinanza di una piazzola di fermata di autobus per scolari, occorre suonare per invitare i bambini che attraversano sulle strisce a dare la precedenza",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Alla guida di un veicolo, in vicinanza di una piazzola di fermata di autobus per scolari, si deve rallentare solo se vi sono bambini che attraversano",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Alla guida di un veicolo, in vicinanza di una piazzola di fermata di autobus per scolari, occorre fare attenzione allo scuolabus, che dopo la fermata farà sicuramente retromarcia",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Alla guida di un veicolo, in vicinanza di una piazzola di fermata di autobus per scolari, non si può proseguire nella marcia se le portiere dello scuolabus sono ancora aperte",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Alla guida di un veicolo, in vicinanza di una piazzola di fermata di autobus per scolari, non è necessario rallentare se lo scuolabus è fermo",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "TAXI CONDUCENTE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il conducente, in vicinanza di un posteggio riservato ai taxi, deve rallentare ed eventualmente fermarsi se vi sono pedoni che attraversano la strada, senza guardare",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il conducente, in vicinanza di un posteggio riservato ai taxi, deve fare attenzione ai pedoni che salgono o scendono dal taxi",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il conducente di un veicolo diverso dai taxi non può sostare nei posteggi riservati ai taxi",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il conducente, in vicinanza di un posteggio riservato ai taxi, deve fare attenzione ai pedoni, che possono attraversare improvvisamente la strada senza le dovute precauzioni",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il conducente, in vicinanza di un posteggio riservato ai taxi, deve dare la precedenza ai taxi che s'immettono sulla strada",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il conducente, in vicinanza di un posteggio riservato ai taxi, deve dare la precedenza ai taxi in partenza, qualora s'immettano dal lato sinistro della carreggiata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il conducente di un veicolo diverso dai taxi può sostare nei posteggi riservati ai taxi dalle ore 20.00 alle ore 8.00",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "CICLISTI PEDONI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Quando la carreggiata è occupata da ciclisti o pedoni, per sorpassarli è prudente mantenere un'adeguata distanza di sicurezza laterale",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Quando la carreggiata è occupata da ciclisti o pedoni, non è prudente sorpassarli se non si può rispettare una distanza laterale sufficiente.",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Quando la carreggiata extraurbana è occupata da ciclisti o pedoni, è consigliabile suonare il clacson prima di sorpassarli",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il conducente che intende sorpassare ciclisti o pedoni che occupano la carreggiata deve usare molta prudenza",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Poiché la marcia dei ciclisti a volte avviene con leggeri sbandamenti, il conducente di un veicolo deve tener conto di tale particolarità, in caso di sorpasso",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il conducente che intende sorpassare ciclisti o pedoni che occupano la carreggiata deve mantenere una distanza laterale di almeno 2 metri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "E' vietato sorpassare ciclisti o pedoni che occupano la carreggiata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il conducente, di notte, non deve dare la precedenza ai pedoni che attraversano sulle strisce pedonali",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Quando la carreggiata è occupata da ciclisti o pedoni, si devono sorpassare senza superare la velocità di 30 km/h",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "GRAVIDANZA CARROZZINE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il conducente deve consentire ad una donna incinta di attraversare la strada senza metterle fretta",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Bisogna usare maggiore prudenza nei confronti delle donne in stato di gravidanza che attraversano la strada",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Bisogna usare maggiore prudenza nei confronti dei pedoni che spingono una carrozzina per bambini",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Quando si parcheggia un veicolo è vietato ostruire eventuali scivoli del marciapiede per non impedire il passaggio di pedoni che spingono una carrozzina per bambini",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Quando una donna in stato di gravidanza attraversa la carreggiata non bisogna avvicinarsi troppo con il veicolo, per evitare di spaventarla",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Quando una donna in stato di gravidanza attraversa la carreggiata bisogna tenere presente che ha il passo più rapido e quindi attraversa velocemente",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Quando un pedone che spinge una carrozzina per bambini attraversa la carreggiata bisogna tenere presente che, di solito, attraversa rapidamente",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "E' consentito posteggiare un veicolo davanti agli scivoli del marciapiede solo dalle ore 22.00 alle ore 8.00",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Quando una donna in stato di gravidanza attraversa la carreggiata bisogna darle la precedenza solo se attraversa da sinistra a destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Quando un pedone che spinge la carrozzina per bambini attraversa la carreggiata bisogna dargli la precedenza solo se attraversa da sinistra a destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "E' consentito lasciare il veicolo in sosta sul marciapiede senza lasciare spazio ai pedoni che spingono una carrozzina per bambini",
+          "answer": "FALSO"
+        }
+      ]
+    }
+  ]
+}

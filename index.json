@@ -1,0 +1,232 @@
+{
+  "title": "Quiz Patente B - Domande per Argomento",
+  "totalQuestions": 7139,
+  "totalChapters": 25,
+  "chapters": [
+    {
+      "id": 1,
+      "number": 1,
+      "topicCount": 50,
+      "questionCount": 531,
+      "firstTopic": "CARREGGIATA DOPPIO SENSO",
+      "name": "Definizioni generali e Doveri del conducente",
+      "category": "Conoscenze generali"
+    },
+    {
+      "id": 2,
+      "number": 2,
+      "topicCount": 38,
+      "questionCount": 662,
+      "firstTopic": "STRADA DISSESTATA",
+      "name": "Segnali di pericolo",
+      "category": "Segnali stradali"
+    },
+    {
+      "id": 3,
+      "number": 3,
+      "topicCount": 39,
+      "questionCount": 521,
+      "firstTopic": "DIVIETO TRANSITO",
+      "name": "Segnali di divieto",
+      "category": "Segnali stradali"
+    },
+    {
+      "id": 4,
+      "number": 4,
+      "topicCount": 29,
+      "questionCount": 433,
+      "firstTopic": "PREAVVISO DIREZIONE SINISTRA",
+      "name": "Segnali di obbligo",
+      "category": "Segnali stradali"
+    },
+    {
+      "id": 5,
+      "number": 5,
+      "topicCount": 14,
+      "questionCount": 243,
+      "firstTopic": "DARE PRECEDENZA",
+      "name": "Segnali di precedenza",
+      "category": "Segnali stradali"
+    },
+    {
+      "id": 6,
+      "number": 6,
+      "topicCount": 27,
+      "questionCount": 260,
+      "firstTopic": "STRISCIA DISCONTINUA",
+      "name": "Segnaletica orizzontale e ostacoli",
+      "category": "Segnali stradali"
+    },
+    {
+      "id": 7,
+      "number": 7,
+      "topicCount": 22,
+      "questionCount": 253,
+      "firstTopic": "SEMAFORO ROSSO",
+      "name": "Semafori e segnali dei vigili",
+      "category": "Segnali stradali"
+    },
+    {
+      "id": 8,
+      "number": 8,
+      "topicCount": 63,
+      "questionCount": 603,
+      "firstTopic": "CONFERMA AUTOSTRADALE",
+      "name": "Segnali di indicazione",
+      "category": "Segnali stradali"
+    },
+    {
+      "id": 9,
+      "number": 9,
+      "topicCount": 19,
+      "questionCount": 181,
+      "firstTopic": "TORNANTE",
+      "name": "Segnali complementari e di cantiere",
+      "category": "Segnali stradali"
+    },
+    {
+      "id": 10,
+      "number": 10,
+      "topicCount": 25,
+      "questionCount": 263,
+      "firstTopic": "PANNELLI DISTANZA",
+      "name": "Pannelli integrativi",
+      "category": "Segnali stradali"
+    },
+    {
+      "id": 11,
+      "number": 11,
+      "topicCount": 19,
+      "questionCount": 256,
+      "firstTopic": "REGOLAZIONE CONDUCENTE VELOCITA",
+      "name": "Limiti di velocita",
+      "category": "Norme di circolazione"
+    },
+    {
+      "id": 12,
+      "number": 12,
+      "topicCount": 15,
+      "questionCount": 135,
+      "firstTopic": "CONDIZIONI SICUREZZA",
+      "name": "Distanza di sicurezza",
+      "category": "Norme di circolazione"
+    },
+    {
+      "id": 13,
+      "number": 13,
+      "topicCount": 38,
+      "questionCount": 379,
+      "firstTopic": "MANOVRA RETROMARCIA",
+      "name": "Norme di circolazione",
+      "category": "Norme di circolazione"
+    },
+    {
+      "id": 14,
+      "number": 14,
+      "topicCount": 43,
+      "questionCount": 415,
+      "firstTopic": "FIGURA 642",
+      "name": "Precedenza e incroci",
+      "category": "Norme di circolazione"
+    },
+    {
+      "id": 15,
+      "number": 15,
+      "topicCount": 10,
+      "questionCount": 156,
+      "firstTopic": "CONDUCENTE INTENDE SORPASSARE",
+      "name": "Sorpasso",
+      "category": "Norme di circolazione"
+    },
+    {
+      "id": 16,
+      "number": 16,
+      "topicCount": 21,
+      "questionCount": 191,
+      "firstTopic": "DISCO ORARIO PARCHIMETRO",
+      "name": "Fermata, sosta e arresto",
+      "category": "Norme di circolazione"
+    },
+    {
+      "id": 17,
+      "number": 17,
+      "topicCount": 40,
+      "questionCount": 332,
+      "firstTopic": "INGOMBRO CARREGGIATA CADUTA CARICO",
+      "name": "Norme varie, autostrade e pannelli",
+      "category": "Norme di circolazione"
+    },
+    {
+      "id": 18,
+      "number": 18,
+      "topicCount": 22,
+      "questionCount": 176,
+      "firstTopic": "LUCI ANABBAGLIANTI",
+      "name": "Luci e dispositivi acustici",
+      "category": "Equipaggiamento e sicurezza"
+    },
+    {
+      "id": 19,
+      "number": 19,
+      "topicCount": 12,
+      "questionCount": 135,
+      "firstTopic": "CINTURA SICUREZZA",
+      "name": "Cinture, casco e sicurezza",
+      "category": "Equipaggiamento e sicurezza"
+    },
+    {
+      "id": 20,
+      "number": 20,
+      "topicCount": 18,
+      "questionCount": 234,
+      "firstTopic": "VEICOLI STRADE PUBBLICHE",
+      "name": "Patente a punti e documenti",
+      "category": "Documenti e norme"
+    },
+    {
+      "id": 21,
+      "number": 21,
+      "topicCount": 11,
+      "questionCount": 102,
+      "firstTopic": "CAUSA PROBABILE INCIDENTI",
+      "name": "Incidenti Stradali Comportamenti",
+      "category": "Altro"
+    },
+    {
+      "id": 22,
+      "number": 22,
+      "topicCount": 21,
+      "questionCount": 141,
+      "firstTopic": "SEGNI STANCHEZZA",
+      "name": "Alcool Droga Primo Soccorso",
+      "category": "Altro"
+    },
+    {
+      "id": 23,
+      "number": 23,
+      "topicCount": 15,
+      "questionCount": 149,
+      "firstTopic": "RISARCIMENTO DANNI",
+      "name": "Responsabilita Civile Penale E Assicurazione",
+      "category": "Altro"
+    },
+    {
+      "id": 24,
+      "number": 24,
+      "topicCount": 15,
+      "questionCount": 103,
+      "firstTopic": "CONSUMI CARBURANTE",
+      "name": "Consumi Ambiente Inquinamento",
+      "category": "Altro"
+    },
+    {
+      "id": 25,
+      "number": 25,
+      "topicCount": 30,
+      "questionCount": 285,
+      "firstTopic": "FORZA ADERENTE",
+      "name": "Elementi Veicolo Manutenzione Comportamenti",
+      "category": "Altro"
+    }
+  ]
+}

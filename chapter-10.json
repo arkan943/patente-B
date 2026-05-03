@@ -1,0 +1,1709 @@
+{
+  "id": 10,
+  "number": 10,
+  "topics": [
+    {
+      "name": "PANNELLI DISTANZA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il pannello integrativo raffigurato, posto sotto un segnale di pericolo, indica la distanza tra il segnale ed il punto d'inizio del pericolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il pannello integrativo raffigurato può essere posto sotto i segnali per completarne il significato",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il pannello integrativo raffigurato, posto sotto un segnale di indicazione, serve a precisare la distanza che manca per raggiungere il punto indicato dal segnale",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il pannello integrativo raffigurato, posto sotto un segnale di obbligo o divieto, indica la distanza dalla quale inizia la prescrizione",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il pannello integrativo mostrato in figura A indica i metri di strada già fatta",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il pannello integrativo raffigurato indica la pendenza di una strada",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il pannello integrativo mostrato in figura A indica la distanza di sicurezza da mantenere dal veicolo che sta davanti",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il pannello integrativo raffigurato indica la larghezza di una strada",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il pannello integrativo raffigurato, posto sotto il segnale di pericolo, indica la lunghezza del tratto di strada pericoloso",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "PANNELLI ESTENSIONE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il pannello integrativo raffigurato, posto sotto un segnale di pericolo, indica la lunghezza del tratto di strada pericoloso",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il pannello integrativo raffigurato, posto sotto un segnale di obbligo, indica la lunghezza del tratto stradale nel quale vale la prescrizione del segnale",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il pannello integrativo raffigurato può essere posto sotto un segnale di divieto",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il pannello integrativo raffigurato in figura B, posto sotto ad un segnale di pericolo, indica, in chilometri, la lunghezza del tratto di strada pericoloso",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato indica la lunghezza di un tratto stradale con curve pericolose in successione",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il pannello integrativo rappresentato in figura A obbliga a proseguire diritto per 380 metri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il pannello integrativo rappresentato in figura A indica la distanza di sicurezza da mantenere in caso di pioggia",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il pannello integrativo raffigurato indica la distanza tra il segnale e il punto d'inizio del pericolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato indica la distanza tra il segnale e l'inizio della strada in cattivo stato",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il pannello integrativo raffigurato in figura A indica l’altezza di un viadotto",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FASCIA ORARIA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato vieta la sosta dalle ore 7.30 alle ore 19.00",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato vieta il transito dalle ore 7.30 alle 19.00",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il pannello integrativo (A), posto sotto il segnale (B), vieta il transito ai pedoni nelle sole ore indicate",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il pannello integrativo rappresentato in figura B indica le ore di tutti i giorni nelle quali vale il segnale",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato consente il transito ai motocicli nelle sole ore indicate",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato indica che il clacson può essere usato dalle ore 7.30 alle ore 19.00",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale raffigurato indica l’orario di apertura di una zona a traffico limitato",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il pannello integrativo rappresentato in figura B indica in quali ore si può circolare a fari spenti",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il pannello integrativo rappresentato in figura B indica le fasce orarie durante le quali si circola a targhe alterne",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FASCIA ORARIA GIORNI FESTIVI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il pannello integrativo raffigurato limita la validità del segnale sotto cui è posto ai giorni festivi e alla fascia oraria indicata",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il pannello integrativo raffigurato, posto sotto un segnale di prescrizione, precisa che il segnale vale solo nei giorni festivi e nelle fasce orarie indicate",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato consente il transito nei giorni festivi e nelle fasce orarie indicate ai soli pedoni",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato vieta la sosta nella fascia oraria indicata, dei giorni festivi",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato consente il transito dalle ore 8.00 alle ore 20.00 dei giorni festivi ai soli ciclisti",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato vieta il transito dalle ore 8.00 alle ore 20.00 dei giorni festivi",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il pannello integrativo raffigurato indica l'orario d'ingresso nel cimitero",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il pannello integrativo raffigurato indica l'orario di apertura delle chiese",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il pannello integrativo raffigurato indica l'orario di celebrazione delle funzioni religiose",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato indica che si può parcheggiare tutti i giorni nella fascia oraria indicata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il pannello integrativo raffigurato vale nei giorni lavorativi",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il segnale raffigurato consente il transito dei motocicli la domenica dalle ore 8.00 alle ore 20.00",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FASCIA ORARIA GIORNI LAVORATIVI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il pannello integrativo raffigurato, posto sotto un segnale, ne limita la validità nei giorni lavorativi e alle fasce orarie indicate",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato vieta il transito nella fascia oraria indicata, dei giorni lavorativi",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il pannello integrativo raffigurato indica la fascia oraria dei giorni lavorativi durante la quale vale la prescrizione del segnale sotto cui è posto",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato vieta la sosta nella fascia oraria indicata dei giorni lavorativi",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il pannello integrativo raffigurato, posto sotto un segnale di obbligo, indica che esso vale dalle ore 8.00 alle ore 20.00 dei giorni lavorativi",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato vieta il transito agli autocarri di massa complessiva superiore a 3,5 t. nell'orario indicato, dei giorni lavorativi",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il pannello integrativo raffigurato indica che il segnale al quale è abbinato vale tutti i giorni, ma solo nelle ore indicate",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il pannello integrativo raffigurato indica gli orari di apertura di un museo di attrezzi da lavoro",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il pannello integrativo raffigurato indica la fascia oraria di apertura delle officine di soccorso stradale",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato è riservato ai veicoli per il soccorso stradale",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il pannello integrativo raffigurato indica che il segnale al quale è abbinato vale nei giorni festivi",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il pannello integrativo raffigurato, posto sotto il segnale PARCHEGGIO, indica che si può parcheggiare nei giorni festivi dalle ore 8.00 alle ore 20.00",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "PANNELLI LIMITAZIONE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato vieta il transito ai soli veicoli indicati",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato vieta la sosta ai veicoli indicati",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato vieta la sosta agli autoarticolati",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il pannello integrativo raffigurato indica che il segnale al quale è abbinato vale solo per i veicoli rappresentati",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il pannello integrativo raffigurato può essere abbinato ad un segnale di obbligo",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il pannello integrativo raffigurato può essere abbinato ad un segnale di divieto",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il pannello integrativo raffigurato indica un'officina meccanica per autotreni",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il pannello integrativo raffigurato indica una stazione di rifornimento per soli mezzi pesanti",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il segnale raffigurato consente la sosta agli autoarticolati",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato prescrive che possono transitare gli autoarticolati",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il pannello integrativo raffigurato, posto sotto il segnale PARCHEGGIO, indica che possono parcheggiare tutti i veicoli pesanti",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "INIZIO PRESCRIZIONE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il pannello integrativo (A), posto sotto un segnale di divieto, evidenzia il punto d'inizio della prescrizione",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato indica che il divieto di sosta ha inizio in quel punto",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato evidenzia l'inizio dell'area dove è possibile parcheggiare",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "il segnale raffigurato evidenzia il punto d'inizio del divieto di fermata",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato evidenzia il punto d'inizio del viale pedonale",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il pannello raffigurato (A) indica una strada in salita",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il pannello raffigurato (A) indica l'obbligo di proseguire diritto",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il pannello raffigurato (A) indica la fine di una strada a senso unico",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il pannello raffigurato (B) indica la corsia riservata agli autobus urbani",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il segnale raffigurato evidenzia il punto in cui finisce l'area destinata al parcheggio",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il pannello raffigurato (A), posto sotto un segnale di pericolo, evidenzia il punto dove finisce il pericolo",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "CONTINUAZIONE PRESCRIZIONE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato indica che il divieto di sosta continua",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato conferma la continuazione del divieto di sorpasso",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato indica la continuazione del limite massimo di velocità",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato indica la continuazione del tratto di strada sdrucciolevole",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato indica che la fermata è vietata sia prima che dopo il segnale",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il pannello integrativo raffigurato (A), posto sotto un segnale di pericolo, ne indica la continuazione",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il pannello integrativo raffigurato (A) indica di tornare indietro",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il segnale raffigurato indica la fine della zona destinata al parcheggio",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il pannello integrativo raffigurato (A) indica un senso unico alternato",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il pannello integrativo raffigurato (A), posto sotto un segnale di pericolo, ne indica la fine",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il pannello integrativo raffigurato (A) indica le due direzioni consentite",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il pannello integrativo raffigurato (A) indica una strada a doppio senso di circolazione",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "TERMINE PRESCRIZIONE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato indica il punto nel quale termina il divieto di sosta",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato indica il punto dove termina il divieto di fermata",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato indica la fine del cantiere stradale",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato indica la fine dell'area destinata al parcheggio",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato indica la fine della strada deformata",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato indica la fine della strada sdrucciolevole",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il pannello integrativo raffigurato (A) indica una strada in discesa",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il pannello integrativo raffigurato (B), posto sotto il segnale PARCHEGGIO, indica l'inizio della zona destinata al parcheggio",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il pannello integrativo raffigurato (A), posto sotto un segnale di divieto, indica l'inizio del divieto",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il pannello integrativo raffigurato (A) indica una strada chiusa al traffico",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il segnale raffigurato indica la continuazione del divieto di sorpasso",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il pannello integrativo raffigurato (A) indica l'unica direzione consentita",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "SEGNI IN RIFACIMENTO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il pannello integrativo raffigurato preavvisa che temporaneamente manca la segnaletica orizzontale sulla carreggiata",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il pannello integrativo raffigurato indica un tratto di strada sul quale non è temporaneamente presente la segnaletica orizzontale",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il pannello integrativo raffigurato indica che si stanno svolgendo i lavori per rifare la segnaletica orizzontale",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il pannello integrativo raffigurato viene posto sotto il segnale ALTRI PERICOLI",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato indica una strada chiusa",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il pannello integrativo raffigurato indica una strada innevata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il pannello integrativo raffigurato indica la vicinanza di un attraversamento pedonale",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il pannello integrativo raffigurato preavvisa l'inizio di un tratto di strada a senso unico",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il pannello integrativo raffigurato indica che non è consentito superare la linea continua",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "PRESENZA INCIDENTE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il pannello integrativo raffigurato invita a rallentare a causa di un incidente",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il pannello integrativo raffigurato indica veicoli incidentati sulla carreggiata",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il pannello integrativo raffigurato segnala che la carreggiata è occupata da veicoli incidentati",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il pannello integrativo raffigurato segnala un incidente stradale e che quindi occorre diminuire la velocità",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il pannello integrativo raffigurato indica una strada sdrucciolevole",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il pannello integrativo raffigurato indica di fermarsi e dare la precedenza a destra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il pannello integrativo raffigurato si trova solo se l'incidente è avvenuto in autostrada",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il pannello integrativo raffigurato indica un divieto di sosta",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il pannello integrativo raffigurato preavvisa la presenza di un garage per veicoli incidentati",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il pannello integrativo raffigurato indica di accendere le luci per evitare incidenti",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "ATTRAVERSAMENTO BINARI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il pannello integrativo raffigurato indica la presenza di binari di manovra",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato indica l'attraversamento di binari di manovra",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il pannello integrativo raffigurato preavvisa la presenza di binari di manovra o di raccordo in prossimità di scali merci",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il segnale raffigurato invita a diminuire la velocità",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il pannello integrativo è abbinato al segnale ALTRI PERICOLI",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il pannello integrativo indica un'area attrezzata per gare di modellismo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il pannello integrativo raffigurato indica di fare attenzione perché la strada può essere attraversata dai tram",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il pannello integrativo raffigurato va rispettato dai conducenti dei treni",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il pannello integrativo raffigurato indica un passaggio a livello con due binari",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "SGOMBRANEVE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il pannello integrativo raffigurato indica la presenza di macchine sgombraneve al lavoro sulla strada",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il pannello integrativo raffigurato è abbinato al segnale ALTRI PERICOLI",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il pannello integrativo raffigurato invita a diminuire la velocità per la presenza di macchine sgombraneve in funzione",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il pannello integrativo raffigurato invita a mantenere una distanza di almeno 20 metri dalle macchine sgombraneve in funzione",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il pannello integrativo raffigurato indica di prestare attenzione a macchine sgombraneve sulla strada",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il pannello integrativo raffigurato è posto su strade innevate per segnalare la presenza di macchine sgombraneve",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il pannello integrativo raffigurato indica la costruzione di un parco giochi nelle vicinanze",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il pannello integrativo raffigurato indica il divieto di transito alle macchine sgombraneve",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il pannello integrativo raffigurato indica l'obbligo di montare le catene",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il pannello integrativo raffigurato obbliga a stare distanti 100 metri dallo sgombraneve in funzione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il pannello integrativo raffigurato indica che la strada è percorribile solo dopo che sia passato lo sgombraneve",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il pannello integrativo raffigurato indica che sulla strada è possibile incrociare il veicolo per la raccolta della spazzatura",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "ZONA ALLAGAMENTO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il pannello integrativo raffigurato indica una strada che in caso di forte pioggia si può allagare",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il pannello integrativo raffigurato indica che stiamo percorrendo un tratto di strada che può allagarsi in caso di forte pioggia",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale raffigurato indica che la strada si può allagare in caso di forte pioggia",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il pannello integrativo raffigurato indica il pericolo di allagamento della carreggiata in caso di pioggia o forte mareggiata",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il pannello integrativo raffigurato indica una piscina nelle vicinanze",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il pannello integrativo raffigurato indica un tratto di strada coperto di neve",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il pannello integrativo raffigurato preavvisa una banchina cedevole",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il pannello integrativo raffigurato vieta il transito ai veicoli che trasportano prodotti che potrebbero inquinare l'acqua",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il pannello integrativo raffigurato indica un tratto di strada dove è possibile trovare nebbia",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il pannello integrativo raffigurato preavvisa la presenza di cordoli trasversali di rallentamento (dossi artificiali)",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "PRESENZA CODE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il pannello integrativo raffigurato indica la possibilità di trovare traffico intenso, con formazione di colonne di veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il pannello integrativo raffigurato indica la possibilità di trovare veicoli fermi in colonna",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il pannello integrativo raffigurato si può trovare all'ingresso delle autostrade, per indicare che vi sono veicoli in lento movimento",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il pannello integrativo raffigurato invita ad usare prudenza, per non tamponare veicoli fermi per intasamento del traffico",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il pannello integrativo raffigurato, posto sull'autostrada, può consigliare di uscire per evitare probabili rallentamenti o code",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il pannello raffigurato indica un'area di parcheggio per autovetture",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il pannello integrativo raffigurato indica che la corsia di sinistra è riservata ai veicoli che pagano il pedaggio autostradale tramite telepass",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il pannello integrativo raffigurato indica una strada a senso unico",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il pannello integrativo raffigurato indica l'obbligo di sorpassare a sinistra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il pannello integrativo raffigurato indica di diminuire la distanza di sicurezza",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il pannello integrativo raffigurato obbliga i veicoli a circolare a passo d'uomo",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "MEZZI LAVORO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il pannello integrativo raffigurato indica la possibile presenza di macchine operatrici in movimento",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il pannello integrativo raffigurato indica che sulla corsia possono esserci pale meccaniche al lavoro",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il pannello integrativo raffigurato indica che sulla strada possono esserci escavatori in movimento",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il pannello integrativo raffigurato invita ad usare particolare prudenza per la presenza di pale meccaniche in movimento",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il pannello integrativo raffigurato indica la presenza di cantieri stradali con escavatori e pale meccaniche in azione",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il pannello integrativo raffigurato indica la presenza di veicoli militari",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il pannello integrativo raffigurato indica un'area per lo scarico della spazzatura",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il pannello integrativo raffigurato si trova prima di un ponte, per vietare il transito alle macchine operatrici",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il pannello integrativo raffigurato indica una strada riservata alle sole macchine operatrici",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il pannello integrativo raffigurato indica divieto di transito a tutti i veicoli con i cingoli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il pannello integrativo raffigurato indica un'area di parcheggio riservata alle macchine operatrici",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "STRADA GHIACCIATA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale raffigurato indica la possibilità di trovare un tratto di strada sdrucciolevole a causa di ghiaccio",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il pannello integrativo raffigurato indica la possibilità di trovare tratti di strada ghiacciati",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il pannello integrativo raffigurato indica, in caso di bassa temperatura, la presenza di tratti pericolosi per ghiaccio",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il pannello integrativo raffigurato indica, su strade coperte di neve, il pericolo di formazione di ghiaccio",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il pannello integrativo raffigurato invita ad usare particolare prudenza, perché la strada può essere ghiacciata",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale raffigurato indica strada sdrucciolevole per ghiaccio, in caso di bassa temperatura",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il pannello integrativo raffigurato indica la presenza nelle vicinanze di impianti di risalita",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il pannello integrativo raffigurato indica la strada da prendere per raggiungere le alpi",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il pannello integrativo raffigurato indica la presenza nelle vicinanze di una stazione sciistica",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il pannello integrativo raffigurato invita ad usare le luci di emergenza durante la sosta",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il pannello integrativo raffigurato invita a non usare i fari abbaglianti",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il pannello integrativo raffigurato indica una zona dove nevica spesso",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "STRADA PIOGGIA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il pannello integrativo raffigurato indica un tratto di strada pericoloso in caso di pioggia",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il pannello integrativo raffigurato invita, in caso di pioggia, ad aumentare la distanza di sicurezza",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il pannello integrativo raffigurato indica che quando piove la strada può diventare sdrucciolevole",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il pannello integrativo raffigurato indica che in caso di pioggia si può trovare del fango sulla strada",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il pannello integrativo raffigurato segnala un tratto di strada sdrucciolevole in caso di pioggia",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il pannello integrativo raffigurato invita a diminuire la velocità in caso di pioggia, perché la strada diventa sdrucciolevole",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il pannello integrativo raffigurato indica un autolavaggio nelle vicinanze",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il pannello integrativo raffigurato indica la presenza di una stazione meteorologica nelle vicinanze",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il pannello integrativo raffigurato indica di fare attenzione agli autocarri in transito, per la possibile perdita del carico trasportato",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il pannello integrativo raffigurato indica un tratto di strada con probabile formazione di nuvole di polvere",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il pannello raffigurato indica una zona dove piove spesso",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il pannello integrativo raffigurato indica caduta di pietre sulla strada",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "AUTOCARRI RALLENTAMENTO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il pannello integrativo raffigurato indica un tratto di strada in salita con probabile presenza di autocarri che marciano a bassa velocità",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il pannello integrativo raffigurato indica un tratto di strada in ripida salita che costringe gli autocarri a rallentare",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il pannello integrativo raffigurato indica di fare attenzione per la probabile presenza di veicoli pesanti in lento movimento",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "In presenza del segnale raffigurato il conducente deve moderare la velocità per la possibile presenza di autocarri in lento movimento",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il pannello integrativo raffigurato indica di circolare ad una velocità prudenziale, per evitare incidenti con gli autocarri che potrebbero stare davanti",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il pannello integrativo raffigurato indica un tratto di strada chiuso a causa di un tamponamento",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il pannello integrativo raffigurato indica che è vietato sorpassare gli autocarri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il pannello integrativo raffigurato si trova nei pontili d'imbarco delle navi traghetto",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il pannello integrativo raffigurato indica di diminuire la distanza di sicurezza",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il pannello integrativo raffigurato indica di proseguire con le luci accese",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il pannello integrativo raffigurato indica che bisogna suonare il clacson ogni qualvolta si sorpassa un autocarro",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Il pannello integrativo raffigurato segnala la possibilità di poter essere trainati",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "ZONA RIMOZIONE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il pannello integrativo raffigurato indica che il veicolo lasciato in sosta può essere portato via dal carro-attrezzi",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale raffigurato indica che il veicolo può essere spostato in una depositeria comunale",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "In presenza del segnale raffigurato i veicoli al servizio di persone diversamente abili, muniti di apposito contrassegno, non possono essere portati nella depositeria comunale, né bloccati con le ganasce",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il pannello integrativo raffigurato indica una zona di divieto di sosta con rimozione del veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il segnale raffigurato prevede lo spostamento del veicolo o il suo blocco tramite ganasce",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il pannello integrativo raffigurato indica la presenza di officine attrezzate per il soccorso stradale",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il pannello integrativo raffigurato indica l'imbarco delle autovetture sui treni merce",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il pannello integrativo raffigurato indica un'officina meccanica attrezzata per il cambio d'olio",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il pannello integrativo raffigurato indica che possono sostare i veicoli per il soccorso stradale",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il pannello integrativo raffigurato indica che dopo tre ore il veicolo lasciato in sosta viene rimosso o bloccato",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il pannello integrativo raffigurato indica una strada chiusa per incidente",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "SEGNALE CORSIA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il pannello integrativo in figura, posto in alto sulla carreggiata insieme ad un segnale indicante una località, segnala la corsia da prendere per raggiungere detta località",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il pannello integrativo in figura, posto in alto sulla carreggiata insieme ad un segnale, specifica a quale corsia si riferisce il segnale",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il pannello integrativo in figura indica che il segnale posto sopra vale per la sola corsia indicata dalla freccia",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il pannello integrativo in figura è posto per indicare la fermata degli autobus",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il pannello integrativo in figura indica che hanno la precedenza i veicoli che vengono di fronte",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il pannello integrativo in figura indica la fine di una prescrizione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il pannello integrativo in figura indica la fine del segnale LIMITE MASSIMO DI VELOCITA'",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "PRESENZA TORNANTI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il pannello integrativo in figura (A) indica la vicinanza di una o più curve strette",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il pannello integrativo in figura (B) indica la vicinanza di una o più curve particolarmente pericolose",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il pannello integrativo in figura (A) può indicare uno o più tornanti",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il pannello integrativo in figura (B) si può trovare sotto il segnale di CURVA o DOPPIA CURVA",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "La presenza di uno dei due pannelli integrativi in figura indica la vicinanza di una o più curve strette",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "La presenza di uno dei due pannelli integrativi in figura indica la vicinanza di una o più curve particolarmente pericolose",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "La presenza di uno dei due pannelli integrativi in figura può indicare uno o più tornanti",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il pannello integrativo di figura B indica il numero di corsie di cui è composta la strada",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il pannello integrativo di figura B indica quanti veicoli contemporaneamente possono percorrere la curva",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Il pannello integrativo di figura B indica quanti chilometri mancano per poter trovare un cavalcavia che consente di invertire il senso di marcia",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Il pannello integrativo di figura B indica il numero degli svincoli autostradali",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "La presenza di uno dei due pannelli integrativi in figura indica l’incrocio con una strada dalla quale si immettono autocarri provenienti da una discarica",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "PULIZIA STRADE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il pannello integrativo in figura, posto sotto il segnale DIVIETO DI SOSTA, indica che la sosta è vietata solo in determinate ore dei giorni indicati",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il pannello integrativo in figura è posto nei tratti di strada dove vengono effettuate operazioni di pulizia delle strade con autospazzatrici",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il pannello integrativo in figura indica i giorni e le ore in cui si effettuano operazioni di pulizia della strada con autospazzatrici",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il pannello integrativo in figura, posto sotto il segnale DIVIETO DI SOSTA, indica che la sosta è vietata solo in alcune ore dei giorni indicati",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il pannello integrativo in figura indica l'orario per il deposito della spazzatura",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il pannello integrativo in figura indica i giorni di apertura degli autolavaggi",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il pannello integrativo in figura obbliga a dare la precedenza agli autocarri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il pannello integrativo in figura, posto sotto il segnale DIVIETO DI SOSTA, indica che non possono sostare i veicoli rappresentati",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "ANDAMENTO STRADA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "I pannelli integrativi in figura vengono posti sotto i segnali di diritto di precedenza",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "I pannelli integrativi in figura indicano una intersezione, distinguendo la strada principale dalle strade secondarie",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "I pannelli integrativi in figura posti in vicinanza di una intersezione, indicano l'andamento della strada principale",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "I pannelli integrativi in figura possono trovarsi sotto il segnale INTERSEZIONE CON DIRITTO DI PRECEDENZA",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "I pannelli in figura (B) e (C) indicano una curva pericolosa",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "I pannelli integrativi in figura indicano come lasciare il veicolo in sosta",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "I pannelli integrativi in figura vengono posti anche sulle autostrade",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "I pannelli integrativi in figura indicano strade senza uscita",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "I pannelli integrativi in figura indicano la presenza di sottopassaggi",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "I pannelli integrativi in figura indicano che le strade che si incrociano sono momentaneamente interrotte",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "PANNELLI ECCEZIONE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il segnale in figura consente l'accesso solo agli autobus",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Il segnale in figura permette di transitare solo agli autobus",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Il segnale in figura indica che possono parcheggiare tutti i veicoli tranne gli autobus",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Il pannello integrativo in figura può essere abbinato ad un segnale di obbligo",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Il pannello integrativo in figura può essere abbinato ad un segnale di divieto",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Il segnale in figura vieta l'accesso agli autobus",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Il segnale in figura vieta il transito agli autobus",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Il pannello integrativo in figura può trovarsi da solo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Il pannello integrativo in figura vale solo per gli autobus urbani",
+          "answer": "FALSO"
+        }
+      ]
+    }
+  ]
+}

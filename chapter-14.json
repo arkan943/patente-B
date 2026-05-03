@@ -1,0 +1,2711 @@
+{
+  "id": 14,
+  "number": 14,
+  "topics": [
+    {
+      "name": "FIGURA 642",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Nella situazione rappresentata in figura il tram ha la precedenza rispetto agli altri veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Nell’incrocio rappresentato in figura, tutti i veicoli devono usare prudenza nell’attraversarlo",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Nella situazione rappresentata in figura il veicolo O deve attendere il transito del tram e che il veicolo A si porti al centro",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Nella situazione rappresentata in figura il tram transita per primo",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Nella situazione rappresentata in figura il veicolo M deve attendere il transito del veicolo O",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Nella situazione rappresentata in figura il veicolo M attraversa l'incrocio insieme al tram",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Nella situazione rappresentata in figura il veicolo A nello svoltare a sinistra ha la destra libera",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Nella situazione rappresentata in figura il veicolo O deve attendere che passino il tram ed il veicolo M",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Nella situazione rappresentata in figura il veicolo O deve attendere che transitino tutti gli altri veicoli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Nella situazione rappresentata in figura il veicolo A deve dare la precedenza al tram, ma non al veicolo M",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Nella situazione rappresentata in figura il veicolo O deve dare la precedenza al tram ed al veicolo M",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 608",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Nella situazione rappresentata in figura il veicolo B non deve dare la precedenza agli altri due veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Nella situazione rappresentata in figura il veicolo H passa per secondo",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Nella situazione rappresentata in figura il veicolo C deve disimpegnare l'incrocio per ultimo",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Nella situazione rappresentata in figura il veicolo B passa per primo",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Nella situazione rappresentata in figura il veicolo C deve dare la precedenza al veicolo H",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Nella situazione rappresentata in figura il veicolo H passa per primo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Nella situazione rappresentata in figura passano per primi e contemporaneamente i veicoli B e C",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Nella situazione rappresentata in figura il veicolo H deve impegnare l'incrocio dopo il passaggio dei veicoli B e C",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Nella situazione rappresentata in figura il veicolo H ha la precedenza sul veicolo C, in quanto è un autobus",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Nella situazione rappresentata in figura il veicolo C passa per primo",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 615",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo R passa per primo",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo C deve passare per ultimo",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo A deve passare dopo il veicolo R",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo A passa prima del veicolo C",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo C deve passare dopo i veicoli R e A",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo A, se è della polizia con i dispositivi di allarme in funzione, passa per primo",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo A passa per primo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo A deve passare per ultimo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo R deve passare dopo il veicolo A",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo R deve attraversare l'incrocio per secondo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo C passa per secondo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura i veicoli C e R passano per primi e contemporaneamente",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 618",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Nella situazione rappresentata in figura il veicolo L attraversa l'incrocio per primo",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Nella situazione rappresentata in figura il veicolo H attraversa l'incrocio per ultimo",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "E' consentito attraversare l'incrocio in figura secondo l'ordine veicolo L, veicolo C, veicolo H",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "E' consentito attraversare l'incrocio in figura secondo l'ordine il veicolo C dopo il veicolo L, ma prima del veicolo H",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "E' consentito attraversare l'incrocio in figura secondo l'ordine il veicolo L contemporaneamente al veicolo C, poi il veicolo H",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "E' consentito attraversare l'incrocio in figura secondo l'ordine il veicolo H, il veicolo C, il veicolo L",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "E' consentito attraversare l'incrocio in figura secondo l'ordine il veicolo H, il veicolo L, il veicolo C",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "E' consentito attraversare l'incrocio in figura secondo l'ordine il veicolo L, il veicolo H, il veicolo C",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "E' consentito attraversare l'incrocio in figura secondo l'ordine il veicolo C, il veicolo H, il veicolo L",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 662",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Nell'incrocio rappresentato in figura, il veicolo E passa dopo il veicolo A e il veicolo B passa dopo il veicolo E",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Nell'incrocio rappresentato in figura il veicolo A non deve dare la precedenza ad alcun veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Nell'incrocio rappresentato in figura il veicolo E ha diritto di precedenza sul veicolo B",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Nell'incrocio rappresentato in figura il veicolo E passa prima di quello B, ma dopo il veicolo A",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Nell'incrocio rappresentato in figura il veicolo B deve passare per ultimo",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Nell'incrocio rappresentato in figura il veicolo B non deve dare la precedenza ad alcun veicolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Nell'incrocio rappresentato in figura il veicolo A deve dare la precedenza al veicolo B",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Nell'incrocio rappresentato in figura il veicolo B non deve dare la precedenza al veicolo E",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Nell'incrocio rappresentato in figura i veicoli A e B passano contemporaneamente dopo il veicolo E",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Nell'incrocio rappresentato in figura i veicoli A e B passano contemporaneamente prima del veicolo E",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 659",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Nell'incrocio rappresentato in figura, il veicolo A passa dopo il veicolo R e il veicolo C passa dopo il veicolo A",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo A passa prima del veicolo C e dopo il veicolo R",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo R non deve dare la precedenza ad alcun veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura i veicoli passano nell'ordine: R, A, C",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo C non deve dare la precedenza ad alcun veicolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo A passa prima del veicolo R e dopo il veicolo C",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura i veicoli passano nell'ordine: R, C, A",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo R passa per ultimo",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 640",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Secondo le norme di precedenza possono impegnare l'incrocio rappresentato in figura il veicolo D dopo l'attraversamento del veicolo R",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Secondo le norme di precedenza possono impegnare l'incrocio rappresentato in figura il veicolo B dopo l'attraversamento di tutti gli altri veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Secondo le norme di precedenza possono impegnare l'incrocio rappresentato in figura il veicolo R senza dare la precedenza ad alcun veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Secondo le norme di precedenza possono impegnare l'incrocio rappresentato in figura il veicolo B dopo l'attraversamento dei veicoli R e D",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Secondo le norme di precedenza possono impegnare l'incrocio rappresentato in figura il veicolo B contemporaneamente al veicolo R e prima di quello D",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Secondo le norme di precedenza possono impegnare l'incrocio rappresentato in figura il veicolo D prima degli altri veicoli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Secondo le norme di precedenza possono impegnare l'incrocio rappresentato in figura il veicolo R dopo l'attraversamento dei veicoli B e D",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Secondo le norme di precedenza possono impegnare l'incrocio rappresentato in figura il veicolo B prima degli altri veicoli",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 632",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura i veicoli passano nel seguente ordine: D, P, B, N",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo N deve passare per ultimo",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo B deve passare dopo il veicolo P",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo D passa prima degli altri veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo B passa prima del veicolo N",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo N passa dopo il veicolo B",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo P può passare prima del veicolo B",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura i veicoli passano nel seguente ordine: D, B, N, P",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura i veicoli passano nel seguente ordine: P, B, N, D",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura i veicoli D e N passano contemporaneamente",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura i veicoli D e B passano contemporaneamente",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo P passa prima del veicolo B, ma dopo quello N",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura passano per primi indifferentemente i veicoli B e D",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 646",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Nell'incrocio rappresentato in figura i veicoli passano nel seguente ordine: D, C, A, H.",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Nell'incrocio rappresentato in figura il veicolo A ha la destra occupata",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Nell'incrocio rappresentato in figura il veicolo D ha la precedenza sul veicolo C",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Nell'incrocio rappresentato in figura il veicolo D è il primo ad impegnare l'incrocio",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Nell'incrocio rappresentato in figura il veicolo H è l'ultimo ad attraversare l'incrocio",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Nell'incrocio rappresentato in figura il veicolo D deve dare la precedenza a quello C",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Nell'incrocio rappresentato in figura il veicolo C attraversa per primo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Nell'incrocio rappresentato in figura il veicolo A attraversa l'incrocio prima del veicolo C",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Nell'incrocio rappresentato in figura i veicoli passano nel seguente ordine: C, A, H, D",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Nell'incrocio rappresentato in figura i veicoli passano nel seguente ordine: H, A, C, D",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Nell'incrocio rappresentato in figura i veicoli C e H passano per primi",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 637",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Nell'attraversare l'incrocio in figura il veicolo L passa per primo",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Nell'attraversare l'incrocio in figura il veicolo D è l'ultimo a passare",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Nell'attraversare l'incrocio in figura i veicoli C e A passano contemporaneamente dopo il veicolo L",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Nell'attraversare l'incrocio in figura il veicolo A ha la precedenza sul veicolo D",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo A deve dare la precedenza al veicolo L",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo A può attraversare l'incrocio insieme al veicolo C, dopo il transito del veicolo L",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo A ha la precedenza rispetto al veicolo D",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Nell'attraversare l'incrocio in figura passa per primo il veicolo più veloce",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Nell'attraversare l'incrocio in figura il veicolo A passa per ultimo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Nell'attraversare l'incrocio in figura i veicoli passano nel seguente ordine: C, A, D, L",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Nell'attraversare l'incrocio in figura i veicoli passano nel seguente ordine: C, L, A, D",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Nell'attraversare l'incrocio in figura i veicoli D e L passano contemporaneamente prima del veicolo A",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo A deve dare la precedenza a tutti i veicoli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo A passa per ultimo",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 643",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Giungendo all'incrocio rappresentato in figura i veicoli passano nel seguente ordine: H, D, B, L",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Giungendo all'incrocio rappresentato in figura il veicolo H passa per primo",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Giungendo all'incrocio rappresentato in figura il veicolo B passa prima del veicolo L",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Giungendo all'incrocio rappresentato in figura il veicolo D deve dare la precedenza al veicolo H",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Giungendo all'incrocio rappresentato in figura il veicolo L deve dare la precedenza al veicolo B",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Giungendo all'incrocio rappresentato in figura il veicolo L deve passare per ultimo",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Giungendo all'incrocio rappresentato in figura il veicolo D passa prima del veicolo B",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Giungendo all'incrocio rappresentato in figura il veicolo B deve attendere il transito degli altri tre veicoli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Giungendo all'incrocio rappresentato in figura il veicolo H deve attendere che siano transitati i veicoli D e B",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Giungendo all'incrocio rappresentato in figura i veicoli L e D passano contemporaneamente",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Giungendo all'incrocio rappresentato in figura i veicoli passano nel seguente ordine: H, D, L, B",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Giungendo all'incrocio rappresentato in figura il veicolo B, dato che svolta a sinistra, non ha diritto di precedenza su alcun veicolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Giungendo all'incrocio rappresentato in figura i veicoli L e D hanno la precedenza perché non effettuano svolte",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 638",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo N passa dopo il veicolo R",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo B passa dopo il veicolo N",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo D passa dopo il veicolo R",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo R passa dopo che il veicolo B si è spostato al centro dell'incrocio",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura i veicoli D e N passano contemporaneamente dopo che è passato il veicolo R",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo B nell'impegnare l'incrocio deve fermarsi al centro di esso",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo B deve dare la precedenza al veicolo N",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo B impegna l'incrocio prima del veicolo R",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo B può concludere la manovra di svolta a sinistra dopo il transito del veicolo N",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo B dopo essersi portato al centro dell'incrocio, deve attendere il transito del veicolo N",
+          "answer": "VERO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo R impegna l'incrocio e si ferma al centro di esso",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo N passa per primo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo D passa per primo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo D deve dare la precedenza al veicolo B",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo B deve dare la precedenza al veicolo D",
+          "answer": "FALSO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo R passa per ultimo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 17,
+          "number": 17,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo B ha la destra libera, durante tutta la manovra di svolta",
+          "answer": "FALSO"
+        },
+        {
+          "id": 18,
+          "number": 18,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo B deve impegnare per ultimo l'incrocio perché svolta a sinistra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 19,
+          "number": 19,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo B deve dare la precedenza al veicolo R che prosegue diritto",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 667",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Nell'incrocio rappresentato in figura i veicoli passano nel seguente ordine: C, A, P",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Nell'incrocio rappresentato in figura il veicolo A passa dopo il veicolo C",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Nell'incrocio rappresentato in figura il veicolo P passa per ultimo",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Nell'incrocio rappresentato in figura i veicoli passano nel seguente ordine: P, C, A",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Nell'incrocio rappresentato in figura il veicolo P passa prima del veicolo C",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Nell'incrocio rappresentato in figura il veicolo P passa per primo perché ha la destra libera",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 668",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Nell'incrocio rappresentato nella figura i veicoli passano nel seguente ordine: S, N, C",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Nell'incrocio rappresentato nella figura il veicolo C transita per ultimo",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Nell'incrocio rappresentato nella figura il veicolo N transita dopo il veicolo S e prima del veicolo C",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Nell'incrocio rappresentato nella figura i veicoli passano nel seguente ordine: C, N, S",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Nell'incrocio rappresentato nella figura il veicolo N transita dopo il veicolo C e dopo del veicolo S",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Nell'incrocio rappresentato nella figura il veicolo C transita per primo",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 610",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Nell'incrocio rappresentato nella figura il veicolo T transita per primo",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Nell'incrocio rappresentato nella figura i veicoli passano nel seguente ordine: T, L ed A, infine C",
+          "answer": "VERO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 669",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Dovendo attraversare l'incrocio rappresentato in figura i veicoli devono transitare nel seguente ordine: C, A, L, R, E",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Dovendo attraversare l'incrocio rappresentato in figura il veicolo C transita per primo",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Dovendo attraversare l'incrocio rappresentato in figura il veicolo A transita subito dopo il veicolo C",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Dovendo attraversare l'incrocio rappresentato in figura il veicolo E deve dare la precedenza ai veicoli R e L",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Dovendo attraversare l'incrocio rappresentato in figura il veicolo A transita prima del veicolo L",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Dovendo attraversare l'incrocio rappresentato in figura il veicolo L transita prima del veicolo R",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Dovendo attraversare l'incrocio rappresentato in figura il veicolo L transita dopo il veicolo A",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Dovendo attraversare l'incrocio rappresentato in figura il veicolo E deve dare la precedenza al veicolo A",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Dovendo attraversare l'incrocio rappresentato in figura i veicoli devono transitare nel seguente ordine: E, C, A, L, R",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Dovendo attraversare l'incrocio rappresentato in figura il veicolo A deve attendere il passaggio del veicolo E",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Dovendo attraversare l'incrocio rappresentato in figura qualunque veicolo può impegnare l'incrocio e fermarsi al centro di esso",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Dovendo attraversare l'incrocio rappresentato in figura i veicoli C e R transitano contemporaneamente dopo il passaggio del veicolo A",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 665",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Nell'incrocio rappresentato in figura i veicoli disimpegnano l'incrocio nel seguente ordine: A, E, V, H, C",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Nell'incrocio rappresentato in figura il veicolo V ha la precedenza sul veicolo H",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Nell'incrocio rappresentato in figura il veicolo C deve dare la precedenza al veicolo H",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Nell'incrocio rappresentato in figura il veicolo E passa prima del veicolo H",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Nell'incrocio rappresentato in figura il veicolo H passa dopo i veicoli A, E, V",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Nell'incrocio rappresentato in figura il veicolo A passa per primo",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Nell'incrocio rappresentato in figura i veicoli disimpegnano l'incrocio nel seguente ordine: A, H, C, E, V",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Nell'incrocio rappresentato in figura i veicoli disimpegnano l'incrocio nel seguente ordine: A, E, C, V, H",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Nell'incrocio rappresentato in figura il veicolo V deve attendere che siano transitati i veicoli A, E, H",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Nell'incrocio rappresentato in figura i veicoli A, V e C passano contemporaneamente",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Nell'incrocio rappresentato in figura il veicolo V passa dopo i veicoli C e H",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 647",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura i veicoli L e H passano contemporaneamente per primi",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura i veicoli passano nel seguente ordine: L e H, B, O",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Secondo le norme di precedenza, nell'incrocio rappresentato in figura, il veicolo B transita dopo i veicoli L e H",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo O transita per ultimo",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo B transita prima del veicolo O e dopo i veicoli L e H",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo O deve dare la precedenza a tutti gli altri veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo O transita prima del veicolo H, ma dopo il veicolo L",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo O transita prima del veicolo H, ma dopo il veicolo B",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo B transita per primo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo H transita dopo il veicolo O",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura i veicoli passano nel seguente ordine: B, L, O, H",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo O impegna l'incrocio per primo e si ferma al centro di esso",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 655",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo S transita prima del veicolo R",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo S transita prima di tutti gli altri veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura i veicoli transitano nell'ordine: S, A, E, R",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo A deve dare la precedenza al veicolo S",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo R transita per ultimo",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo E deve attendere il transito del veicolo R",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo R impegna per primo l'incrocio e si ferma al centro di esso",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo A deve transitare dopo il veicolo E",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo A deve transitare per ultimo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura i veicoli transitano nell'ordine: E, R, S, A",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo A deve attendere che siano transitati i veicoli S ed E",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 654",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Nella situazione rappresentata in figura il veicolo A deve attendere il transito dei veicoli C ed R",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Nella situazione rappresentata in figura i veicoli transitano nell'ordine: C, R, A, H",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Nella situazione rappresentata in figura il veicolo H deve attendere il transito dei veicoli C, R, A",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Nella situazione rappresentata in figura il veicolo H deve transitare per ultimo",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Nella situazione rappresentata in figura il veicolo R deve attendere il transito del veicolo C",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Nella situazione rappresentata in figura il veicolo C transita per primo",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Nella situazione rappresentata in figura i veicoli transitano nell'ordine: C, R, H, A",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Nella situazione rappresentata in figura il veicolo C deve attendere il transito del veicolo H",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Nella situazione rappresentata in figura il veicolo A deve attendere il transito del veicolo H",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Nella situazione rappresentata in figura il veicolo R deve attendere il transito dei veicoli H ed A",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Nella situazione rappresentata in figura il veicolo C deve attendere il transito dei veicoli R, A, H",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Nella situazione rappresentata in figura il veicolo R deve attendere il transito del veicolo H",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 613",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo T transita per primo",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo A deve attendere il transito del veicolo O",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo O deve attendere il transito del veicolo T",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura i veicoli transitano nell'ordine: T, O, A",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo O transita prima del veicolo A",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo T deve attendere il transito del veicolo O",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo O deve attendere il transito del veicolo A",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo T deve attendere il transito del veicolo A",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura i veicoli transitano nell'ordine: T, A, O",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura i veicoli A e T transitano contemporaneamente",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 648",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Nella situazione rappresentata in figura il veicolo B deve dare la precedenza a tutti gli altri veicoli",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Nella situazione rappresentata in figura il veicolo T passa per primo",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Nella situazione rappresentata in figura il veicolo B transita per ultimo",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Nella situazione rappresentata in figura il veicolo P deve dare la precedenza ai veicoli T e G",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Nella situazione rappresentata in figura i veicoli transitano nell'ordine: T, G, P, B",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Nella situazione rappresentata in figura il veicolo G deve attendere il transito del veicolo T",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo P deve dare la precedenza ai veicoli T e G",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo P ha la precedenza sul veicolo B",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo P transita dopo il tram e il veicolo G, ma prima del veicolo B",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Nella situazione rappresentata in figura il veicolo T deve attendere il transito del veicolo G",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Nella situazione rappresentata in figura il veicolo G transita per primo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Nella situazione rappresentata in figura il veicolo B impegna per primo l'incrocio e deve fermarsi al centro di esso",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Nella situazione rappresentata in figura il veicolo T impegna per primo l'incrocio, ma deve fermarsi al centro di esso",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Nella situazione rappresentata in figura i veicoli transitano nell'ordine: T, P, G, B",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Nella situazione rappresentata in figura il veicolo P transita subito dopo il veicolo T",
+          "answer": "FALSO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo P transita contemporaneamente al veicolo B, ma dopo il tram",
+          "answer": "FALSO"
+        },
+        {
+          "id": 17,
+          "number": 17,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo P ha la precedenza su tutti i veicoli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 18,
+          "number": 18,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo P deve dare la precedenza solo al veicolo proveniente dalla sua destra",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 650",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo N deve attendere il transito del veicolo E",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo E deve attendere il transito del veicolo L",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo R deve attendere il transito dei veicoli E ed N",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura i veicoli transitano nell'ordine: L, E, N, R",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo E deve dare la precedenza al veicolo L",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo E deve dare la precedenza al veicolo proveniente dalla sua destra",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo E non ha l'obbligo di dare la precedenza al filobus",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo E passa prima dell'autocarro N, dopo il transito del veicolo L",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo R (filobus) ha la precedenza sugli altri veicoli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo E deve attendere il transito del veicolo R",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo L deve attendere il transito del veicolo R",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo E deve attendere il transito dei veicoli N e R",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo E deve attendere il transito del veicolo N",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura i veicoli transitano nell'ordine: R, L, E, N",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo E passa dopo il filobus ma prima del veicolo N",
+          "answer": "FALSO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo E deve dare la precedenza all'autocarro perché prosegue diritto",
+          "answer": "FALSO"
+        },
+        {
+          "id": 17,
+          "number": 17,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo E ha la precedenza sui veicoli provenienti da destra e da sinistra",
+          "answer": "FALSO"
+        },
+        {
+          "id": 18,
+          "number": 18,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo E passa per primo",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 652",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Secondo le norme di precedenza nell'incrocio in figura il veicolo F deve attendere il transito del veicolo A",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Secondo le norme di precedenza nell'incrocio in figura il veicolo L deve attendere il transito dei veicoli A ed F",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Secondo le norme di precedenza nell'incrocio in figura il veicolo A deve attendere il transito del veicolo H",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Secondo le norme di precedenza nell'incrocio in figura il veicolo L deve transitare per ultimo",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Secondo le norme di precedenza nell'incrocio in figura il veicolo H transita per primo",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Secondo le norme di precedenza nell'incrocio in figura i veicoli debbono transitare nell'ordine: H,A, F, L",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Secondo le norme di precedenza nell'incrocio in figura i veicoli devono transitare nell'ordine: A, F, L, H",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Secondo le norme di precedenza nell'incrocio in figura il veicolo F deve transitare per primo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Secondo le norme di precedenza nell'incrocio in figura il veicolo H deve attendere il transito del veicolo L",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Secondo le norme di precedenza nell'incrocio in figura il veicolo H deve attendere il transito del veicolo F",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Secondo le norme di precedenza nell'incrocio in figura il veicolo A deve attendere il transito del veicolo F",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 617",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo N conclude per ultimo l'attraversamento dell'incrocio",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Nell'incrocio rappresentato nella figura il veicolo N deve dare la precedenza al veicolo A",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Nell'incrocio rappresentato nella figura il veicolo N ha la precedenza rispetto al veicolo R",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Nell'incrocio rappresentato nella figura il veicolo N può concludere la manovra di svolta a sinistra dopo il transito dei veicoli R e A",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Nell'incrocio rappresentato nella figura il veicolo N, dopo essersi portato al centro dell'incrocio, deve attendere il transito dei veicoli R e A",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo R deve dare la precedenza al veicolo N",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo R ha la precedenza rispetto al veicolo A",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo R attraversa l'incrocio dopo che il veicolo N si è fermato al centro dell'incrocio",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo R passa prima del veicolo A",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo R conclude per primo l'attraversamento",
+          "answer": "VERO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Nell'incrocio rappresentato nella figura il veicolo N attraversa per primo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Nell'incrocio rappresentato nella figura il veicolo N deve dare la precedenza al veicolo R",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Nell'incrocio rappresentato nella figura il veicolo N ha la precedenza rispetto al veicolo A",
+          "answer": "FALSO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "Nell'incrocio rappresentato nella figura il veicolo N passa dopo il transito del veicolo R ma prima che transiti il veicolo A",
+          "answer": "FALSO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "Nell'incrocio rappresentato nella figura il veicolo N impegna l'incrocio per ultimo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo R deve dare la precedenza al veicolo A",
+          "answer": "FALSO"
+        },
+        {
+          "id": 17,
+          "number": 17,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo R passa per ultimo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 18,
+          "number": 18,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo R passa dopo il transito del veicolo A",
+          "answer": "FALSO"
+        },
+        {
+          "id": 19,
+          "number": 19,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo R impegna l'incrocio e si ferma al centro",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 639",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Nell'incrocio rappresentato nella figura il veicolo A deve dare la precedenza al tram e al veicolo B",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Nell'incrocio rappresentato nella figura il veicolo A ha la precedenza rispetto al veicolo C",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Nell'incrocio rappresentato nella figura i veicoli transitano nell'ordine: T e B, A, C",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Nell'incrocio rappresentato nella figura i veicoli T e B possono transitare contemporaneamente",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Nell'incrocio rappresentato nella figura il veicolo C transita per ultimo",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Nell'incrocio rappresentato nella figura i veicoli T e C transitano contemporaneamente",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Nell'incrocio rappresentato nella figura i veicoli transitano nell'ordine: T, B, C, A",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Nell'incrocio rappresentato nella figura il veicolo A transita per ultimo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Nell'incrocio rappresentato nella figura i veicoli T, B, C transitano contemporaneamente",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Nell'incrocio rappresentato nella figura il veicolo B deve dare la precedenza al veicolo A",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 651",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo D passa per primo",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo D non ha l'obbligo di dare la precedenza ad alcun veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo D non ha l'obbligo di dare la precedenza al veicolo A",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo A passa per ultimo",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo A deve dare la precedenza ai veicoli E e S",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo A prima di impegnare l'incrocio deve attendere il transito, nell'ordine, dei veicoli D, E e S",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo D passa per terzo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo D ha l'obbligo di dare la precedenza a tutti i veicoli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo D ha l'obbligo di dare la precedenza al veicolo E, che prosegue diritto",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo A ha la destra libera",
+          "answer": "FALSO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo A passa contemporaneamente al veicolo D",
+          "answer": "FALSO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo A passa dopo i veicoli E e S, ma prima del veicolo D",
+          "answer": "FALSO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "Nell'incrocio rappresentato nella figura il conducente del veicolo A deve dare la precedenza solo al veicolo che prosegue diritto e non a quelli che svoltano",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 614",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Nell'incrocio rappresentato nella figura il veicolo T passa per ultimo",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Nell'incrocio rappresentato nella figura il veicolo R passa per primo",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Nell'incrocio rappresentato nella figura il veicolo A deve attendere il transito del veicolo R",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Nell'incrocio rappresentato nella figura il veicolo T deve attendere il transito dei veicoli R ed A",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Nell'incrocio rappresentato nella figura i veicoli transitano nell'ordine: R, A, T",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Nell'incrocio rappresentato nella figura il veicolo T transita prima del veicolo R",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Nell'incrocio rappresentato nella figura i veicoli transitano nell'ordine: R, T, A",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Nell'incrocio rappresentato nella figura i veicoli transitano nell'ordine: T, A, R",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Nell'incrocio rappresentato nella figura il veicolo T transita prima degli altri veicoli",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 664",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Nell'intersezione di figura il veicolo B deve dare la precedenza al veicolo S",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Nell'intersezione di figura l'ordine di transito dei veicoli è: S, B, L, D",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Nell'intersezione di figura l'ordine di transito dei veicoli è: S, B, D e L contemporaneamente",
+          "answer": "FALSO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Nell'intersezione di figura l'ordine di transito dei veicoli è: S e D contemporaneamente, B, L",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 631",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Nell'intersezione di figura il veicolo D transita prima del veicolo F",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Nell'intersezione di figura l'ordine di transito dei veicoli è: R, D, F",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Nell'intersezione di figura il filobus passa per primo perché vincolato alla linea elettrica aerea",
+          "answer": "FALSO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Nell'intersezione di figura l'ordine di transito dei veicoli è: F, R, D",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 663",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Nell'intersezione di figura il veicolo T passa per ultimo",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Nell'intersezione di figura l'ordine di precedenza dei veicoli è: R, B, D, T",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Nell'intersezione di figura il veicolo D transita prima del veicolo B",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 633",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Nell'intersezione di figura l'ordine di transito dei veicoli è: N, A, R",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Nell'intersezione di figura i veicoli A ed R devono, se necessario, fermarsi",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Nell'intersezione di figura il veicolo A può transitare prima del veicolo R, ma dopo il veicolo N",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Nell'intersezione di figura l'ordine di transito dei veicoli è: A, N, R",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Nell'intersezione di figura l'ordine di precedenza dei veicoli è: N, R, A",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 607",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Nell'intersezione in figura il veicolo T transita per primo",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Nell'intersezione in figura i veicoli transitano nel seguente ordine: T, P, M",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Nell'intersezione in figura il veicolo M transita per ultimo",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Nell'intersezione in figura il veicolo M ha la precedenza perché è in servizio pubblico",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Nell'intersezione in figura i veicoli transitano nel seguente ordine: T, M, P",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Nell'intersezione in figura, il veicolo T può passare per primo, purché il veicolo M non stia svolgendo un servizio pubblico di linea",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 604",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Nell'incrocio rappresentato in figura il veicolo R passa per primo",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Nell'incrocio rappresentato in figura i veicoli transitano nel seguente ordine: R, D, A",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Nell'incrocio rappresentato in figura il veicolo D passa prima del veicolo R",
+          "answer": "FALSO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Nell'incrocio rappresentato in figura i veicoli transitano nel seguente ordine: D, A, R",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Nell'incrocio rappresentato in figura i veicoli A e R passano contemporaneamente",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 636",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Dovendo attraversare l'incrocio rappresentato in figura il veicolo T transita per primo",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Dovendo attraversare l'incrocio rappresentato in figura il veicolo A transita subito dopo il veicolo T",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Dovendo attraversare l'incrocio rappresentato in figura il veicolo S deve attendere il transito dei veicoli T e A",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Dovendo attraversare l'incrocio rappresentato in figura i veicoli devono transitare nel seguente ordine: T, A, S",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Dovendo attraversare l'incrocio rappresentato in figura il veicolo A transita per primo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Dovendo attraversare l'incrocio rappresentato in figura i veicoli devono transitare nel seguente ordine: A, T, S",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Dovendo attraversare l'incrocio rappresentato in figura il veicolo S transita dopo il veicolo T, ma prima del veicolo A",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Dovendo attraversare l'incrocio rappresentato in figura i veicoli A e S transitano contemporaneamente dopo il passaggio del veicolo T",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 620",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo B deve attendere il transito del veicolo P",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo P transita per primo",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura i veicoli transitano nell'ordine: P, B, C",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo C ha la destra occupata",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo B transita per ultimo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura i veicoli transitano nell'ordine: P, C, B",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura i veicoli P e C transitano contemporaneamente",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo P impegna l'incrocio per primo ma si deve fermare al centro di esso",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 616",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Nell'incrocio rappresentato in figura il veicolo B transita per primo",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Nell'incrocio rappresentato in figura i veicoli transitano nel seguente ordine: B, T, S",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Nell'incrocio rappresentato in figura il veicolo S transita per ultimo",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Nell'incrocio rappresentato in figura i veicoli transitano nel seguente ordine: S, B, T",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Nell'incrocio rappresentato in figura il veicolo B deve dare la precedenza al veicolo T",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Nell'incrocio rappresentato in figura nessuno dei veicoli deve moderare la velocità",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Nell'incrocio rappresentato in figura i veicoli B e S transitano contemporaneamente",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 657",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo A transita dopo il veicolo R",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo R non deve dare la precedenza ad alcun veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo C deve dare la precedenza al veicolo A",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura i veicoli transitano nel seguente ordine: R, A, C",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo C non deve dare la precedenza ad alcun veicolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura i veicoli R e C transitano contemporaneamente",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura i veicoli transitano nel seguente ordine: R, C, A",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Secondo le norme di precedenza nell'incrocio rappresentato in figura il veicolo R deve attendere il transito dei veicoli C e A",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 660",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Nell'incrocio rappresentato in figura i veicoli disimpegnano l'incrocio nel seguente ordine: H, D, B",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Nell'incrocio rappresentato in figura il veicolo B deve passare per ultimo",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Nell'incrocio rappresentato in figura il veicolo H non deve dare la precedenza ad alcun veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Nell'incrocio rappresentato in figura il veicolo D deve dare la precedenza al veicolo H",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Nell'incrocio rappresentato in figura il veicolo D deve attendere che il veicolo B sia transitato",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Nell'incrocio rappresentato in figura i veicoli disimpegnano l'incrocio nel seguente ordine: H, B, D",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Nell'incrocio rappresentato in figura il veicolo B ha la precedenza sul veicolo D",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Nell'incrocio rappresentato in figura i veicoli H e B possono passare contemporaneamente",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 644",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Giungendo all'incrocio rappresentato in figura il veicolo P può passare per primo",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Giungendo all'incrocio rappresentato in figura il veicolo D deve dare la precedenza al veicolo P",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Giungendo all'incrocio rappresentato in figura il veicolo B deve attendere che siano transitati i veicoli P e D",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Giungendo all'incrocio rappresentato in figura il veicolo L deve dare la precedenza al veicolo B",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Giungendo all'incrocio rappresentato in figura i veicoli devono passare nel seguente ordine: P, D, B, L",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Giungendo all'incrocio rappresentato in figura il veicolo B deve dare la precedenza al veicolo L",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Giungendo all'incrocio rappresentato in figura il veicolo P deve attendere che siano transitati gli altri tre veicoli",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Giungendo all'incrocio rappresentato in figura i veicoli devono passare nel seguente ordine: P, D, L, B",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Giungendo all'incrocio rappresentato in figura i veicoli D e L passano contemporaneamente per primi",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 606",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Dovendo attraversare l'incrocio rappresentato in figura il veicolo E transita per primo",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Dovendo attraversare l'incrocio rappresentato in figura il veicolo C transita dopo il veicolo E",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Dovendo attraversare l'incrocio rappresentato in figura i veicoli devono transitare nel seguente ordine: E, C, M",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Dovendo attraversare l'incrocio rappresentato in figura il veicolo M transita per primo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Dovendo attraversare l'incrocio rappresentato in figura i veicoli devono transitare nel seguente ordine: C, M ed E",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Dovendo attraversare l'incrocio rappresentato in figura i veicoli M ed E transitano contemporaneamente",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 634",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Giungendo all'incrocio rappresentato in figura il veicolo A passa per primo",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Giungendo all'incrocio rappresentato in figura il veicolo C deve dare la precedenza al veicolo A",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Giungendo all'incrocio rappresentato in figura il veicolo L passa per ultimo",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Giungendo all'incrocio rappresentato in figura i veicoli devono passare nel seguente ordine: A, C, L",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Giungendo all'incrocio rappresentato in figura il veicolo A deve attendere che siano transitati i veicoli L e C",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Giungendo all'incrocio rappresentato in figura il veicolo L passa per primo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Giungendo all'incrocio rappresentato in figura i veicoli devono passare nel seguente ordine: L, C, A",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Giungendo all'incrocio rappresentato in figura il veicolo C deve attendere il transito del veicolo L",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "FIGURA 661",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Nell'incrocio rappresentato in figura il veicolo E non deve dare la precedenza ad alcun veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Nell'incrocio rappresentato in figura il veicolo C deve dare la precedenza al veicolo E",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Nell'incrocio rappresentato in figura il veicolo L deve attendere il transito dei veicoli E e C",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Nell'incrocio rappresentato in figura i veicoli disimpegnano l'incrocio nel seguente ordine: E, C, L",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Nell'incrocio rappresentato in figura il veicolo C deve attendere il transito del veicolo L",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Nell'incrocio rappresentato in figura il veicolo E deve passare per ultimo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Nell'incrocio rappresentato in figura i veicoli disimpegnano l'incrocio nel seguente ordine: E, L, C",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Nell'incrocio rappresentato in figura i veicoli C ed E passano contemporaneamente",
+          "answer": "FALSO"
+        }
+      ]
+    }
+  ]
+}

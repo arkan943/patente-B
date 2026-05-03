@@ -1,0 +1,891 @@
+{
+  "id": 12,
+  "number": 12,
+  "topics": [
+    {
+      "name": "CONDIZIONI SICUREZZA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Il rispetto della distanza di sicurezza evita la collisione con il veicolo che precede",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "conducente deve valutare la distanza di sicurezza anche sulla base della velocità del veicolo di cui è alla guida",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "conducente deve commisurare la distanza di sicurezza anche in base alla propria prontezza di riflessi",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "valore della distanza di sicurezza deve essere stabilito anche in base alle condizioni del traffico",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "valore della distanza di sicurezza deve essere stabilito anche in base all’andamento planoaltimetrico della strada",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "valore della distanza di sicurezza deve essere stabilito anche in base alle condizioni atmosferiche",
+          "answer": "VERO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "valore della distanza di sicurezza deve essere stabilito anche in base al tipo di veicolo di cui si è alla guida",
+          "answer": "VERO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "valore della distanza di sicurezza deve essere stabilito anche in base allo stato di efficienza del veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "valore della distanza di sicurezza deve essere stabilito anche in base all’entità del carico",
+          "answer": "VERO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "valore della distanza di sicurezza da mantenere da una macchina sgombraneve in azione è di 20 metri",
+          "answer": "VERO"
+        },
+        {
+          "id": 11,
+          "number": 11,
+          "text": "valore della distanza di sicurezza da mantenere da una macchina spanditrice di sale in azione è di 20 metri",
+          "answer": "VERO"
+        },
+        {
+          "id": 12,
+          "number": 12,
+          "text": "conducente deve valutare la distanza di sicurezza con riferimento anche alla velocità del veicolo che lo precede",
+          "answer": "VERO"
+        },
+        {
+          "id": 13,
+          "number": 13,
+          "text": "valore della distanza di sicurezza deve essere stabilito anche in base all’efficienza dei freni",
+          "answer": "VERO"
+        },
+        {
+          "id": 14,
+          "number": 14,
+          "text": "valore della distanza di sicurezza deve essere stabilito anche in base alla condizione dei pneumatici",
+          "answer": "VERO"
+        },
+        {
+          "id": 15,
+          "number": 15,
+          "text": "strada extraurbana a una corsia per senso di marcia, la distanza fra veicoli adibiti al trasporto di merci di massa complessiva superiore a 3,5 tonnellate, cui sia stato imposto il divieto di sorpasso, deve essere di almeno 100 metri",
+          "answer": "VERO"
+        },
+        {
+          "id": 16,
+          "number": 16,
+          "text": "valore della distanza di sicurezza deve essere stabilito anche in base al tipo di alimentazione del motore",
+          "answer": "FALSO"
+        },
+        {
+          "id": 17,
+          "number": 17,
+          "text": "valore della distanza di sicurezza deve essere stabilito anche in base alla cilindrata del veicolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 18,
+          "number": 18,
+          "text": "valore della distanza di sicurezza deve essere stabilito anche in base alla potenza del motore",
+          "answer": "FALSO"
+        },
+        {
+          "id": 19,
+          "number": 19,
+          "text": "valore della distanza di sicurezza deve essere stabilito anche in base all’ampiezza della carreggiata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 20,
+          "number": 20,
+          "text": "conducente deve stabilire il valore della distanza di sicurezza anche in base alla larghezza del veicolo di cui è alla guida",
+          "answer": "FALSO"
+        },
+        {
+          "id": 21,
+          "number": 21,
+          "text": "conducente ha l’obbligo di controllare che il veicolo che lo segue rispetti la distanza di sicurezza",
+          "answer": "FALSO"
+        },
+        {
+          "id": 22,
+          "number": 22,
+          "text": "valore della distanza di sicurezza da mantenere da una macchina sgombraneve in azione è di 10 metri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 23,
+          "number": 23,
+          "text": "valore della distanza di sicurezza da mantenere da una macchina spanditrice di sale in azione è di 15 metri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 24,
+          "number": 24,
+          "text": "distanza fra autotreni, in presenza di segnali di divieto di sorpasso fra di loro, deve essere pari ad almeno 10 metri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 25,
+          "number": 25,
+          "text": "strade extraurbane, il valore della distanza di sicurezza è sempre pari a 70 metri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 26,
+          "number": 26,
+          "text": "valore della distanza di sicurezza deve essere almeno pari a quello della distanza di frenatura",
+          "answer": "FALSO"
+        },
+        {
+          "id": 27,
+          "number": 27,
+          "text": "valore della distanza di sicurezza deve essere almeno pari a quello della distanza di visibilità",
+          "answer": "FALSO"
+        },
+        {
+          "id": 28,
+          "number": 28,
+          "text": "distanza di sicurezza non deve essere rispettata a velocità di marcia inferiori ai 50 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 29,
+          "number": 29,
+          "text": "valore della distanza di sicurezza deve essere stabilito anche in base alla marcia innestata",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "DISTANZA SICUREZZA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "La distanza di sicurezza è commisurata anche alle condizioni psicofisiche del conducente",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La distanza di sicurezza va rispettata per non tamponare il veicolo che ci precede",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "La distanza di sicurezza deve essere determinata in relazione alla larghezza del veicolo che precede",
+          "answer": "FALSO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "La distanza di sicurezza è commisurata anche al numero di corsie della strada",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "La distanza di sicurezza è commisurata anche alla presenza del servosterzo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "La distanza di sicurezza è commisurata anche al tipo di veicolo che segue",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "La distanza di sicurezza è commisurata anche al limite di velocità riportato sul retro del veicolo che ci precede",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "La distanza di sicurezza è una distanza fissa",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "La distanza di sicurezza si deve rispettare al di sopra di una certa velocità",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "DISTANZA SITUAZIONI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "La distanza di sicurezza è commisurata anche all'aderenza degli pneumatici",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La distanza di sicurezza dipende dallo spazio percorso nel tempo di reazione",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "La distanza di sicurezza deve essere di almeno 100 metri nelle forti discese",
+          "answer": "FALSO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "La distanza di sicurezza deve essere di almeno 100 metri in caso di nevicata in atto",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "La distanza di sicurezza dipende dall'efficienza del freno di stazionamento",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "La distanza di sicurezza deve essere maggiore se si percorre la corsia d'emergenza",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "La distanza di sicurezza deve essere uguale allo spazio di frenatura aumentato di 20 metri",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "DISTANZA REAZIONE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Lo spazio percorso nel tempo di reazione è quello percorso dal momento della percezione di una situazione di pericolo a quello di inizio della frenata",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La distanza di sicurezza deve essere mantenuta per evitare il tamponamento",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "La distanza di sicurezza può essere maggiore dello spazio percorso nel tempo di reazione",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "La distanza di sicurezza deve essere mantenuta per evitare lo scontro frontale",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "La distanza di sicurezza deve essere mantenuta per evitare lo scontro laterale",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "La distanza di sicurezza può essere inferiore allo spazio percorso nel tempo di reazione",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "DISTANZA MINIMA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "La distanza minima di sicurezza se si viaggia a 30 km/h è di circa 9 metri",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La distanza minima di sicurezza se si viaggia a 50 km/h deve essere di circa 14 metri",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "La distanza minima di sicurezza se si viaggia a 100 km/h deve essere di circa 28 metri",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "La distanza minima di sicurezza se si viaggia a 150 km/h deve essere di circa 42 metri",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "La distanza minima di sicurezza se si viaggia a 130 km/h deve essere di circa 36 metri",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "La distanza minima di sicurezza se si viaggia a 30 km/h deve essere di circa 2 metri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "La distanza minima di sicurezza se si viaggia a 50 km/h deve essere di circa 5 metri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "La distanza minima di sicurezza se si viaggia a 100 km/h deve essere di circa 15 metri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "La distanza minima di sicurezza se si viaggia a 130 km/h deve essere di circa 20 metri",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "La distanza minima di sicurezza se si viaggia a 150 km/h deve essere di circa 25 metri",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "DISTRAZIONE CONDUCENTE",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "La distrazione del conducente può essere causa di incidenti",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La distrazione del conducente può essere causata dall'accensione del cellulare",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "La distrazione del conducente può essere causata dalla accensione di una sigaretta",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "La distrazione del conducente può essere causata dalla ricerca dei comandi della radio o di altri apparecchi elettronici",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "La distrazione del conducente non è determinata dall'uso del \"cellulare\"",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "La distrazione del conducente non rappresenta un pericolo se si limita a pochi secondi",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "SPAZIO SECONDO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "In un secondo, si percorrono circa m 14 se si viaggia a 50 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "In un secondo, si percorrono circa m 28 se si viaggia a 100 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "In un secondo, si percorrono circa m 36 se si viaggia a 130 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "In un secondo, si percorrono circa m 42 se si viaggia a 150 km/h",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "In un secondo, si percorrono circa m 20 se si viaggia a 150 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "In un secondo, si percorrono circa m 4 se si viaggia a 50 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "In un secondo, si percorrono circa m 10 se si viaggia a 100 km/h",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "In un secondo, si percorrono circa m 15 se si viaggia a 130 km/h",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "SPAZIO FRENATURA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Lo spazio di frenatura è quello percorso dall'inizio della frenata all'arresto del veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Lo spazio di frenatura si quadruplica se la velocità si raddoppia",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Lo spazio di frenatura diventa nove volte maggiore se la velocità si triplica",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Lo spazio di frenatura diventa sedici volte maggiore se la velocità si quadruplica",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Lo spazio di frenatura è indipendente dalla velocità",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Lo spazio di frenatura si raddoppia se la velocità si raddoppia",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "DIMINUZIONE AUMENTO FRENATURA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Lo spazio di frenatura aumenta se l'aderenza tra pneumatico e asfalto è bassa",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Lo spazio di frenatura aumenta se la strada è innevata",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Lo spazio di frenatura aumenta se la strada è bagnata",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Lo spazio di frenatura aumenta se la strada è in discesa",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Lo spazio di frenatura diminuisce se la strada è in salita",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Lo spazio di frenatura diminuisce Se il conducente ha i riflessi pronti",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Lo spazio di frenatura diminuisce se le ruote si bloccano",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Lo spazio di frenatura diminuisce sul tratto in discesa di un dosso",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Lo spazio di frenatura aumenta se la strada è in salita",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Lo spazio di frenatura diminuisce se la strada è in discesa",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "SPAZIO ARRESTO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Lo spazio totale di arresto è pari allo spazio percorso nel tempo di reazione più quello percorso durante la frenata",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Lo spazio totale di arresto dipende dalla velocità",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Lo spazio totale di arresto dipende dall'usura dei pneumatici",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Lo spazio totale di arresto dipende dalle condizioni dell'asfalto",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Lo spazio totale di arresto è indipendente dall'usura dei pneumatici",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Lo spazio totale di arresto è indipendente dalle condizioni dell'asfalto",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Lo spazio totale di arresto è pari allo spazio percorso nel tempo di reazione",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Lo spazio totale di arresto è pari allo spazio percorso durante la frenata",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Lo spazio totale di arresto non dipende dalla velocità",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "AUMENTO SPAZIO ARRESTO",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Lo spazio totale di arresto aumenta se aumenta la velocità",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Lo spazio totale di arresto aumenta se la strada è innevata",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Lo spazio totale di arresto aumenta se la strada è coperta di fango",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Lo spazio totale di arresto aumenta se i pneumatici sono usurati",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Lo spazio totale di arresto aumenta se i pneumatici non sono usurati",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Lo spazio totale di arresto aumenta se diminuisce la velocità",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Lo spazio totale di arresto aumenta se l'asfalto è ruvido",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "CONDIZIONI INFLUENZA SICUREZZA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "Sulla distanza di sicurezza influisce la concentrazione del conducente",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "Sulla distanza di sicurezza influisce la velocità a cui si viaggia",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "Sulla distanza di sicurezza influisce il carico trasportato dal veicolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Sulla distanza di sicurezza influiscono l'aderenza e le condizioni dei pneumatici",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Sulla distanza di sicurezza influisce l'efficienza del freno di servizio",
+          "answer": "VERO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "Sulla distanza di sicurezza influisce il numero di corsie della strada",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "Sulla distanza di sicurezza influisce la dimensione del veicolo che precede",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "Sulla distanza di sicurezza influisce il numero di marce del cambio di velocità",
+          "answer": "FALSO"
+        },
+        {
+          "id": 9,
+          "number": 9,
+          "text": "Sulla distanza di sicurezza influisce il numero di ruote del veicolo",
+          "answer": "FALSO"
+        },
+        {
+          "id": 10,
+          "number": 10,
+          "text": "Sulla distanza di sicurezza da mantenere dal veicolo che precede influisce il tipo di servosterzo utilizzato",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "SICUREZZA DIPENDENZA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "La distanza di sicurezza non dipende dal tipo di alimentazione del motore (benzina, gasolio, GPL)",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La distanza di sicurezza dipende dalle condizioni di salute del conducente",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "La distanza di sicurezza dipende dall'attenzione e concentrazione del conducente durante la guida",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Quando si marcia in colonna, conviene aumentare la distanza di sicurezza, per evitare tamponamenti a catena",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "La distanza di sicurezza dipende dalla potenza del veicolo che precede",
+          "answer": "FALSO"
+        },
+        {
+          "id": 6,
+          "number": 6,
+          "text": "La distanza di sicurezza dipende dall'efficienza del freno a mano",
+          "answer": "FALSO"
+        },
+        {
+          "id": 7,
+          "number": 7,
+          "text": "La distanza di sicurezza dipende dalla presenza di veicoli che seguono",
+          "answer": "FALSO"
+        },
+        {
+          "id": 8,
+          "number": 8,
+          "text": "La distanza di sicurezza deve essere mantenuta solo dai quadricicli a motore",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "METRI DISTANZA SICUREZZA",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "La distanza di sicurezza va sempre mantenuta, anche prima di iniziare un sorpasso",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La distanza di sicurezza deve essere aumentata qualora sia difficile valutare il comportamento del conducente che precede",
+          "answer": "VERO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "La distanza di sicurezza deve essere tale da riuscire a fermare in tempo il veicolo, in caso di pericolo",
+          "answer": "VERO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "La distanza di sicurezza deve essere almeno uguale ai metri che il veicolo percorre durante il tempo di reazione",
+          "answer": "VERO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "La distanza di sicurezza deve essere sempre uguale allo spazio di frenatura del veicolo",
+          "answer": "FALSO"
+        }
+      ]
+    },
+    {
+      "name": "DISTANZA SICUREZZA VEICOLI",
+      "questions": [
+        {
+          "id": 1,
+          "number": 1,
+          "text": "La distanza di sicurezza deve essere aumentata quando il veicolo che precede trasporta un carico sporgente, poco stabile",
+          "answer": "VERO"
+        },
+        {
+          "id": 2,
+          "number": 2,
+          "text": "La distanza di sicurezza deve essere di almeno 100 metri, in caso di forte pioggia",
+          "answer": "FALSO"
+        },
+        {
+          "id": 3,
+          "number": 3,
+          "text": "La distanza di sicurezza può essere diminuita nelle gallerie",
+          "answer": "FALSO"
+        },
+        {
+          "id": 4,
+          "number": 4,
+          "text": "Quando si circola in autostrada, è possibile diminuire la distanza di sicurezza, in quanto non ci si aspetta una frenata improvvisa dal veicolo che precede",
+          "answer": "FALSO"
+        },
+        {
+          "id": 5,
+          "number": 5,
+          "text": "Se il veicolo che precede è un autocarro, si deve diminuire la distanza di sicurezza, in quanto i veicoli pesanti hanno uno spazio di frenatura molto più lungo rispetto agli altri veicoli",
+          "answer": "FALSO"
+        }
+      ]
+    }
+  ]
+}
